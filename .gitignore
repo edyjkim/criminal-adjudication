@@ -1,0 +1,7 @@
+# Allow-list: only the published study page is tracked.
+# Course PDFs, class notes and outlines stay local and are never committed.
+/*
+!/.gitignore
+!/index.html
+!/course-concepts.html
+!/README.md
