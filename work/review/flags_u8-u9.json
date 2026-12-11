@@ -184,7 +184,8 @@
   "verdict": "general",
   "source": "Unit 8 p. 269 (no opinion lineup)",
   "note": "From general knowledge, as the basis note says. Slight inaccuracy: Thomas wrote a concurrence (not one in the judgment); only Alito concurred in the judgment.",
-  "fix": "Justice Thomas (joined by Gorsuch) concurred; Justice Alito (joined by Gorsuch) concurred in the judgment. Justice Breyer, joined by Justice Kagan, dissented."
+  "fix": "Justice Thomas (joined by Gorsuch) concurred; Justice Alito (joined by Gorsuch) concurred in the judgment. Justice Breyer, joined by Justice Kagan, dissented.",
+  "applied": true
  },
  {
   "unit": "u8",
@@ -239,7 +240,8 @@
   "verdict": "general",
   "source": "Unit 8 p. 269",
   "note": "This sentence goes beyond the excerpt. Weaver relied on both the 'other interests' rationale and the difficulty of measuring effects, without ranking them, so 'mainly' is an overstatement.",
-  "fix": "Weaver treated a public-trial violation as structural because the right protects interests beyond the defendant's (including the public's) and because its effects are hard to measure, not because it always makes the trial unfair."
+  "fix": "Weaver treated a public-trial violation as structural because the right protects interests beyond the defendant's (including the public's) and because its effects are hard to measure, not because it always makes the trial unfair.",
+  "applied": true
  },
  {
   "unit": "u8",

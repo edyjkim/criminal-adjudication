@@ -72,7 +72,7 @@ B["jackson"] = dict(name="<i>United States v. Jackson</i>", basis="Written from 
 B["brady"] = dict(name="<i>Brady v. United States</i>", basis="Written from the packet note (pp. 112–115) and the Class 22 notes, with procedural details from general knowledge.", f=[
  "397 U.S. 742 (1970), U.S. Supreme Court. Opinion by Justice White. Justice Brennan, joined by Justices Douglas and Marshall, wrote separately.",
  "Brady was charged under the Federal Kidnapping Act, which then allowed death on a jury's recommendation. After learning that his co-defendant had confessed and would testify against him, he pleaded guilty and was sentenced to 30 years.",
- "After <i>Jackson</i>, Brady sought post-conviction relief, arguing that the statute had coerced his plea. The district court and the Tenth Circuit denied relief.",
+ "In 1967, before <i>Jackson</i> was decided, Brady sought relief under 28 U.S.C. § 2255 (the federal post-conviction statute), arguing that the statute had coerced his plea. The district court denied relief, and the Tenth Circuit affirmed.",
  "Is a guilty plea invalid because it was entered to avoid the possibility of a death sentence that <i>Jackson</i> later struck down?",
  "Brady: the statute that <i>Jackson</i> held unconstitutional coerced his plea. Government: the plea was voluntary and intelligent and made with counsel.",
  "Judge Tuttle's standard from <i>Shelton</i>: a plea by one fully aware of its direct consequences stands unless induced by threats, misrepresentation (including unfulfilled promises), or promises improper by nature, such as bribes.",
@@ -195,7 +195,7 @@ B["benchimol"] = dict(name="<i>United States v. Benchimol</i>", basis="Written f
  "Not covered in the packet note.",
  "Contrast <i>United States v. Davis</i> (3d Cir. 2024), Problem D.4: a prosecutor who recommends the minimum but then dwells on the harm to the victim may breach the agreement implicitly."])
 
-B["maxwell"] = dict(name="<i>United States v. Maxwell</i>", basis="Written from the Class 24 notes and general knowledge of the case. The packet pages (pp. 170–176) are scanned.", f=[
+B["maxwell"] = dict(name="<i>United States v. Maxwell</i>", basis="Written from the Class 24 notes, the agreement itself (packet pp. 170–176) and general knowledge of the Maxwell case.", f=[
  "118 F.4th 256 (2d Cir. 2024).",
  "In 2007 the U.S. Attorney's Office for the Southern District of Florida entered a non-prosecution agreement with Jeffrey Epstein. It stated that \"the United States\" would not charge any potential co-conspirators of Epstein. In 2020 the Southern District of New York indicted Ghislaine Maxwell for sex-trafficking offenses. She was convicted and sentenced to 20 years.",
  "The district court denied Maxwell's motion to dismiss based on the agreement. She appealed after conviction.",
@@ -584,11 +584,11 @@ bg.update(m="Briefs, news, trial transcript and Justice Powell's case file", src
 rates = item("commentary", "Federal plea and trial rates, FY 2022")
 rates["m"] = "Statistics · Table 11"; rates["src"] = "Packet pp. 152–154 · Class 22"
 bal = item("commentary", "Study of New York pleas after <i>Baldwin v. New York</i>")
-bal.update(src="Packet pp. 155–156 · Class 22", s="After the jury right was extended to more misdemeanors, plea rates rose and sentences fell. A 2016–2023 table of New York City minor-offense outcomes shows trials have nearly vanished.", html="""
+bal.update(src="Packet pp. 155–156 · Class 22", s="After the jury right was extended to more misdemeanors, plea rates rose and sentences fell. A 2016–2022 table of New York City minor-offense outcomes shows trials have nearly vanished.", html="""
 <dl class="brief-list">
 <div><dt>The change</dt><dd><i>Baldwin v. New York</i> (1970) extended the jury right to misdemeanors punishable by more than six months.</dd></div>
 <div><dt>Before (Jan.–June 1970)</dt><dd>5,927 cases, 3,594 not dismissed. Of those, 72.3% pleaded guilty, 15.2% were convicted by a judge, and 12.4% were acquitted.</dd></div>
-<div><dt>After (July–Dec. 1970)</dt><dd>4,196 cases, 2,489 not dismissed. Of those, 83.4% pleaded guilty. Only 8% were convicted by a jury and 0.5% by a judge, and 2% were acquitted by a jury.</dd></div>
+<div><dt>After (July–Dec. 1970)</dt><dd>4,196 cases, 2,489 not dismissed. Of those, 83.4% pleaded guilty. A judge convicted 5.8% and acquitted 8%. A jury convicted 0.5% and acquitted 2%.</dd></div>
 <div><dt>Sentences</dt><dd>Sentences under 60 days rose from 25% to 41%. Sentences over 60 months fell from 17% to 9%.</dd></div>
 <div><dt>New York today (p. 156)</dt><dd>In 2023, New York Criminal Court had 102,490 dispositions. Only 106 (0.1%) were resolved by trial, and 56 of those were acquittals.</dd></div>
 <div><dt>Reading</dt><dd>The predicted flood of jury trials did not come. Prosecutors offered more to induce pleas (Columbia Journal of Law and Social Problems, 1971).</dd></div>
@@ -643,7 +643,7 @@ OVERVIEW = """
     <h4>What the unit covers</h4>
     <ul>
       <li><b>A valid plea.</b> The record must show the plea was voluntary and knowing (<i>Boykin</i>). Rule 11 sets out the judge's colloquy (the questioning in open court) and keeps judges out of negotiations (<i>Werker</i>). A defendant may plead guilty while maintaining innocence if there is strong evidence of guilt (<i>Alford</i>, <i>In re Cross</i>).</li>
-      <li><b>Pressure to plead.</b> A penalty that exists only to discourage trial is unconstitutional (<i>Jackson</i>), but a plea is not involuntary just because it avoids a harsher sentence (<i>Brady</i>). Prosecutors may threaten more serious charges during bargaining (<i>Bordenkircher</i>), while vindictive punishment for exercising a right after the fact is presumed unconstitutional in some settings (<i>Pearce</i>, <i>Perry</i>) and not others (<i>Goodwin</i>, <i>Wasman</i>, <i>McCullough</i>).</li>
+      <li><b>Pressure to plead.</b> A penalty that exists only to discourage trial is unconstitutional (<i>Jackson</i>), but a plea is not involuntary just because it avoids a harsher sentence (<i>Brady</i>). Prosecutors may threaten more serious charges during bargaining (<i>Bordenkircher</i>), while vindictive punishment for exercising a right after the fact is presumed unconstitutional in some settings (<i>Pearce</i>, <i>Perry</i>) but not in others (<i>Goodwin</i>, <i>McCullough</i>). A judge can overcome the presumption by pointing to conduct or events after the first sentence (<i>Wasman</i>).</li>
       <li><b>Broken promises.</b> When the prosecutor breaks a plea promise, the defendant gets specific performance or withdrawal of the plea (<i>Santobello</i>). A promise to \"recommend\" is kept even if made without enthusiasm (<i>Benchimol</i>).</li>
       <li><b>Disclosure and advice.</b> The prosecution need not disclose impeachment evidence before a plea (<i>Ruiz</i>). Defense counsel must advise of clear deportation consequences (<i>Padilla</i>), communicate formal offers (<i>Frye</i>), and give competent advice on rejecting them (<i>Lafler</i>).</li>
     </ul>
@@ -661,3 +661,9 @@ OVERVIEW = """
 </div>
 <p class="ov-lines"><span class="ov-label">Synthesis</span><a class="goto" href="#u6-l-valid">What makes a plea valid</a><a class="goto" href="#u6-l-pressure">Pressure to plead</a><a class="goto" href="#u6-l-promises">Broken promises</a><a class="goto" href="#u6-l-disclosure">What the defendant must be told</a></p>
 """
+
+# Basis notes corrected by the provenance review (Dec 2026)
+B['boykin']["basis"] = 'Written from the packet text (pp. 101–102). The dissent\'s reasoning, the "plain error" wording, the State\'s argument and the later history (<i>Parke v. Raley</i>) are from general knowledge.'
+B['alford']["basis"] = 'Written from the packet text (pp. 103–104) and Class 21. The lower-court history and the separate opinions are from general knowledge.'
+B['pearce']["basis"] = "Written from the packet text (pp. 116–118) and Class 22. The companion case (<i>Rice</i>), the credit-for-time-served rule and the parties' arguments are from general knowledge."
+B['padilla']["basis"] = "Written from the packet note (pp. 134–135), which quotes the majority and Justice Scalia's dissent, and from Class 24. The facts, procedural posture, Justice Alito's concurrence and later history are from general knowledge."

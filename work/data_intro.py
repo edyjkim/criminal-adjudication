@@ -4,7 +4,7 @@ def P(pages, extra=""): return f"Written from the packet text ({pages}){extra}."
 B = {}
 B["powell"] = dict(name="<i>Powell v. Alabama</i>", basis=P("Introduction pp. 5–9") + " Class 1 also covered it.", f=[
  "287 U.S. 45 (1932), U.S. Supreme Court. Opinion by Justice Sutherland. Justices Butler and McReynolds dissented.",
- "Nine young Black men (the \"Scottsboro boys\") were charged in Alabama with raping two white women. They were tried in three groups within days of their arrests, in a hostile atmosphere, and sentenced to death. The trial judge had appointed \"all the members of the bar\" to arraign them, and on the morning of trial an out-of-state lawyer who had not prepared appeared alongside a local lawyer. No lawyer consulted with the defendants or investigated before trial.",
+ "Seven young Black men (among the \"Scottsboro boys\") were charged in Alabama with raping two white girls. They were tried in three groups within days of their arrests, in a hostile atmosphere, and sentenced to death. The trial judge had appointed \"all the members of the bar\" to arraign them, and on the morning of trial an out-of-state lawyer who had not prepared appeared alongside a local lawyer. No lawyer was definitely named to represent them until the morning of trial, so from arraignment to trial they had no real help from counsel in consultation, investigation or preparation.",
  "The Alabama Supreme Court affirmed. The Supreme Court agreed to hear the case.",
  "Did the failure to give the defendants effective counsel deny them due process of law under the Fourteenth Amendment?",
  "Defendants: they were denied a fair trial, an impartial jury and counsel. Alabama: counsel was appointed and the state's procedure met due process.",
@@ -31,7 +31,7 @@ B["palko"] = dict(name="<i>Palko v. Connecticut</i>", basis=P("Introduction pp. 
 B["timbs"] = dict(name="<i>Timbs v. Indiana</i>", basis=P("Introduction pp. 13–19"), f=[
  "586 U.S. 146 (2019), U.S. Supreme Court. Opinion by Justice Ginsburg, unanimous. Justice Gorsuch concurred. Justice Thomas concurred in the judgment.",
  "Timbs pleaded guilty in Indiana to dealing in a controlled substance and conspiracy to commit theft. When arrested, he had a $42,000 Land Rover bought with life-insurance proceeds. The state sought civil forfeiture of the vehicle, although the maximum fine for his offense was $10,000.",
- "The trial court held the forfeiture grossly disproportionate and so an excessive fine. The Indiana Supreme Court reversed, holding that the Excessive Fines Clause had never been held to apply to the states.",
+ "The trial court held the forfeiture grossly disproportionate and so an excessive fine, and the Court of Appeals of Indiana affirmed. The Indiana Supreme Court reversed without deciding excessiveness, holding that the Excessive Fines Clause limits only federal action and does not apply to the states.",
  "Is the Eighth Amendment's Excessive Fines Clause incorporated against the states through the Fourteenth Amendment?",
  "Timbs: protection against excessive fines is fundamental and deeply rooted. Indiana: even if the clause is incorporated, it should not apply to civil in rem forfeitures, and the Court should decide that question first.",
  "A Bill of Rights protection is incorporated if it is fundamental to our scheme of ordered liberty or deeply rooted in this Nation's history and tradition. Once incorporated, it applies to the states exactly as to the federal government.",
@@ -49,13 +49,13 @@ ITEMS = {
  dict(k="timbs", g="Timbs v. Indiana|Timbs", t="<i>Timbs v. Indiana</i>", m="U.S. · 2019", s="The Excessive Fines Clause is incorporated against the states, and it applies to civil forfeitures that are partly punitive.", src="Packet pp. 13–19", line=L, briefs=["timbs"]),
 ],
 "books": [
- dict(k="const-provisions", t="Constitutional provisions", m="U.S. Const.", s="The text of the constitutional provisions the course applies: Article III's jury and venue clause, the Fourth through Eighth Amendments, and the Fourteenth Amendment.", src="Packet p. 2", line=L, html="""
+ dict(k="const-provisions", t="Constitutional provisions", m="U.S. Const.", s="The text of the constitutional provisions the course applies: Article III's jury and venue clause and the Fifth, Sixth and Eighth Amendments.", src="Packet p. 2", line=L, html="""
 <dl class="brief-list">
 <div><dt>Art. III, § 2, cl. 3</dt><dd>All federal crimes, except impeachment, are tried by jury in the state where committed.</dd></div>
 <div><dt>Fifth Amendment</dt><dd>Grand jury indictment for serious federal crimes, protection against double jeopardy, the privilege against self-incrimination, and due process.</dd></div>
 <div><dt>Sixth Amendment</dt><dd>A speedy and public trial by an impartial jury of the state and district, notice of the charge, confrontation, compulsory process, and the assistance of counsel.</dd></div>
 <div><dt>Eighth Amendment</dt><dd>No excessive bail, excessive fines, or cruel and unusual punishment.</dd></div>
-<div><dt>Fourteenth Amendment</dt><dd>No state may abridge the privileges or immunities of citizens, or deprive any person of life, liberty or property without due process, or deny equal protection. Incorporation runs through the Due Process Clause.</dd></div>
+<div><dt>Fourteenth Amendment (quoted in Vladeck, p. 20)</dt><dd>No state may abridge the privileges or immunities of citizens, or deprive any person of life, liberty or property without due process, or deny equal protection. Incorporation runs through the Due Process Clause.</dd></div>
 </dl>"""),
 ],
 "commentary": [
@@ -70,7 +70,7 @@ ITEMS = {
 </dl>"""),
  dict(k="vladeck-slaughterhouse", g="Slaughterhouse Cases|The Slaughterhouse Cases|Slaughter-House Cases", l="Slaughterhouse", t="Vladeck, <i>The Slaughterhouse Cases</i>", m="Essay · 2023", s="On the 150th anniversary of the <i>Slaughterhouse Cases</i>, an argument that the 5–4 decision gutted the Privileges or Immunities Clause and pushed rights into the Due Process Clause.", src="Packet pp. 20–25", line=L, html="""
 <dl class="brief-list">
-<div><dt>The case</dt><dd><i>The Slaughterhouse Cases</i> (1873): New Orleans butchers challenged a state-granted slaughterhouse monopoly. A 5–4 majority, per Justice Miller, read the Privileges or Immunities Clause narrowly, protecting only rights of national citizenship such as travel to the seat of government, access to ports, and protection on the high seas.</dd></div>
+<div><dt>The case</dt><dd><i>The Slaughterhouse Cases</i> (1873): New Orleans butchers challenged a state-granted slaughterhouse monopoly. A 5–4 majority, per Justice Miller, read the Privileges or Immunities Clause narrowly, protecting only rights of national citizenship such as travel to the seat of government, protection on the high seas, and use of the navigable waters.</dd></div>
 <div><dt>The dissents</dt><dd>Justice Field accused the majority of making the clause \"a vain and idle enactment, which accomplished nothing.\"</dd></div>
 <div><dt>Vladeck's argument</dt><dd>It was no coincidence that the Court watered down the Reconstruction amendments as Reconstruction itself collapsed. By emptying the Privileges or Immunities Clause, the Court left the Due Process Clause as the only route for applying the Bill of Rights to the states, which is why incorporation runs through \"substantive due process,\" an unsatisfying analytical home.</dd></div>
 <div><dt>Today</dt><dd>Justices Thomas and Gorsuch would revive the Privileges or Immunities Clause as the basis for incorporation (see their opinions in <i>Timbs</i>).</dd></div>
@@ -132,3 +132,6 @@ OVERVIEW = """
 </div>
 <p class="ov-lines"><span class="ov-label">Synthesis</span><a class="goto" href="#intro-l1">Which Bill of Rights guarantees bind the states?</a></p>
 """
+
+# Basis notes corrected by the provenance review (Dec 2026)
+B['timbs']["basis"] = 'Written from the packet text (Introduction pp. 13–19). The case citation, the vote, the historical reasoning, Indiana\'s in rem argument, the <i>Austin</i> point and the later history come from general knowledge, because the packet omits those parts of the opinion.<span class="gk" tabindex="0" title="Not in the course materials (general knowledge). The basis note misdescribes its source. The case number, &#x27;unanimous&#x27;, Indiana&#x27;s argument, the Magna Carta/Austin reasoning, the forfeiture part of the summary and the remand history all come from outside the packet.">Outside the materials</span>'

@@ -51,7 +51,7 @@ B["scott"] = br("<i>Scott v. Illinois</i>", P("270–271"),
  "No right to counsel.",
  "Actual imprisonment is a penalty different in kind from fines. An authorized-penalty rule would burden the states.",
  "Affirmed.", "None.",
- "Justice Brennan dissented: the right should attach whenever imprisonment is authorized. The actual-imprisonment rule forces judges to decide the sentence before trial.",
+ "Justice Brennan dissented: the right should attach whenever imprisonment is authorized. (Justice Powell, concurring, noted that the actual-imprisonment rule forces judges to decide before trial whether jail is possible.)",
  "<i>Nichols</i> (1994) and <i>Shelton</i> (2002) refine it.")
 B["ross"] = br("<i>Ross v. Moffitt</i>", P("273–274"),
  "417 U.S. 600 (1974), U.S. Supreme Court. Opinion by Justice Rehnquist. Justices Douglas, Brennan and Marshall dissented.",
@@ -171,13 +171,13 @@ ITEMS = {
 </dl>"""),
  N("benchbook-pro-se", "Benchbook", "Benchbook § 1.02: Assignment of counsel or pro se representation", "Federal Judicial Center", "The script federal judges use to question a defendant who wants to represent himself.", "Packet pp. 326–327 · Class 13", L3, """
 <dl class="brief-list">
-<div><dt>Content</dt><dd>The judge asks about the defendant's education, experience with the law, understanding of the charges and penalties, and knowledge of the rules of evidence and procedure. The judge warns that self-representation is unwise and that the defendant will get no special treatment, then asks whether the decision is voluntary.</dd></div>
+<div><dt>Content</dt><dd>The judge asks whether the defendant has ever studied law or represented himself, and about his understanding of the charges and penalties, and knowledge of the rules of evidence and procedure. The judge warns that self-representation is unwise and that the defendant will get no special treatment, then asks whether the decision is voluntary.</dd></div>
 <div><dt>Connection</dt><dd>Implements <i>Faretta</i>'s requirement that a waiver of counsel be knowing and intelligent.</dd></div>
 </dl>"""),
  N("decision-chart", "Fundamental/Personal", "Fundamental versus strategic decisions (chart)", "Professor's chart", "Which decisions belong to the defendant and which to counsel.", "Packet p. 333 · Class 13", L5, """
 <dl class="brief-list">
 <div><dt>Defendant decides (fundamental or personal)</dt><dd>Whether to plead guilty (<i>Brookhart</i>); waive a jury; set the objective of the defense (<i>McCoy</i>); testify; and appeal.</dd></div>
-<div><dt>Counsel decides (strategic)</dt><dd>Cross-examination (<i>Nixon</i>); hearsay objections; opening statements; consenting to a magistrate judge for voir dire (<i>Gonzalez</i>); testimony in the grand jury; peremptory challenges; and lesser-included-offense instructions (but see <i>People v. Colville</i>, problem D1).</dd></div>
+<div><dt>Counsel decides (strategic)</dt><dd>Cross-examination (<i>Nixon</i>); hearsay objections; opening statements; consenting to a magistrate judge for voir dire (<i>Gonzalez</i>); testimony in the grand jury; peremptory challenges; and lesser-included-offense instructions (see <i>People v. Colville</i>, problem D1: the decision belongs to counsel).</dd></div>
 </dl>"""),
 ],
 "commentary": [
@@ -228,7 +228,7 @@ ITEMS = {
  N("geders-perry", "Geders v. United States|Perry v. Leeke|Villarreal v. Texas|Geders|Perry|Villarreal", "A Note on <i>Geders</i>, <i>Perry</i> and <i>Villarreal</i>", "U.S. · 1976, 1989, 2026", "A judge may not bar all consultation during an overnight recess, may bar it during a short break, and may bar discussion of ongoing testimony overnight.", "Packet p. 314", L6, """
 <dl class="brief-list">
 <div><dt><i>Geders v. United States</i> (1976)</dt><dd>An order barring the defendant from talking with his lawyer during an overnight recess between direct and cross-examination violated the right to counsel.</dd></div>
-<div><dt><i>Perry v. Leeke</i> (1989)</dt><dd>A court may bar consultation during a short recess (15 minutes) while the defendant is testifying, because there is a right not to have testimony managed by counsel in mid-stream.</dd></div>
+<div><dt><i>Perry v. Leeke</i> (1989)</dt><dd>A court may bar consultation during a short recess (15 minutes) while the defendant is testifying, because a testifying defendant has no constitutional right to consult his lawyer while his testimony is under way.</dd></div>
 <div><dt><i>Villarreal v. Texas</i> (2026)</dt><dd>During an overnight recess in the middle of the defendant's testimony, the judge let him consult his lawyer about the trial (such as a new plea offer or calling another witness) but not about his ongoing testimony. The Court upheld the order: what is forbidden is consultation about the testimony itself, not incidental discussion of testimony while addressing protected topics. The note observes that the line will be hard to police; the Court admitted it "may not always be razor sharp."</dd></div>
 </dl>"""),
  N("gideon-papers", "Gideon: An Epitaph|Gideon's Trumpet", "Gideon's petition, conference notes and Anthony Lewis's epitaph", "Primary sources", "Justice Murphy's and Douglas's conference notes in <i>Betts</i> and <i>Gideon</i>, Gideon's handwritten petition, and Anthony Lewis's 1972 tribute.", "Packet pp. 315–324 · Class 12", L1, """
@@ -239,8 +239,8 @@ ITEMS = {
 </dl>"""),
  N("counsel-data", "BJS Special Report|Misdemeanor approaches", "Counsel data and approaches to misdemeanor counsel", "Charts and BJS report", "Possible rules for counsel in misdemeanor cases, a chart of right-to-counsel cases, and Bureau of Justice Statistics data on who is represented.", "Packet pp. 325, 331–332 · Class 13", L1, """
 <dl class="brief-list">
-<div><dt>Misdemeanor approaches (p. 325)</dt><dd>Possible rules: counsel in all criminal prosecutions; whenever imprisonment is authorized; whenever it is actually imposed (<i>Scott</i>); or case by case.</dd></div>
-<div><dt>Case chart (p. 331)</dt><dd>From <i>Powell</i> and <i>Johnson v. Zerbst</i> (1938, federal felonies) through <i>Gideon</i>, <i>Argersinger</i>, <i>Scott</i> and <i>Shelton</i>.</dd></div>
+<div><dt>Misdemeanor approaches (p. 325)</dt><dd>Six possible rules: (1) counsel in all criminal prosecutions; (2) counsel whenever imprisonment is authorized (Brennan's dissent in <i>Scott</i>); (3) counsel for all serious misdemeanors (over six months), and for petty ones only in special circumstances (Powell's concurrence in <i>Argersinger</i>); (4) counsel for all serious misdemeanors, and for petty ones only when jail is actually imposed (Blackmun's dissent in <i>Scott</i>); (5) counsel only when jail is actually imposed (<i>Scott</i>); (6) counsel for all serious misdemeanors, matching the jury right (Florida's position in <i>Argersinger</i>).</dd></div>
+<div><dt>Case chart (p. 331)</dt><dd>From <i>Powell</i> and <i>Johnson v. Zerbst</i> (1938, federal felonies) through <i>Betts</i>, <i>Griffin</i>, <i>Hamilton</i>, <i>Gideon</i>, <i>Douglas</i>, <i>Ross</i>, <i>Scott</i>, <i>Nichols</i> and <i>Shelton</i>.</dd></div>
 <div><dt>BJS report (p. 332)</dt><dd>Nearly all felony defendants in federal and large state courts had counsel, hired or appointed, but a significant share of federal misdemeanor defendants represented themselves.</dd></div>
 </dl>"""),
  N("oconnor-letter", "", "Justice O'Connor's chambers letter on <i>Strickland</i>", "Mar. 13, 1984", "O'Connor explains why the draft opinion applied the new standard to the facts in Part V.", "Packet p. 328", L4, """
@@ -262,7 +262,7 @@ ITEMS = {
 <li>Eighteenth-century England allowed retained counsel in misdemeanors but not felonies, an anomaly Blackstone criticized.</li>
 <li><i>Powell</i>: broad rhetoric, narrow holding. <i>Johnson v. Zerbst</i> (1938): counsel in all federal felonies.</li>
 <li><i>Betts</i>: special-circumstances test. Black's dissent argued for total incorporation. The test was applied unevenly before <i>Gideon</i>.</li>
-<li><i>Gideon</i>: overruled <i>Betts</i>, with most states supporting Gideon.</li>
+<li><i>Gideon</i>: overruled <i>Betts</i>. Twenty-two states filed in support of Gideon; only two other states supported Florida (packet p. 267).</li>
 </ul>"""),
  N("class-13", "", "Class 13: Limits of appointed counsel; self-representation", "Oct 21, 2026", "<i>Scott</i>, <i>Nichols</i>, <i>Shelton</i>, <i>Hurrell-Harring</i> and <i>Faretta</i>.", "Class notes 261021", L3, """
 <h4>Key points</h4>
@@ -313,3 +313,6 @@ OVERVIEW = """
 </div>
 <p class="ov-lines"><span class="ov-label">Synthesis</span><a class="goto" href="#u3-l1">Counsel at trial</a><a class="goto" href="#u3-l2">Appeals and other proceedings</a><a class="goto" href="#u3-l3">Self-representation</a><a class="goto" href="#u3-l4">Ineffective assistance</a><a class="goto" href="#u3-l5">Client control</a><a class="goto" href="#u3-l6">Consulting during trial</a></p>
 """
+
+# Basis notes corrected by the provenance review (Dec 2026)
+B['garza']["basis"] = "The dissent fields are written from the packet (Unit 3 pp. 303–304), which excerpts only Part III of Justice Thomas's dissent. The facts, procedural history and majority holding are from general knowledge."

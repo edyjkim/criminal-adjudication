@@ -23,6 +23,7 @@ EXCLUDE_UNITS = {"u9"}                    # Class 24/25: habeas will not be on t
 EXCLUDE = {"harris-oklahoma", "ashe", "harris-washington", "currier",   # Class 23: successive prosecutions will not be tested
            "dual-sovereignty-note", "successive-prosecution-chart"}
 FORCE = {                                 # syllabus spellings the matcher misses: key -> "central"/"peripheral"
+    "cvra-3771": "central",   # syllabus: "18 U.S.C. §3771 (Crime Victims' Rights)"
 }
 
 def in_syllabus(title, aliases, kind):

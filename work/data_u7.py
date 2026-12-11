@@ -7,7 +7,7 @@ def N(k, g, t, m, s, src, line, html, l=""): return dict(k=k, g=g, l=l, t=t, m=m
 B = {}
 B["somerville"] = br("<i>Illinois v. Somerville</i>", P("188–190", "; Class 23 also covered it"),
  "410 U.S. 458 (1973), U.S. Supreme Court. Opinion by Justice Rehnquist. Justice White (joined by Douglas and Brennan) and Justice Marshall dissented.",
- "Somerville was indicted in Illinois for theft. The day after the jury was sworn, before any evidence, the prosecutor realized the indictment did not allege intent to permanently deprive the owner of his property, a necessary element. Under Illinois law the defect was \"jurisdictional\": it could not be cured by amendment or waived, and any conviction could be set aside on appeal or in a later proceeding. The judge granted the state's motion for a mistrial. Two days later the grand jury returned a proper indictment.",
+ "Somerville was indicted in Illinois for theft. The day after the jury was sworn, before any evidence, the prosecutor realized the indictment did not allege intent to permanently deprive the owner of his property, a necessary element. Under Illinois law the defect was \"jurisdictional\": it could not be cured by amendment or waived, and any conviction could be set aside on appeal or in a later proceeding. The judge granted the state's motion for a mistrial. The next day (November 3) the grand jury returned a proper indictment.",
  "Somerville's double jeopardy objection was overruled, and he was retried and convicted. The Illinois courts affirmed. On federal habeas, the Seventh Circuit held that retrial violated the Double Jeopardy Clause.",
  "When a judge declares a mistrial over the defendant's objection because the indictment is fatally defective, does the Double Jeopardy Clause bar retrial on a valid indictment?",
  "Somerville: jeopardy had attached, the mistrial cost him his right to a verdict from the first jury, and the defect was the state's own error (as in <i>Downum</i>). State: continuing would have been pointless, since any conviction would be reversed.",
@@ -248,10 +248,10 @@ ITEMS = {
 <div><dt>Content</dt><dd>The chart plots federal hung jury rates for criminal cases, civil cases and all cases from 1980 to 1997. Its vertical axis runs from 0 to 4 percent. The exact values are not legible in the packet copy.</dd></div>
 <div><dt>Connection</dt><dd>A deadlocked jury is the classic case of manifest necessity for a mistrial (<i>Arizona v. Washington</i>).</dd></div>
 </dl>"""),
- N("successive-prosecution-chart", "", "Successive prosecution: what is the \"same offense\" (chart)", "Professor's chart", "Applying <i>Blockburger</i>: robbery and armed robbery are the same offense, but robbery and robbery of a bank officer are not.", "Packet p. 241", L5, """
+ N("successive-prosecution-chart", "", "Successive prosecution: what is the \"same offense\" (chart)", "Professor's chart", "Applying <i>Blockburger</i>: robbery and armed robbery are the same offense, but robbery and robbery by a bank officer are not.", "Packet p. 241", L5, """
 <dl class="brief-list">
 <div><dt>Test</dt><dd><i>Blockburger</i>: whether each offense contains an element not contained in the other. Robbery is a lesser included offense of armed robbery.</dd></div>
-<div><dt>Examples</dt><dd>(1) Convicted of robbery: cannot be reprosecuted for armed robbery. (2) Acquitted of armed robbery: cannot be reprosecuted for robbery. (3) Acquitted of armed robbery: may be prosecuted for robbery of a bank officer. (4) Convicted of armed robbery: may be prosecuted for robbery of a bank officer.</dd></div>
+<div><dt>Examples</dt><dd>(1) Convicted of robbery: cannot be reprosecuted for armed robbery. (2) Acquitted of armed robbery: cannot be reprosecuted for robbery. (3) Acquitted of armed robbery: may be prosecuted for robbery by a bank officer. (4) Convicted of armed robbery: may be prosecuted for robbery by a bank officer.</dd></div>
 <div><dt>Exam scope</dt><dd>Class 23: successive prosecutions will not be tested.</dd></div>
 </dl>"""),
 ],

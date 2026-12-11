@@ -4,10 +4,21 @@ Owner: a Columbia Law student, "Criminal Adjudication", Fall 2026, Prof. Paul Sh
 page `course-concepts.html`, published by GitHub Pages at https://edyjkim.github.io/criminal-adjudication/
 (repo `edyjkim/criminal-adjudication`, branch `main`, Pages builds from the root; `index.html` redirects to the page).
 
-The previous session ran out on another Claude account on 2026-12-10/11. **When the user says "continue", do the steps
-in "On 'continue'" below, in order, then report.** The user authorized every step listed there in the previous session
-(including the history rewrite and force-push of step 1); you don't need to ask again, but stop and ask if anything
-looks different from what is described (unexpected commits on the remote, missing files, push rejected).
+**Status (2026-12-11, Mac session): Steps 1 and 2 below are DONE.** The git wipe was force-pushed (main rebuilt
+on df58920 without course materials; the old commit may still be reachable by SHA until GitHub purges it). The
+provenance review covers all units (Intro–Unit 9); every `wrong`/`misattributed` fix was verified and applied to the
+page and the data modules; general-knowledge content carries an "Outside the materials" tag (`work/review/tag_general.py`,
+rerunnable); inaccurate general content was rewritten from the materials (records marked `"applied": true`); the summary
+is `work/review/REVIEW.md` (`build_review.py` regenerates it). Every unit's data module was checked to rebuild its
+Overview and Materials byte-for-byte. View transitions were added (tab fade, drawer slide-out, drawer content swap,
+and a sequenced item → Synthesis jump). Only "Open items" below remain, plus the two "Left open" points in REVIEW.md.
+
+Mac notes: the preview server cannot read ~/Desktop (macOS privacy), so open the page as a file:// URL instead;
+`work/txt/` was regenerated from the local sources with textutil/pdftotext. The repo belongs to `edyjkim`; push over
+HTTPS with that account's gh token if the active gh account or SSH key is a different user.
+
+Earlier instructions, kept for reference: the previous session ran out on another Claude account on 2026-12-10/11 and
+listed the steps below for "continue".
 
 ---
 

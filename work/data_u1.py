@@ -12,13 +12,13 @@ B["mclaughlin"] = dict(name="<i>County of Riverside v. McLaughlin</i>", basis=P(
  "Riverside's policy violated the Fourth Amendment because it did not ensure a determination within 48 hours. Weekends and holidays do not excuse delay.",
  "<i>Gerstein</i> struck a balance: states may combine the probable-cause hearing with other proceedings such as bail and arraignment, but not indefinitely. A hearing within 48 hours can still be unreasonable if delayed for an improper reason, such as gathering more evidence to justify the arrest or ill will.",
  "Vacated and remanded.",
- "Declaratory and injunctive relief in the § 1983 class action. The Court did not decide the remedy for a delayed hearing in a criminal case.",
+ "None ordered by the Court. On remand, the lower courts were to decide whether the County's handling of early-week arrests was delay for delay's sake. The Court did not decide the remedy for a delayed hearing in a criminal case.",
  "Justice Scalia dissented: the Fourth Amendment requires the hearing as soon as the arrest's administrative steps are done, which should never take more than 24 hours. Justice Marshall dissented: the hearing must come immediately after those steps.",
  "The 48-hour rule governs nationwide. <i>Powell v. Nevada</i> (1994) held that it applies to cases pending when <i>McLaughlin</i> was decided. Federal Rule 5 requires an initial appearance \"without unnecessary delay.\""])
 B["stack"] = dict(name="<i>Stack v. Boyle</i>", basis=P("41–42") + " Class 2 also covered it", f=[
  "342 U.S. 1 (1951), U.S. Supreme Court. Opinion by Chief Justice Vinson. Justice Jackson, joined by Justice Frankfurter, concurred.",
- "Twelve defendants were charged with conspiring to advocate the violent overthrow of the government under the Smith Act. Bail was fixed at $50,000 each, far more than usual for such offenses, because four men convicted in a related case had fled.",
- "The defendants moved to reduce bail, offering evidence of their finances, families and records. The district court denied the motion without hearing evidence about them. The Court of Appeals affirmed denial of habeas corpus.",
+ "Twelve defendants were charged with conspiring to advocate the violent overthrow of the government under the Smith Act. Bail was fixed at $50,000 each, far more than usual for such offenses, The government's only evidence was that four people previously convicted under the Smith Act in New York had forfeited bail; nothing linked them to these defendants.",
+ "The defendants moved to reduce bail, offering statements about their finances, families, health and records. At a hearing, the judge examined them and the government cross-examined them; their statements went uncontradicted. The district court denied the motion. The Court of Appeals affirmed denial of habeas corpus.",
  "Was bail fixed in a uniform, high amount without reference to each defendant's circumstances \"excessive\" under the Eighth Amendment?",
  "Defendants: the amount was not based on any evidence about them. Government: the defendants were part of a conspiracy whose members had fled.",
  "The right to release before trial is conditioned on giving adequate assurance that the defendant will appear. Bail set higher than an amount reasonably calculated to ensure appearance is \"excessive.\" It must be based on standards relevant to that purpose, applied to each defendant.",
@@ -33,12 +33,12 @@ B["bandy"] = dict(name="<i>Bandy v. United States</i>", basis=P("43") + " Class 
  "Bandy was convicted of federal crimes and sought release on personal recognizance pending his appeal because he could not afford the bail that had been set.",
  "Application to the Circuit Justice for release.",
  "May a defendant be kept in jail only because he cannot afford bail?",
- "Bandy: he cannot raise the money, so the bail requirement works as detention. Government: bail is fixed by the usual standards.",
- "Justice Douglas suggested that an indigent may be denied release only when bail is the only way to ensure appearance. No man should be denied release because of indigence, and release on personal recognizance should be considered.",
- "Justice Douglas fixed bail but noted the serious constitutional question. He later granted release on Bandy's own recognizance (82 S. Ct. 11 (1961)).",
+ "Bandy: he cannot raise the money, so the bail requirement works as detention. Government: it did not object to release on a $5,000 bond, but it opposed an unsecured bond as too great a risk.",
+ "Justice Douglas suggested that an indigent may be denied release only when bail is the only way to ensure appearance. He said the right to release is heavily favored and that, in a proper case, the requirement of security for the bond may be dispensed with, because ties to the community may deter flight as well as the threat of forfeiture.",
+ "Justice Douglas denied the application without prejudice to renewing it in the Court of Appeals or the District Court. He said the right to release is heavily favored and that security may be dispensed with in a proper case.",
  "The traditional system assumes that threat of forfeiting property deters flight. \"Can an indigent be denied freedom, where a wealthy man would not, because he does not happen to have enough property to pledge for his freedom?\" For an indigent, other deterrents, such as family and job, may be enough.",
- "Bail fixed. Later release on personal recognizance.",
- "Release on conditions.",
+ "Application denied without prejudice.",
+ "None; Bandy could renew the application in the Court of Appeals or the District Court.",
  "None.",
  "Prompted the 1960s bail reform movement, including the Bail Reform Act of 1966, which favored release on recognizance."])
 B["odonnell"] = dict(name="<i>ODonnell v. Harris County</i>", basis=P("44–46") + " Class 2 also covered it", f=[
@@ -47,7 +47,7 @@ B["odonnell"] = dict(name="<i>ODonnell v. Harris County</i>", basis=P("44–46")
  "A class action by misdemeanor arrestees. The district court granted a broad preliminary injunction.",
  "Does a bail system that automatically detains indigent misdemeanor defendants who cannot pay a scheduled amount violate due process and equal protection?",
  "Arrestees: the system jails people only because they are poor. County: it follows state law setting bail amounts.",
- "Texas law creates a liberty interest in individualized bail decisions. Due process requires notice, an opportunity to be heard and present evidence, an impartial decision-maker, and a written statement of reasons, with a hearing within 48 hours of arrest. Detaining an indigent arrestee who cannot pay, when a wealthier arrestee would be released, violates equal protection.",
+ "Texas law creates a liberty interest in individualized bail decisions. Due process requires notice, an opportunity to be heard and present evidence, and an impartial decision-maker, with a hearing within 48 hours of arrest. The court declined to require a written statement of reasons. Detaining an indigent arrestee who cannot pay, when a wealthier arrestee would be released, violates equal protection.",
  "The county's procedures violated due process and equal protection, but the injunction was overbroad.",
  "Hearing officers were legally barred from mechanically applying the bail schedule, yet did so. The county must evaluate each arrestee's circumstances case by case, considering ability to pay.",
  "Affirmed in part, vacated in part, remanded to narrow the injunction.",
@@ -60,9 +60,9 @@ B["boustani"] = dict(name="<i>United States v. Boustani</i>", basis=P("47–50")
  "The district court found him a serious flight risk and denied bail twice. He appealed.",
  "Does the Bail Reform Act require a court to release a defendant who can pay for private guards to ensure his appearance?",
  "Boustani: privately funded guards reasonably assure his appearance. Government: they effectively create a private jail available only to the rich.",
- "The Bail Reform Act does not permit a two-tiered system in which defendants of lesser means are detained while wealthy defendants are released to self-funded private jails. A court may refuse such conditions, at least when the defendant is detained only for flight risk, and courts are not required to accept them.",
+ "The Bail Reform Act does not permit a two-tiered system in which defendants of lesser means are detained while wealthy defendants are released to self-funded private jails. A private-security condition is allowed only where, but for his wealth, the defendant would not have been detained. If a similarly situated defendant of lesser means would be detained, a wealthy defendant cannot buy his way out.",
  "Detention was affirmed.",
- "Fairness requires that the law protect rich and poor defendants equally. Private guards also raise practical problems: their loyalty is to the payer, and they may not be able to use force to stop flight.",
+ "Fairness requires that the law protect rich and poor defendants equally. Such conditions are \"a less onerous form of detention available only to the wealthy.\" Here the district court did not rely mainly on Boustani's wealth in finding him a flight risk, and a similarly situated defendant of lesser means would surely be detained.",
  "Affirmed.",
  "Continued detention.",
  "None noted in the packet.",
@@ -88,7 +88,7 @@ B["watkins"] = dict(name="<i>United States v. Watkins</i>", basis=P("58–67"), 
  "Watkins: courts must use a \"categorical approach\" based on the elements, and possession of ammunition does not involve a firearm. Government: the court may consider the actual conduct.",
  "The government must first establish, by a preponderance of the evidence, that it is entitled to a detention hearing under § 3142(f), which limits detention to the most serious cases. To detain, it must then show by clear and convincing evidence that no conditions will assure safety. In deciding whether an offense \"involves\" the possession or use of a firearm, a judge may consider the conduct underlying the charged offense.",
  "Watkins's conduct involved the use of a firearm, so the government was entitled to a hearing.",
- "The word \"involves\" signals that the conduct, not just the elements, matters. A categorical approach would make no sense at a detention hearing.",
+ "Under § 3142(f)(1)(A) the court applies the categorical approach and looks only at the elements; on that approach, possessing ammunition is a crime of violence. Under § 3142(f)(1)(E), the word \"involves\" refers to factual details such as a minor victim or a firearm, so the court may look at the underlying conduct.",
  "Affirmed; bail denied.",
  "Continued detention.",
  "None noted in the packet.",
@@ -136,7 +136,7 @@ ITEMS = {
  dict(k="bra-3142", g="18 U.S.C. § 3142|§ 3142|Bail Reform Act", t="18 U.S.C. § 3142 (Bail Reform Act of 1984)", m="Federal statute", s="The federal release-and-detention statute: release on recognizance or conditions unless they will not assure appearance and safety, with detention after a hearing.", src="Packet pp. 77–83 · Class 3", line=L3, html="""
 <dl class="brief-list">
 <div><dt>§ 3142(a)–(c): release</dt><dd>The default is release on personal recognizance or an unsecured bond. If that will not reasonably assure appearance or safety, the judge imposes the least restrictive conditions that will (custody of a third party, employment, travel limits, curfew, bond and so on). A judge may not impose a financial condition that results in detention.</dd></div>
-<div><dt>§ 3142(f): gateway to a detention hearing</dt><dd>On the government's motion when the charge is (A) a crime of violence, terrorism or sex trafficking; (B) an offense punishable by life or death; (C) a drug offense with a maximum of ten years or more; (D) any felony after two such convictions; or (E) a felony involving a minor victim, a firearm or other dangerous weapon, or failure to register. Or, on either party's or the judge's motion, when there is a serious risk of flight or obstruction.</dd></div>
+<div><dt>§ 3142(f): gateway to a detention hearing</dt><dd>On the government's motion when the charge is (A) a crime of violence, terrorism or sex trafficking; (B) an offense punishable by life or death; (C) a drug offense with a maximum of ten years or more; (D) any felony after two such convictions; or (E) a felony involving a minor victim, a firearm or other dangerous weapon, or failure to register. Or, on the government's motion or the judge's own motion, when there is a serious risk of flight or obstruction.</dd></div>
 <div><dt>§ 3142(e): detention</dt><dd>The judge orders detention if no conditions will reasonably assure appearance and safety. Danger must be proved by clear and convincing evidence; flight risk by a preponderance (case law). A rebuttable presumption of detention applies for serious drug and firearm offenses and repeat offenders.</dd></div>
 <div><dt>§ 3142(g): factors</dt><dd>The nature of the offense, the weight of the evidence, the defendant's history and characteristics, and the danger release would pose.</dd></div>
 <div><dt>Cases applying it</dt><dd><i>Salerno</i>, <i>Watkins</i>, <i>Daniels</i>, <i>Boustani</i>.</dd></div>
@@ -260,3 +260,8 @@ OVERVIEW = """
 </div>
 <p class="ov-lines"><span class="ov-label">Synthesis</span><a class="goto" href="#u1-l1">How quickly must an arrested person see a judge?</a><a class="goto" href="#u1-l2">How high can a court set bail?</a><a class="goto" href="#u1-l3">When can a court hold a defendant before trial because he is dangerous?</a></p>
 """
+
+# Basis notes corrected by the provenance review (Dec 2026)
+B['mclaughlin']["basis"] = "Written from the packet text (Unit 1 pp. 37–39). The district court and Ninth Circuit history, Justice Marshall's dissent and <i>Powell v. Nevada</i> come from general knowledge. Class 2 also covered it"
+B['boustani']["basis"] = 'Written from the packet text (Unit 1 pp. 47–49). Background facts and the acquittal come from general knowledge. Class 2 also covered it'
+B['bandy']["basis"] = 'Written from the packet text (Unit 1 p. 43). Class 2 also covered it<span class="gk" tabindex="0" title="Not in the course materials (general knowledge). The basis note misdescribes its source. The holding, disposition, remedy and rule draw on the 1961 follow-up opinion, which is not in the materials, and they contradict the packet opinion.">Outside the materials</span>'
