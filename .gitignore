@@ -1,7 +1,14 @@
-# Allow-list: only the published study page is tracked.
-# Course PDFs, class notes and outlines stay local and are never committed.
+# Allow-list: the page, handoff notes and working files. Course materials stay local.
 /*
 !/.gitignore
 !/index.html
 !/course-concepts.html
 !/README.md
+!/CLAUDE.md
+!/work/
+/work/txt/
+/work/ocrenv/
+!/.claude/
+/.claude/*
+!/.claude/launch.json
+__pycache__/

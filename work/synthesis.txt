@@ -1,0 +1,269 @@
+## intro
+# Which Bill of Rights guarantees bind the states?
+* Slaughterhouse Cases | 1873 | establishes | The Fourteenth Amendment's Privileges or Immunities Clause protects only a narrow set of national rights. | Because of this reading, rights were later applied to the states through the Due Process Clause instead.
+* Powell v. Alabama | 1932 | establishes | In a capital case, due process requires the state to appoint a lawyer for a defendant who cannot hire one and cannot defend himself. | The Court began reviewing state criminal trials under the Due Process Clause.
+* Palko v. Connecticut | 1937 | limits | Only rights "implicit in the concept of ordered liberty" bind the states. Under that test, the protection against double jeopardy did not. | Under this approach, each right had to be considered separately to see whether it applied to the states.
+* Benton v. Maryland | 1969 | overrules | The protection against double jeopardy binds the states. | By the end of the 1960s, the Court had applied most criminal-procedure rights to the states one at a time.
+* Timbs v. Indiana | 2019 | extends | The Eighth Amendment's ban on excessive fines binds the states. | Almost every criminal-procedure right now binds the states. The main exception is the right to a grand jury.
+
+## u1
+# How quickly must an arrested person see a judge?
+* Gerstein v. Pugh | 1975 | establishes | After an arrest without a warrant, a judge must promptly decide whether the police had probable cause to make the arrest. | This is a Fourth Amendment rule. It does not require a full hearing with lawyers and witnesses.
+* County of Riverside v. McLaughlin | 1991 | clarifies | A probable-cause decision made within 48 hours of the arrest is presumed to be prompt. After 48 hours, the government must show an emergency or other extraordinary circumstance. | Weekends and holidays do not justify a longer wait.
+# How high can a court set bail?
+* Stack v. Boyle | 1951 | establishes | Bail set higher than needed to make sure the defendant returns to court is "excessive" under the Eighth Amendment. Bail must be set for each defendant individually. | The purpose of bail is to make sure the defendant shows up for trial.
+* Bandy v. United States | 1960 | questions | Justice Douglas, deciding the application alone, questioned whether a poor defendant can be kept in jail only because he cannot afford bail. | He raised the question but did not answer it, and the Supreme Court has not answered it since.
+* O'Donnell v. Harris County | 5th Cir. 2018 | applies | Requiring money bail from people arrested for misdemeanors, without considering whether they can pay or whether other conditions would work, violated equal protection and due process. | Lower courts, not the Supreme Court, took up the question Justice Douglas raised.
+* United States v. Boustani | 2d Cir. 2019 | applies | The Bail Reform Act does not allow wealthy defendants to pay for private guards to be released while poorer defendants stay in jail. | Here the protection for poorer defendants came from the statute, not the Constitution.
+# When can a court hold a defendant before trial because he is dangerous?
+* United States v. Salerno | 1987 | establishes | Holding a defendant before trial because he is dangerous does not violate due process or the Eighth Amendment. The Bail Reform Act of 1984 allows it after a hearing in which the government proves dangerousness by clear and convincing evidence. | The Court treated this detention as a way to protect the public, not as punishment, so the protections that apply to punishment did not apply.
+* Kansas v. Hendricks | 1997 | applies | A state may keep a sex offender confined after his prison sentence ends if he is found dangerous because of a mental abnormality. | As in _Salerno_, calling the confinement protective rather than punitive decided the case.
+
+## u2
+# Can courts review a prosecutor's charging decisions?
+* Inmates of Attica v. Rockefeller | 2d Cir. 1973 | establishes | A court will not order a prosecutor to bring charges. | The decision not to prosecute is essentially beyond review by courts.
+* United States v. Batchelder | 1979 | establishes | When two statutes cover the same conduct but carry different penalties, the prosecutor may choose either one. | Choosing the harsher statute is allowed, as long as the choice is not based on race or another forbidden reason.
+* Johnson v. Pataki | N.Y. 1997 | applies | New York's governor could replace a district attorney who refused to seek the death penalty. | Courts would not review the district attorney's choice, but the governor could override it.
+# Can a judge refuse to let the prosecutor drop charges?
+* In re United States | 7th Cir. 2003 | limits | A judge may not refuse the government's request to dismiss charges just because the judge disagrees with the decision. | Rule 48(a) requires the court's permission to dismiss, but that check is weak in practice.
+# When is a prosecution unconstitutionally selective?
+* Yick Wo v. Hopkins | 1886 | establishes | A law that is neutral on its face but enforced against people because of their race violates equal protection. | Unequal enforcement can be unconstitutional even when the law itself is neutral.
+* Oyler v. Boles | 1962 | limits | Enforcing a law against some violators but not others is not unconstitutional, unless the choice rests on an unjustifiable standard such as race or religion. | Some selectivity in enforcement is normal and allowed.
+* United States v. Armstrong | 1996 | limits | Before a defendant can get discovery from the government on a selective-prosecution claim, he must show some evidence that people of another race in similar situations were not prosecuted. | That evidence is usually in the government's files, so the bar is very hard to meet.
+# What protection does grand jury review give?
+* Hurtado v. California | 1884 | establishes | The Fifth Amendment's grand jury requirement does not bind the states. | States may charge felonies without a grand jury.
+* Costello v. United States | 1956 | establishes | An indictment cannot be challenged on the ground that the grand jury heard only hearsay or too little evidence. | Courts do not look behind an indictment to check the evidence.
+* United States v. Calandra | 1974 | extends | Evidence seized illegally may be presented to a grand jury. | The rule that excludes illegally seized evidence at trial does not apply in the grand jury.
+* United States v. Mechanik | 1986 | limits | Once a trial jury convicts, a violation of the grand jury rules is treated as harmless. | The conviction shows there was enough evidence to charge, so errors in charging no longer matter.
+* Bank of Nova Scotia v. United States | 1988 | limits | Before trial, misconduct in the grand jury leads to dismissal only if it substantially influenced the decision to indict. | Even serious misconduct seldom ends a case.
+* United States v. Williams | 1992 | limits | A prosecutor does not have to show the grand jury evidence that favors the defendant. Courts may enforce existing grand jury rules but may not create new ones. | The grand jury hears only the prosecutor's side.
+# What must the indictment say, and how closely must the trial match it?
+* Bell v. United States | 1955 | establishes | Transporting two women across state lines on one trip is one violation of the Mann Act, not two. When a statute is unclear about what counts as one offense, the doubt is resolved in the defendant's favor. | This is the rule of lenity applied to counting offenses.
+* Stirone v. United States | 1960 | establishes | If the evidence or jury instructions at trial broaden the charge beyond what the indictment says, the conviction must be reversed automatically. This is called a constructive amendment. | Only a grand jury can change the charges in a federal indictment.
+* Russell v. United States | 1962 | establishes | An indictment must state the elements of the crime and enough facts to tell the defendant what he is charged with. | A missing element cannot be supplied later by a bill of particulars.
+* United States v. Miller | 1985 | limits | Proving a narrower version of the crime than the indictment charges is allowed. A difference between the indictment and the proof at trial, called a variance, leads to reversal only if it harmed the defendant. | Courts usually treat differences as variances, not constructive amendments, so _Stirone_ is rarely applied.
+* United States v. Resendiz-Ponce | 2007 | limits | An indictment for attempted illegal reentry did not need to describe the specific act the defendant took. Using the word "attempt" was enough. | Courts read indictments practically, not technically.
+# When can defendants be tried together?
+* Bruton v. United States | 1968 | establishes | At a joint trial, a confession by a co-defendant who does not testify cannot be used if it names the other defendant, even if the judge tells the jury to ignore it as to him. | The Court decided that juries cannot be expected to follow that instruction.
+* Zafiro v. United States | 1993 | limits | Defendants who blame each other are not automatically entitled to separate trials. A court should separate them only when a joint trial seriously risks harming a specific trial right. | Joint trials are favored because they are efficient.
+* Gray v. Maryland | 1998 | extends | Blacking out the defendant's name, or replacing it with "deleted," does not fix the _Bruton_ problem when the redaction obviously points to the defendant. | Redactions that draw attention to the missing name do not work.
+* Samia v. United States | 2023 | limits | A confession that replaces the defendant's name with a neutral phrase such as "the other person," given with an instruction to the jury, may be used. | Only obvious redactions violate _Bruton_.
+# Where must the case be tried?
+* United States v. Cabrales | 1998 | establishes | Venue lies where the charged conduct took place. A money-laundering case belongs where the money was laundered, not where the drug sales that produced it happened. | Courts look at the verbs in the statute to find the conduct. This is called the verb test.
+* United States v. Rodriguez-Moreno | 1999 | extends | A charge of using a gun during a crime of violence may be tried in any district where that crime of violence took place. | When the crime continues across districts, venue may lie in more than one place.
+* Smith v. United States | 2023 | limits | When a case was tried in the wrong venue, the remedy is a new trial in the right place, not an acquittal. | A venue error does not bar the government from trying again.
+* Abouammo v. United States | 2026 | applies | Venue for falsifying a document to obstruct an investigation lies where the document was falsified, which was Seattle. It does not lie where the investigation was based, which was San Francisco. | The Court returned to the verb test. A footnote suggests Congress may allow venue in more places by statute, which is hard to square with the Constitution's venue rules.
+
+## u3
+# When must the state provide a lawyer at trial?
+* Betts v. Brady | 1942 | establishes | A state must appoint a lawyer in a felony case only when special circumstances make a fair trial impossible without one. | Courts decided whether a lawyer was required case by case.
+* Gideon v. Wainwright | 1963 | overrules | A state must appoint a lawyer for any defendant charged with a felony who cannot afford one. | A case-by-case test was replaced with a clear rule.
+* Scott v. Illinois | 1979 | limits | In a misdemeanor case, a lawyer is required only if the defendant is actually sentenced to prison. | The right depends on the sentence actually imposed, not the sentence the law allows.
+* Nichols v. United States | 1994 | limits | A misdemeanor conviction obtained without a lawyer, which was valid under _Scott_, may be used to increase the sentence for a later crime. | A valid uncounseled conviction counts in later cases.
+* Alabama v. Shelton | 2002 | extends | A lawyer is also required when the defendant receives a suspended prison sentence. | A sentence that could turn into prison time counts as prison time.
+# When must the state provide a lawyer on appeal and in other proceedings?
+* Douglas v. California | 1963 | establishes | A state must appoint a lawyer for a poor defendant's first appeal, when the appeal is available as of right. | Poor defendants are entitled to the same first appeal that wealthier defendants can pay for.
+* Gagnon v. Scarpelli | 1973 | limits | At a hearing to revoke probation, a lawyer is required only in some cases, decided case by case. | The clear rule of _Gideon_ does not extend to every proceeding.
+* Ross v. Moffitt | 1974 | limits | A state need not appoint a lawyer for later appeals that the higher court may choose whether to hear. | The right ends after the first appeal.
+* Fuller v. Oregon | 1974 | applies | A state may require a convicted defendant who later becomes able to pay to repay the cost of his appointed lawyer. | The right to a free lawyer does not guarantee that the lawyer stays free.
+* Ake v. Oklahoma | 1985 | extends | When the defendant's sanity is a significant issue at trial, the state must provide a psychiatrist to help the defense. | The right to help at state expense can extend beyond a lawyer.
+* Halbert v. Michigan | 2005 | extends | A state must appoint a lawyer for a defendant who pleaded guilty and seeks the first level of appellate review. | The _Douglas_ rule applies even after a guilty plea.
+# Can a defendant represent himself?
+* Faretta v. California | 1975 | establishes | A defendant has a right to represent himself if he gives up the right to a lawyer knowingly and intelligently. The court should warn him about the dangers of doing so. | The right to a lawyer belongs to the defendant, who may refuse it.
+* McKaskle v. Wiggins | 1984 | limits | A court may appoint a standby lawyer over the defendant's objection, as long as the defendant keeps control of his defense. | Self-representation can be supervised.
+* Indiana v. Edwards | 2008 | limits | A state may require a lawyer for a defendant who is competent to stand trial but too mentally ill to conduct the trial himself. | The right gives way when the defendant cannot conduct a fair trial.
+# When is a lawyer's performance so poor that the conviction must be reversed?
+* Cuyler v. Sullivan | 1980 | establishes | A defendant whose lawyer had a conflict of interest must show that the conflict actually affected the lawyer's work. He does not have to show that it changed the outcome. | Conflicts get an easier test than other failures.
+* Strickland v. Washington | 1984 | establishes | To show ineffective assistance, the defendant must prove two things. First, the lawyer's work fell below an objective standard of reasonableness. Second, there is a reasonable probability that the result would have been different without the errors. | A reasonable probability is less than "more likely than not," but the test is still hard to meet.
+* United States v. Cronic | 1984 | limits | Harm to the defendant is presumed only when he had no real lawyer at all, such as when counsel was entirely absent or did not test the prosecution's case. | Outside those rare cases, _Strickland_'s test applies.
+* Hurrell-Harring v. State of New York | N.Y. 2010 | applies | Defendants could sue New York, claiming that its public defense system was so underfunded that it effectively denied them lawyers. | Problems across a whole system can be challenged before any trial, not only one case at a time.
+* Hinton v. Alabama | 2014 | applies | A lawyer who hired an inadequate expert because he wrongly believed the law capped the money available performed deficiently. | Not knowing the basic law that affects a case is deficient performance.
+* Garza v. Idaho | 2019 | extends | When a defendant asks his lawyer to file an appeal and the lawyer does not, harm is presumed, even if the defendant signed an appeal waiver. | Justice Thomas's dissent questions whether the Sixth Amendment was originally meant to guarantee effective appointed lawyers at all.
+# Which decisions belong to the defendant, and which to the lawyer?
+* Gonzalez v. United States | 2008 | establishes | A lawyer may agree, without the defendant's own consent, to have a magistrate judge preside over jury selection. | Lawyers control decisions about how to run the trial.
+* McCoy v. Louisiana | 2018 | limits | A defendant may forbid his lawyer from telling the jury he is guilty, even if the lawyer thinks that is the best strategy. Overriding him requires a new trial without any showing of harm. | The goal of the defense belongs to the defendant.
+# Can a court stop a defendant from talking to his lawyer during trial?
+* Geders v. United States | 1976 | establishes | A court may not bar a defendant from talking to his lawyer during an overnight recess. | Overnight recesses are when lawyers and clients plan strategy.
+* Perry v. Leeke | 1989 | limits | A court may bar the defendant from talking to his lawyer during a short recess while he is testifying. | The rule protects strategy discussions, not coaching during testimony.
+
+## u4
+# What evidence must the prosecution disclose?
+* Jencks v. United States | 1957 | establishes | The defense is entitled to see a government witness's earlier statements to use in cross-examination. | Congress then wrote this into the Jencks Act. Rule 26.2 now applies it to defense witnesses too.
+* Brady v. Maryland | 1963 | establishes | The prosecution violates due process when it hides evidence that is favorable to the defendant and important to guilt or punishment. It does not matter whether the prosecutor acted in good faith. | The duty applies whether or not the defense asked for the evidence.
+* Giglio v. United States | 1972 | extends | Evidence that could be used to attack a government witness's credibility, such as a promise of leniency, is covered by _Brady_. | Impeachment evidence counts as favorable evidence.
+* United States v. Bagley | 1985 | clarifies | Hidden evidence is important enough to matter only if there is a reasonable probability that disclosing it would have changed the result. | The remedy is a new trial, and the Court limited when that remedy is available.
+* Arizona v. Youngblood | 1988 | limits | When police fail to preserve evidence that might have helped the defense, due process is violated only if they acted in bad faith. | Lost evidence is treated differently from hidden evidence. _State v. Morales_ (Conn. 1995) rejected this rule under the state constitution.
+* Kyles v. Whitley | 1995 | clarifies | Whether hidden evidence was important is judged on all of it together, not item by item. The prosecutor is responsible for evidence known to the police. | The prosecutor cannot avoid the duty by not asking the police.
+* Wood v. Bartholomew | 1995 | limits | Polygraph results that could not have been used at trial were not important enough to require disclosure. | Evidence that cannot be used at trial rarely meets the _Bagley_ test.
+* Glossip v. Oklahoma | 2025 | applies | The prosecution violated due process when it let its key witness testify falsely and did not correct him. | Knowingly allowing false testimony is treated more strictly than failing to disclose evidence.
+# What must the defense disclose?
+* Williams v. Florida | 1970 | establishes | A state may require the defense to give notice of an alibi and the witnesses who will support it. | Requiring the defense to disclose information before trial does not violate the right against self-incrimination.
+* Taylor v. Illinois | 1988 | extends | A court may bar a defense witness from testifying as a sanction for the defense's failure to disclose the witness. | Even the right to present witnesses can be limited to enforce discovery rules.
+# How fast must the case go to trial?
+* Klopfer v. North Carolina | 1967 | establishes | The Sixth Amendment right to a speedy trial binds the states. | Leaving a charge pending indefinitely violates the right.
+* Barker v. Wingo | 1972 | establishes | Courts decide speedy-trial claims by weighing four factors: how long the delay was, why it happened, whether the defendant asked for a trial, and how the delay harmed him. | No single factor decides the case.
+* Strunk v. United States | 1973 | clarifies | The only remedy for a speedy-trial violation is dismissal of the charges. A court of appeals had reduced the sentence instead, and the Supreme Court rejected that. | Because the remedy is so drastic, courts are slow to find a violation.
+* United States v. Lovasco | 1977 | limits | Delay before charges are filed is governed by due process, not the speedy-trial right. The defendant must show that the delay harmed him and that the government had an improper reason for it. | Investigative delay is allowed.
+* United States v. MacDonald | 1982 | limits | The speedy-trial right does not apply while charges are dismissed. | The right protects people who are under charge, not people who are only under investigation.
+* United States v. Loud Hawk | 1986 | limits | Time spent on a government appeal, while the defendants were not under indictment or held, does not count toward speedy-trial delay. | The clock runs only while the defendant is formally accused.
+* Doggett v. United States | 1992 | applies | An eight-and-a-half-year delay caused by government negligence violated the right, even without proof of specific harm. | A long enough delay creates a presumption of harm.
+# When does a defendant have a right to a jury?
+* Duncan v. Louisiana | 1968 | establishes | The right to a jury trial in serious criminal cases binds the states. | The jury protects defendants against overzealous prosecutors and biased judges.
+* Baldwin v. New York | 1970 | clarifies | Any crime punishable by more than six months in prison is serious enough to require a jury. | The six-month line separates serious crimes from petty ones.
+* Blanton v. City of North Las Vegas | 1989 | limits | A crime with a maximum sentence of six months or less is presumed petty, so there is no jury right unless other penalties are unusually severe. | The legislature's choice of penalty decides whether there is a jury right.
+* Lewis v. United States | 1996 | limits | A defendant tried for several petty offenses together has no jury right, even if the sentences could add up to more than six months. | The right depends on the penalty for each offense, not the total.
+# How large must a jury be, and must it be unanimous?
+* Williams v. Florida | 1970 | establishes | A jury of six people is permitted. | The traditional number of twelve is not required by the Constitution.
+* Ballew v. Georgia | 1978 | limits | A jury of five people is not permitted. | The Court relied on studies showing that smaller juries deliberate worse.
+* Burch v. Louisiana | 1979 | limits | A six-person jury must be unanimous. | Smaller juries need unanimity.
+* Ramos v. Louisiana | 2020 | overrules | A jury must be unanimous to convict of a serious crime in state courts as well as federal courts. | Earlier the Court had allowed non-unanimous state verdicts.
+* Khorrami v. Arizona | 2022 | questions | Justice Gorsuch, dissenting from the Court's refusal to hear the case, argued that _Williams_ should be overruled and twelve jurors required. | It is a signal that _Williams_ may be reconsidered.
+# Can a defendant waive a jury, or ask the jury to ignore the law?
+* Sparf v. United States | 1895 | establishes | A jury does not have the right to decide the law. The judge need not tell the jury it may acquit despite the evidence. | Juries can acquit against the evidence, but no one tells them so.
+* Patton v. United States | 1930 | establishes | A defendant may give up the right to a jury. | The jury right protects the defendant, so he can waive it.
+* Singer v. United States | 1965 | limits | There is no right to be tried by a judge alone. Under Rule 23(a), a jury waiver requires the government's consent and the court's approval. | The government can insist on a jury.
+* United States v. Dougherty | D.C. Cir. 1972 | applies | The judge properly refused to tell the jury it could acquit despite the evidence, a practice called jury nullification. | Telling juries about nullification would invite it.
+# How must the jury pool be drawn?
+* Taylor v. Louisiana | 1975 | establishes | The jury pool must be drawn from a fair cross-section of the community. Excluding women violated the Sixth Amendment. | The requirement applies to the pool, not to the final jury.
+* Berghuis v. Smith | 2010 | limits | The Supreme Court has never set a method for measuring whether a group is underrepresented in the pool. | Justice Thomas, concurring, questioned whether the fair-cross-section requirement fits the original meaning of the Sixth Amendment.
+# When can lawyers strike jurors because of race?
+* Swain v. Alabama | 1965 | establishes | Striking jurors because of race violates equal protection, but the defendant had to show a pattern of strikes across many cases. | That proof was almost impossible to gather, so the rule had little effect.
+* Batson v. Kentucky | 1986 | overrules | A defendant can challenge the strikes in his own case. First, he shows that the strikes suggest discrimination. Second, the prosecutor gives a race-neutral reason. Third, the judge decides whether the strikes were discriminatory. | The remedy, seating the juror or restarting jury selection, is manageable, so the Court could broaden the right.
+* Powers v. Ohio | 1991 | extends | A defendant may challenge race-based strikes even if he is not the same race as the struck juror. | The right also belongs to the excluded juror.
+* Georgia v. McCollum | 1992 | extends | The defense, too, may not strike jurors because of race. | The rule binds both sides.
+* Davis v. Minnesota | 1994 | limits | The Supreme Court declined to hear a case asking whether strikes based on religion are also forbidden. | The Court has not extended _Batson_ to religion.
+* Purkett v. Elem | 1995 | limits | The race-neutral reason given at the second step does not have to be persuasive or even sensible. | The second step is easy to meet, which weakens the rule.
+* Flowers v. Mississippi | 2019 | applies | A prosecutor's history of striking Black jurors across six trials of the same defendant showed discrimination. | The Court, with _Miller-El_, _Snyder_ and _Foster_, has reversed only in extreme cases.
+* Washington General Rule 37 | 2018 | extends | A Washington court rule asks whether an objective observer could view race as a factor in a strike, and lists reasons that are presumed invalid. | The rule addresses unconscious bias, which _Batson_ does not reach.
+# What must the jury find, and how sure must it be?
+* In re Winship | 1970 | establishes | Due process requires proof beyond a reasonable doubt of every element of the crime. | The standard reflects the view that convicting an innocent person is worse than acquitting a guilty one.
+* United States v. Powell | 1984 | establishes | Courts do not overturn a conviction because it is inconsistent with an acquittal on another count. | The inconsistency may reflect jury leniency, which courts do not second-guess.
+* Schad v. Arizona | 1991 | limits | Jurors need not agree on which way the defendant committed the crime, such as premeditation or felony murder, as long as they agree he committed it. | Unanimity is required on the crime, not on every fact.
+# Which facts must a jury decide at sentencing?
+* McMillan v. Pennsylvania | 1986 | establishes | A judge may find a fact that triggers a mandatory minimum sentence, if the fact does not raise the maximum. | The legislature could call a fact a sentencing factor and give it to the judge.
+* Almendarez-Torres v. United States | 1998 | establishes | A judge may decide that the defendant has a prior conviction, even when the conviction raises the maximum sentence. | This prior-conviction exception survives all the later cases.
+* Apprendi v. New Jersey | 2000 | establishes | Other than a prior conviction, any fact that raises the maximum sentence must be decided by a jury beyond a reasonable doubt. | Calling a fact a sentencing factor does not take it away from the jury.
+* Ring v. Arizona | 2002 | extends | A jury must decide the facts that make a defendant eligible for the death penalty. | The rule applies to capital sentencing.
+* Blakely v. Washington | 2004 | extends | The relevant maximum is the highest sentence the judge could give based only on the facts the jury found or the defendant admitted. | The relevant maximum can be lower than the maximum written in the statute.
+* United States v. Booker | 2005 | applies | Mandatory federal Sentencing Guidelines violated the jury right. To fix this, the Court made the Guidelines advisory. | A second majority chose the remedy, which avoided requiring juries for Guidelines facts.
+* Rangel-Reyes v. United States | 2006 | questions | Justice Thomas, dissenting from the Court's refusal to hear the case, argued that _Almendarez-Torres_ should be overruled. | Justice Thomas cast the deciding vote in _Almendarez-Torres_ and later rejected it.
+* Cunningham v. California | 2007 | applies | California's system, in which a judge raised the sentence above the middle term based on facts the judge found, violated the jury right. | _Blakely_ applies to any system that requires judicial fact-finding to raise a sentence.
+* Oregon v. Ice | 2009 | limits | A judge may decide the facts that determine whether sentences run one after another or at the same time. | The rule does not reach decisions that judges traditionally made.
+* Southern Union Co. v. United States | 2012 | extends | A jury must decide facts that raise the maximum criminal fine. | Fines are punishment, so the rule applies to them.
+* Alleyne v. United States | 2013 | overrules | A jury must also decide any fact that raises the minimum sentence. This overruled the 2002 case that had followed _McMillan_. | The jury rule now covers both ends of the sentencing range.
+* Erlinger v. United States | 2024 | extends | A jury must decide whether a defendant's earlier crimes happened on separate occasions, which the Armed Career Criminal Act requires for its 15-year minimum sentence. | The prior-conviction exception covers only whether a conviction exists and what crime it was for. [brief:erlinger]
+* Rimlawi v. United States | 2025 | questions | Justice Gorsuch, dissenting from the Court's refusal to hear the case, argued that a jury may have to decide the facts behind restitution orders. | Restitution may be the next area for the _Apprendi_ rule.
+# Can the jury hold the defendant's silence against him?
+* Griffin v. California | 1965 | establishes | Neither the prosecutor nor the judge may suggest to the jury that a defendant's decision not to testify is evidence of guilt. | Commenting on silence would penalize the right to remain silent.
+* Carter v. Kentucky | 1981 | extends | If the defendant asks, the judge must tell the jury not to draw any conclusion from his decision not to testify. | The defendant can choose whether to have the instruction.
+
+## u5
+# What can the judge consider at sentencing?
+* Williams v. New York | 1949 | establishes | A sentencing judge may rely on information from outside the trial, including hearsay, and the defendant has no right to confront its sources. | Sentencing has traditionally been flexible and informal.
+* United States v. Watts | 1997 | extends | A judge may consider conduct the jury acquitted the defendant of, if the judge finds it by a preponderance of the evidence. | The Sentencing Commission amended the Guidelines in 2024 to exclude acquitted conduct from the calculation.
+# How do the federal Sentencing Guidelines work?
+* Mistretta v. United States | 1989 | establishes | Congress could create the Sentencing Commission and give it power to write sentencing guidelines. | The Guidelines were valid as a matter of separation of powers.
+* United States v. Booker | 2005 | limits | After _Booker_, the Guidelines are advisory. Judges calculate the Guidelines range and then may impose a different sentence, which appeals courts review for reasonableness. | The Guidelines still strongly influence sentences, but judges are not bound by them.
+* United States v. Adelson | S.D.N.Y. 2006 | applies | Judge Rakoff refused to follow the Guidelines range in a fraud case, finding that the loss amount drove the range to an irrational result. | Advisory Guidelines let judges reject results they find unjust.
+# When can a prisoner be released early?
+* United States v. Beck | M.D.N.C. 2019 | applies | Under the First Step Act, a prisoner may ask the court directly for early release for "extraordinary and compelling reasons." The court granted release to a prisoner whose cancer treatment had been badly delayed. | The First Step Act let prisoners file without waiting for the Bureau of Prisons.
+* Rutherford v. United States | 2026 | limits | A change in sentencing law that Congress chose not to make retroactive is not an extraordinary and compelling reason for early release. | Early release focuses on a prisoner's personal circumstances, such as age, illness or family. A mandatory minimum sentence cannot be a reason either.
+* Fernandez v. United States | 2026 | limits | Doubts about whether a prisoner was rightly convicted are not a reason for early release. Those claims must go through federal habeas proceedings under § 2255. | Early release cannot be used to get around the limits on habeas.
+# Who counts as a crime victim?
+* United States v. Antrobus | 10th Cir. 2008 | applies | Under the Crime Victims' Rights Act, the family of a person killed with a gun was not a "victim" of the defendant who had illegally sold the gun to the killer. | A victim must be directly and closely harmed by the defendant's crime.
+# When is a sentence cruel and unusual?
+* Weems v. United States | 1910 | establishes | A punishment can be cruel and unusual if it is far out of proportion to the crime. | This is the origin of the proportionality principle.
+* State v. Fain | Wash. 1980 | applies | A life sentence under a habitual-offender law for three minor property crimes was cruel and unusual under the Washington constitution. | State constitutions can protect more than the federal one.
+* Harmelin v. Michigan | 1991 | limits | A mandatory life sentence without parole for possessing a large amount of cocaine was not cruel and unusual. | Justice Kennedy's concurrence, which became the governing test, bars only sentences grossly out of proportion to the crime.
+
+## u6
+# What makes a guilty plea valid?
+* Boykin v. Alabama | 1969 | establishes | The record must show that the defendant pleaded guilty voluntarily and understood what he was giving up. | A silent record cannot support a guilty plea.
+* North Carolina v. Alford | 1970 | extends | A defendant may plead guilty while saying he is innocent, if the record contains strong evidence of guilt. | The plea is valid because it is a rational choice, not because the defendant admits guilt.
+* United States v. Werker | 2d Cir. 1976 | limits | A judge may not tell the defendant what sentence he would give before the defendant decides whether to plead guilty. | Rule 11 keeps judges out of plea negotiations.
+# How much pressure can the government put on a defendant to plead guilty?
+* United States v. Jackson | 1968 | establishes | A law that allowed the death penalty only for defendants who chose a jury trial was unconstitutional, because it penalized the jury right. | A penalty designed to discourage a trial can be unconstitutional.
+* North Carolina v. Pearce | 1969 | establishes | When a judge gives a harsher sentence after a defendant wins a new trial, the reasons must appear on the record. Otherwise the court presumes the judge was punishing the defendant for appealing. | The presumption protects the right to appeal.
+* Brady v. United States | 1970 | limits | A guilty plea is not involuntary just because the defendant feared a harsher sentence if he went to trial. | This decision allows plea bargaining to continue.
+* Blackledge v. Perry | 1974 | extends | A prosecutor may not bring a more serious charge because the defendant appealed. | The presumption of vindictiveness also applies to prosecutors.
+* Bordenkircher v. Hayes | 1978 | limits | A prosecutor may threaten more serious charges if the defendant refuses a plea offer, and then bring them. | During plea bargaining, the prosecutor's threats are part of the negotiation, not punishment.
+* United States v. Goodwin | 1982 | limits | A prosecutor who adds charges before trial is not presumed to be acting vindictively. | Before trial, the prosecutor's view of the case may change for legitimate reasons.
+* Wasman v. United States | 1984 | limits | A harsher sentence after a retrial is permitted when it rests on a conviction entered after the first sentence. | New information can justify a harsher sentence.
+* Texas v. McCullough | 1986 | limits | The _Pearce_ presumption does not apply when a different judge or jury imposes the second sentence. | The presumption applies only when vindictiveness is realistically likely.
+# What happens when the government breaks a plea promise?
+* Santobello v. New York | 1971 | establishes | When the prosecutor breaks a promise made in a plea agreement, the court must either enforce the promise or let the defendant withdraw his plea. | Plea agreements are enforced like contracts.
+* United States v. Benchimol | 1985 | limits | A prosecutor who agreed to recommend a sentence did not have to recommend it enthusiastically or explain the reasons. | Courts enforce only what the agreement actually says.
+# What must the defendant be told before pleading guilty?
+* United States v. Ruiz | 2002 | establishes | The prosecution does not have to disclose evidence that could be used to attack its witnesses' credibility before the defendant pleads guilty. | The _Brady_ duty mainly protects the fairness of trials.
+* Padilla v. Kentucky | 2010 | establishes | A defense lawyer must tell a client who is not a citizen when a guilty plea will lead to deportation. | The right to effective assistance applies to advice about pleas.
+* Missouri v. Frye | 2012 | extends | A defense lawyer must tell the client about formal plea offers from the prosecution. | Since most cases end in pleas, the bargaining stage is where effective assistance matters most.
+* Lafler v. Cooper | 2012 | extends | Bad advice that leads a defendant to reject a plea offer and receive a harsher sentence after trial can be ineffective assistance. | A fair trial does not cure a lost plea offer.
+* Alvarez v. City of Brownsville | 5th Cir. 2018 | applies | The court held there is no constitutional right to evidence of innocence before pleading guilty. Judge Higginson, concurring, questioned that result. | The Supreme Court has not decided whether favorable evidence, as opposed to impeachment evidence, must be disclosed before a plea.
+
+## u7
+# When can the defendant be retried after a mistrial?
+* Allen v. United States | 1896 | establishes | A judge may urge a deadlocked jury to keep deliberating and to reconsider their views. | The instruction tries to avoid a mistrial.
+* Illinois v. Somerville | 1973 | establishes | When a judge declares a mistrial over the defendant's objection, a retrial is allowed only if there was "manifest necessity" for the mistrial. | The test is flexible and depends on the facts.
+* Arizona v. Washington | 1978 | applies | A judge's decision to declare a mistrial after defense counsel's improper opening statement deserved great deference. | Courts defer to the trial judge's view of possible jury bias.
+* Crist v. Bretz | 1978 | establishes | In a jury trial, jeopardy begins when the jury is sworn. In a trial before a judge, it begins when the first witness is sworn. | Before that point, the double jeopardy protection does not apply.
+* Oregon v. Kennedy | 1982 | limits | When the defendant asks for the mistrial, a retrial is barred only if the prosecutor intended to provoke the mistrial. | Prosecutorial misconduct alone is not enough.
+# When can the defendant be retried after an acquittal?
+* Fong Foo v. United States | 1962 | establishes | An acquittal is final, even if it rests on a serious error. | No exception exists for wrongful acquittals.
+* United States v. Wilson | 1975 | limits | The government may appeal a ruling for the defendant made after a guilty verdict, because winning the appeal would only reinstate the verdict. | The issue is whether a second trial would be needed.
+* United States v. Scott | 1978 | limits | The government may appeal a dismissal granted at the defendant's request during trial, if the dismissal was not based on guilt or innocence. | A ruling on a legal defense is different from an acquittal.
+* McElrath v. Georgia | 2024 | applies | An acquittal cannot be retried, even when it seems inconsistent with a guilty verdict on another count. | The jury's acquittal is final, whatever the reason for it.
+# When can the defendant be retried after a conviction is reversed?
+* United States v. Ball | 1896 | establishes | A defendant whose conviction is reversed on appeal may be retried. | The defendant's own appeal allows the second trial.
+* Burks v. United States | 1978 | limits | A retrial is barred when the conviction was reversed because the evidence was insufficient. | A reversal for insufficient evidence counts as an acquittal.
+* Lockhart v. Nelson | 1988 | limits | When evidence was wrongly admitted, the court counts that evidence in deciding whether there was enough to convict. | If there was enough evidence including the wrongly admitted evidence, a retrial is allowed.
+* Smith v. United States | 2023 | applies | A defendant whose conviction is reversed for improper venue may be retried in the proper venue. | Venue errors do not bar retrial.
+# When can one act be punished more than once in the same trial?
+* Blockburger v. United States | 1932 | establishes | Two statutes describe different offenses if each requires proof of a fact that the other does not. | This is the basic test for whether two charges are the same offense.
+* Missouri v. Hunter | 1983 | limits | Multiple punishments for one act are permitted when the legislature clearly intended them. | In a single trial, double jeopardy protects only against punishment the legislature did not intend.
+* Barrett v. United States | 2026 | applies | A defendant may not be convicted under both § 924(c) and § 924(j) for the same act, because the two offenses fail the _Blockburger_ test and Congress did not clearly intend otherwise. | The _Blockburger_ test creates a presumption that Congress intended only one punishment.
+# When does an earlier trial bar a later one?
+* Ashe v. Swenson | 1970 | establishes | When a jury has necessarily decided a fact in the defendant's favor, the government may not try him again on a charge that depends on that fact. | Double jeopardy includes a form of collateral estoppel.
+* Harris v. Washington | 1971 | applies | After the defendant was acquitted of a murder committed with a mailed bomb, the state could not try him for another person's injury from the same bomb. | Once the jury has decided who sent the bomb, that question cannot be tried again.
+* Harris v. Oklahoma | 1977 | applies | After a conviction for felony murder, the defendant may not be tried for the robbery underlying it. | The underlying felony is part of felony murder.
+* Currier v. Virginia | 2018 | limits | A defendant who agrees to separate trials cannot later claim that the second trial is barred. | Consenting to severance waives the protection.
+# Can two governments prosecute the same act?
+* Gamble v. United States | 2019 | establishes | The federal government and a state may each prosecute the same conduct, because each is a separate sovereign. | The dual-sovereignty doctrine was reaffirmed.
+
+## u8
+# When can a defendant appeal before the case ends?
+* Abney v. United States | 1977 | establishes | A defendant may appeal immediately when the trial court rejects a double jeopardy claim. | The right protects against being tried at all, so waiting until after trial would be too late.
+* Midland Asphalt Corp. v. United States | 1989 | limits | A claim that grand jury secrecy was violated cannot be appealed before trial. | Only rights not to be tried at all qualify for an immediate appeal.
+# What errors can be raised for the first time on appeal?
+* United States v. Olano | 1993 | establishes | An error not raised at trial can be corrected on appeal only if it is an error, it is plain, it affected the defendant's substantial rights, and it seriously affects the fairness, integrity or public reputation of the courts. | An error the defendant intentionally waived cannot be raised at all.
+* United States v. Dominguez Benitez | 2004 | applies | A defendant claiming a Rule 11 error in his plea must show a reasonable probability that he would not have pleaded guilty without the error. | Justice Scalia, concurring, criticized the "reasonable probability" standard as unclear.
+* Class v. United States | 2018 | limits | A guilty plea does not by itself bar a defendant from claiming on appeal that the statute he was convicted under is unconstitutional. | Some claims survive a guilty plea.
+* Hunter v. United States | 2026 | limits | A defendant's promise in a plea agreement not to appeal his sentence cannot be enforced when enforcing it would cause a miscarriage of justice. | The exception covers egregious errors, such as a sentence above the legal maximum or one based on race.
+# Which errors require reversal?
+* Kotteakos v. United States | 1946 | establishes | An error that does not violate the Constitution is harmless unless it had a "substantial and injurious effect" on the verdict. | The test asks how the error affected the jury.
+* Chapman v. California | 1967 | establishes | An error that violates the Constitution can be harmless, but only if the government proves beyond a reasonable doubt that it did not affect the verdict. | Constitutional errors get a stricter test.
+* Harrington v. California | 1969 | applies | A _Bruton_ error was harmless because the other evidence of guilt was overwhelming. | Courts can focus on the strength of the evidence rather than the error.
+* Sullivan v. Louisiana | 1993 | limits | A defective instruction on reasonable doubt can never be harmless. | Without a valid verdict, there is nothing to test for harmlessness. Such errors are called structural.
+* Neder v. United States | 1999 | limits | Leaving an element out of the jury instructions can be harmless. | Most instructional errors are not structural.
+* Weaver v. Massachusetts | 2017 | limits | Closing the courtroom to the public is a structural error on direct appeal. When it is raised later as a claim of ineffective assistance, the defendant must show harm. | How a claim is raised affects whether harm must be proved.
+# When do new rules apply to cases already decided?
+* Griffith v. Kentucky | 1987 | establishes | A new rule of criminal procedure applies to all cases still on direct appeal when it is announced. | Cases still on appeal benefit from new rules.
+
+## u9
+# How broadly can federal courts review state convictions?
+* Brown v. Allen | 1953 | establishes | Federal courts may reconsider constitutional claims that state courts have already rejected. | This greatly expanded federal habeas review.
+* Fay v. Noia | 1963 | extends | A prisoner may raise a claim in federal court even if he did not raise it in state court, unless he deliberately bypassed the state procedure. | This was the broadest point of federal habeas review.
+* Stone v. Powell | 1976 | limits | A prisoner may not raise a Fourth Amendment claim in federal habeas if the state courts gave him a full and fair chance to raise it. | Withrow v. Williams (1993) did not extend this rule to _Miranda_ claims.
+# What happens when a prisoner failed to follow state procedure?
+* Wainwright v. Sykes | 1977 | overrules | A prisoner who did not follow state procedural rules may raise the claim in federal court only if he shows cause for the failure and harm from the error. | This replaced the _Fay_ standard.
+* Murray v. Carrier | 1986 | limits | A lawyer's mistake is cause only if it amounts to ineffective assistance. | Ordinary lawyer error does not excuse a procedural default.
+* Schlup v. Delo | 1995 | limits | A prisoner who shows he is probably innocent may have his defaulted claims heard. | Actual innocence is an exception to the procedural rules.
+* Shinn v. Ramirez | 2022 | limits | A federal court may not consider new evidence in habeas because a state post-conviction lawyer failed to develop it. | The prisoner bears the consequences of his post-conviction lawyer's failures.
+# Do new rules apply to convictions that are already final?
+* Teague v. Lane | 1989 | establishes | New rules of criminal procedure generally do not apply to convictions that were final before the rule was announced. | Finality limits retroactivity.
+* Edwards v. Vannoy | 2021 | limits | _Ramos_'s unanimity rule does not apply to final convictions. No new procedural rule applies retroactively in federal habeas. | The exception for "watershed" rules no longer exists.
+# How much must federal courts defer to state courts?
+* Williams v. Taylor | 2000 | establishes | Under the 1996 habeas statute (AEDPA, § 2254(d)), a federal court may grant relief only if the state court's decision was contrary to, or an unreasonable application of, clearly established Supreme Court law. | An incorrect decision is not enough. It must be unreasonable.
+* Harrington v. Richter | 2011 | extends | Relief is barred if fair-minded judges could disagree about whether the state court was correct. | The standard is very hard to meet.
+# How is harmless error judged in habeas?
+* Brecht v. Abrahamson | 1993 | establishes | In federal habeas, a constitutional error is harmless unless it had a "substantial and injurious effect" on the verdict. | The test is more lenient to the state than the _Chapman_ test used on direct appeal.
+* Brown v. Davenport | 2022 | extends | A prisoner claiming harmful error must satisfy both the _Brecht_ test and the AEDPA standard. | Each of the two hurdles must be cleared separately.

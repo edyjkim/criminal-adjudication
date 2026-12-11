@@ -1,0 +1,28 @@
+import sys
+p = sys.argv[1]; s = open(p, encoding="utf8").read()
+R = {
+"ANTROBUS_CITE": "519 F.3d 1123 (10th Cir. 2008) (reported as <i>In re Antrobus</i>). Order of the panel denying mandamus. Judge Tymkovich concurred.",
+"ANTROBUS_FACTS": "On February 12, 2007, Sulejman Talovic killed five people, including Vanessa Quinn, at the Trolley Square mall in Salt Lake City, and was killed at the scene. One of his guns was a handgun he had bought from Mackenzie Hunter in summer 2006, when Talovic was a juvenile (under 18). Hunter pleaded guilty to transferring a handgun to a juvenile, 18 U.S.C. § 922(x)(1). The district court found Hunter did not know Talovic's intentions; at most he surmised Talovic might use the gun to rob a bank.",
+"ANTROBUS_PP": "Quinn's parents, Sue and Ken Antrobus, asked the district court to recognize her as a victim of Hunter's crime so they could exercise her rights under the Crime Victims' Rights Act (CVRA), 18 U.S.C. § 3771, including the right to be reasonably heard at sentencing and to restitution. The court denied the motion. They petitioned the Tenth Circuit for a writ of mandamus (an order directing a lower court to act), as the CVRA permits, days before Hunter's sentencing.",
+"ANTROBUS_ISSUE": "Was Vanessa Quinn a \"crime victim\" of Hunter's illegal sale of a handgun to a juvenile, meaning a person \"directly and proximately harmed\" by that offense?",
+"ANTROBUS_ARGS": "The Antrobuses: under ordinary but-for and proximate-cause rules, the illegal sale caused Quinn's death. Hunter: Talovic's rampage was an independent, intervening cause, and the record did not even show that Hunter's gun killed Quinn.",
+"ANTROBUS_RULE": "The CVRA defines a crime victim as \"a person directly and proximately harmed as a result of the commission of a Federal offense.\" The harm must flow from the specific offense of conviction, judged by traditional causation principles. On mandamus, the petitioners had to show that their right to the writ was \"clear and indisputable.\"",
+"ANTROBUS_HOLDING": "Mandamus denied. The court could not say the district court was clearly wrong in holding that Quinn was not a victim of Hunter's offense.",
+"ANTROBUS_REASONING": "The district court found Hunter's offense and the killings \"too factually and temporally attenuated,\" with Talovic's acts an independent, intervening cause (following <i>United States v. Sharp</i>, the only analogous CVRA case). Given the finding that Hunter did not know Talovic's intentions, ruling for the Antrobuses would mean holding that selling a gun to a minor is per se the proximate cause of later injuries to third persons. Common-law authority on that question is mixed and undeveloped. The statute Hunter violated reflects the foreseeability of misuse of guns by juveniles, but the Antrobuses had not shown Talovic was still a juvenile when he killed, more than seven months later.",
+"ANTROBUS_DISP": "Petition for writ of mandamus denied.", "ANTROBUS_REMEDY": "None. Hunter was sentenced without the Antrobuses being heard as victims.",
+"ANTROBUS_SEP": "Judge Tymkovich concurred: the process failed the victim. The district court and the government should have given the family reasonable access to evidence, as the CVRA requires the government to make its best efforts to accord victims their rights. Evidence that Hunter knew Talovic was a minor, that the gun was stolen, that Hunter heard Talovic intended a bank robbery, and that the shooting was not too remote could have shown that the killing was a foreseeable result, and a foreseeable intervening cause does not break proximate cause.",
+"ANTROBUS_SUB": "Not stated in the packet excerpt.",
+"ANTROBUS_S": "The parents of a woman killed with a gun illegally sold to a juvenile were not shown to be \"crime victims\" of the seller's offense, because the killer's acts were an intervening cause.",
+"RUMMEL_ARG_S": "Justices Burger, White and Stewart press Rummel's counsel on where a proportionality line could be drawn: welfare-check theft, embezzlement, tax evasion, con men, and how many offenses.",
+"RUMMEL_ARG_HTML": """
+<dl class="brief-list">
+<div><dt>Content</dt><dd>Counsel argued that the harm to the victim should not matter, conceded that embezzlement and tax evasion were harder cases, and admitted that the number of offenses mattered but could not say where the line should be drawn, only that \\"wherever that line is drawn, it ought not be at three.\\" When counsel suggested the Court could \\"enact\\" a narrow standard, Justice Stewart repeated: \\"Enact?\\"</dd></div>
+<div><dt>Class 21</dt><dd>The questioning tests distinctions based on nonviolence, amount, harm to victims and number of offenses. Calling a crime nonviolent does not by itself resolve proportionality.</dd></div>
+</dl>""",
+}
+for k in sorted(R, key=len, reverse=True): s = s.replace(k, R[k])
+assert "ANTROBUS_" not in s and "RUMMEL_ARG" not in s
+s = s.replace("Acceptance of responsibility: −2, or −3 for a timely plea (p. 29).", "Acceptance of responsibility (§ 3E1.1): −2, or −3 for a timely plea. Early-disposition (\\\"fast-track\\\") programs, on government motion: up to −4 (§ 3F1.1, p. 29; formerly § 5K3.1).")
+s = s.replace("Excerpts of the Guidelines Manual used", "Excerpts of the 2025 Guidelines Manual used")
+s = s.replace("Base level 7 if the statutory maximum is 20 years or more, otherwise 6. Levels are added for the amount of loss", "Base level 7 if the statutory maximum is 20 years or more, otherwise 6. Levels are added for the amount of loss (for example, +8 for more than $95,000; +16 for more than $1,500,000)")
+open(p, "w", encoding="utf8").write(s)
