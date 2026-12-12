@@ -69,6 +69,21 @@ details.held .src { font-family: var(--mono); font-size: var(--s-xs); color: var
 .osub .osec-h { font-size: var(--s-md); }
 .osec-code { font-family: var(--mono); font-size: var(--s-xs); font-weight: 500; letter-spacing: 0.08em; color: var(--accent); min-width: 2ch; }
 .osec-sum { margin: 0; max-width: 68ch; }
+main > section[data-page][hidden] { display: none; }
+nav.pager { display: flex; justify-content: space-between; gap: var(--s-md); margin-top: var(--s-xl); padding-top: var(--s-md); border-top: 1px solid var(--rule); }
+nav.pager a { display: grid; gap: 0.2rem; color: var(--fg); text-decoration: none; font-weight: 500; max-width: 45%; }
+nav.pager a:hover { text-decoration: underline; }
+nav.pager .pg-next { text-align: right; margin-left: auto; }
+.pg-dir { font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+.pg-prev .pg-dir::before { content: "← "; }
+.pg-next .pg-dir::after { content: " →"; }
+ul.bul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; max-width: 68ch; }
+ul.bul li { padding-left: 0.15rem; }
+ul.bul li::marker { color: var(--muted); }
+dd ul.bul { gap: 0.2rem; }
+ul.bul-groups { list-style: none; padding-left: 0; gap: var(--s-sm); }
+ul.bul-groups > li { padding-left: 0; }
+.bul-h { display: block; font-weight: 600; margin-bottom: 0.15rem; }
 .osec-go { justify-self: start; font-family: var(--mono); font-size: var(--s-xs); }
 .oreads { list-style: none; margin: var(--s-xs) 0 0; padding: 0; border-top: 1px solid var(--rule); }
 .oreads .mitem { padding: 0.55rem 0; gap: 0.15rem; }
@@ -143,17 +158,52 @@ FOLD_JS = """<script>
     var btn = e.target.closest('button.fold');
     if (btn) setFold(btn, btn.getAttribute('aria-expanded') !== 'true');
   });
+  /* Pages: the course page (Overview, Key themes) and one page per unit. Only one is shown at a time. */
+  var pageEls = Array.prototype.slice.call(document.querySelectorAll('main > section[data-page]'));
+  var current = null;
+  function pageOf(t) {
+    var s = t.closest('main > section[data-page]');
+    return s ? s.dataset.page : null;
+  }
+  function show(p) {
+    if (!p || p === current) return false;
+    pageEls.forEach(function (s) { s.hidden = s.dataset.page !== p; });
+    current = p;
+    document.documentElement.dataset.page = p;
+    window.scrollTo(0, 0);
+    if (window.v2RailUpdate) window.v2RailUpdate();
+    return true;
+  }
+  function go(t) {
+    if (!t) return;
+    show(pageOf(t));
+    reveal(t);
+  }
+  function place(t) {
+    if (t.matches('main > section[data-page]') && t === pageEls.filter(function (s) { return !s.hidden; })[0]) window.scrollTo(0, 0);
+    else t.scrollIntoView({ block: 'start' });
+    if (window.v2RailUpdate) window.v2RailUpdate();
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');
     if (!a) return;
     var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
-    if (t) reveal(t);
+    if (!t) return;
+    go(t);
+    // Page navigation (rail, prev/next, the course list) is handled here; other links keep their own handlers.
+    if (a.closest('nav.toc, nav.pager, ol.course-units')) {
+      e.preventDefault();
+      if (location.hash !== a.getAttribute('href')) history.pushState(null, '', a.getAttribute('href'));
+      place(t);
+    }
   }, true);
   function fromHash() {
     var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (t) reveal(t);
+    if (t) { go(t); place(t); }
+    else show('course');
   }
   window.addEventListener('hashchange', fromHash);
+  window.addEventListener('popstate', fromHash);
   fromHash();
 })();
 </script>
@@ -194,6 +244,61 @@ def concise(uid, key, prefix):
     toggle = ('<button type="button" class="fold sumtoggle" aria-expanded="false" aria-controls="%s">Summary%s</button>'
               % (sid, FOLD_IC))
     return toggle, '<p class="isum fold-body" id="%s" hidden>%s</p>' % (sid, text)
+
+
+# Abbreviations a sentence cannot end on (case names, citations, courts, rules).
+ABBR = {"v", "vs", "U.S", "U.S.C", "S.Ct", "L.Ed", "Cir", "No", "Nos", "p", "pp", "Mr", "Ms", "Mrs", "Dr", "St", "Jr",
+        "Sr", "e.g", "i.e", "Inc", "Co", "Corp", "Fed", "Crim", "Civ", "Evid", "R", "P", "Stat", "Ct", "Ann", "Supp",
+        "App", "Cal", "Tex", "Ga", "Ky", "Md", "Ala", "Ariz", "Conn", "Fla", "Ill", "La", "Mass", "Mich", "Minn", "Miss",
+        "N.J", "N.Y", "N.H", "N.C", "Ohio", "Okla", "Or", "Pa", "Tenn", "Va", "Wash", "Wis", "D.C", "S.D.N.Y", "E.D",
+        "W.D", "N.D", "S.D", "Dist", "Super", "Rev", "Art", "Amend", "cl", "ch", "ed", "eds", "et al", "al", "cf",
+        "Gen", "Op", "Atty", "Cong", "Sess", "H.R", "S. Rep", "Rep", "approx", "cert", "Jan", "Feb", "Mar", "Apr",
+        "Aug", "Sept", "Sep", "Oct", "Nov", "Dec", "Wm", "Geo", "Chas", "Thos", "Bros"}
+
+
+def sentences(html):
+    """Split prose (with <i>/<b> tags) into sentences, without breaking on abbreviations or initials."""
+    out, start = [], 0
+    for m in re.finditer(r'[.?!](?:</[ib]>)?[”’")]*(?:</[ib]>)?\s+(?=(?:<[ib]>)?[“"‘(]?[A-Z0-9<§])', html):
+        before = re.sub(r"<[^>]+>", "", html[start:m.start()])
+        word = re.split(r"[\s(“\"]", before)[-1] if before else ""
+        if html[m.start()] == "." and (word in ABBR or re.fullmatch(r"[A-Z]", word) or re.fullmatch(r"(?:[A-Z]\.)+[A-Z]", word)
+                                       or word.endswith((" v", "U.S"))):
+            continue
+        if html.count("<i>", start, m.end()) != html.count("</i>", start, m.end()):
+            continue
+        if re.fullmatch(r"\s*<b>(?:(?!</b>).)*</b>[.:]?\s*", html[start:m.end()]):  # a bold sub-label stays with its sentence
+            continue
+        out.append(html[start:m.end()].strip())
+        start = m.end()
+    out.append(html[start:].strip())
+    return [x for x in out if x]
+
+
+def prose(html, cls="", min_items=2):
+    """A block of prose: a paragraph if short, otherwise a bullet list with one sentence per bullet."""
+    parts = sentences(html)
+    c = (' class="%s"' % cls) if cls else ""
+    if len(parts) < min_items:
+        return "<p%s>%s</p>" % (c, html)
+    lab = re.compile(r"^<b>((?:(?!</b>).)*)</b>[.:]?\s*")
+    if lab.match(parts[0]) or sum(1 for x in parts if lab.match(x)) >= 2:
+        # Bold sub-labels become headings, each with its own points nested beneath.
+        groups, cur = [], None
+        for x in parts:
+            m = lab.match(x)
+            if m or cur is None:
+                cur = [m.group(1).rstrip(".:") if m else "", []]
+                groups.append(cur)
+                x = x[m.end():] if m else x
+            if x.strip():
+                cur[1].append(x)
+        items = []
+        for head, pts in groups:
+            inner = '<ul class="bul">%s</ul>' % "".join("<li>%s</li>" % x for x in pts) if pts else ""
+            items.append('<li class="bul-group">%s%s</li>' % (('<span class="bul-h">%s</span>' % head) if head else "", inner))
+        return '<ul class="bul bul-groups%s">%s</ul>' % ((" " + cls) if cls else "", "".join(items))
+    return '<ul class="bul%s">%s</ul>' % ((" " + cls) if cls else "", "".join("<li>%s</li>" % x for x in parts))
 
 
 def src_line(src):
@@ -247,11 +352,11 @@ def reading_li(u, it, cards_by_item, named_by):
     tier = TIERS.get(key, {}).get("tier") if kind == "Case" else None
     if kind == "Case" and brief:
         detail = ('<section class="dbrief"><h4>%s</h4><dl class="brief-list">\n%s\n</dl>%s</section>' % (
-            it["title"], "\n".join('<div><dt>%s</dt><dd>%s</dd></div>' % (f, brief[f]) for f in FIELDS),
+            it["title"], "\n".join('<div><dt>%s</dt><dd>%s</dd></div>' % (f, prose(brief[f])) for f in FIELDS),
             src_line(brief["source"])))
     elif kind == "Case" and short:
-        detail = ('<section class="dbrief"><h4>%s</h4><p class="dbrief-short">%s</p>%s</section>' % (
-                      it["title"], short["summary"], src_line(short["source"])))
+        detail = ('<section class="dbrief"><h4>%s</h4>%s%s</section>' % (
+                      it["title"], prose(short["summary"], "dbrief-short"), src_line(short["source"])))
     elif uid in CONTENT and content(uid, "concise", key) and not note and (
             tier == "none" or (kind != "Case" and named_by.get(key))):
         # Not discussed in class: the drawer repeats the reading's short summary.
@@ -264,8 +369,8 @@ def reading_li(u, it, cards_by_item, named_by):
         detail = ('<section class="dbrief"><h4>%s</h4><dl class="brief-list">\n%s\n</dl></section>' % (
             it["title"], "\n".join('<div><dt>%s</dt><dd class="tbw">To be written.</dd></div>' % f for f in FIELDS)))
     elif note:
-        detail = '<section class="dbrief"><h4>%s</h4><p class="dbrief-short">%s</p>%s</section>' % (
-            it["title"], note["summary"], src_line(note["source"]))
+        detail = '<section class="dbrief"><h4>%s</h4>%s%s</section>' % (
+            it["title"], prose(note["summary"], "dbrief-short"), src_line(note["source"]))
     elif uid in CONTENT and named_by.get(key) and all(TIERS.get(k, {}).get("tier") == "none" for k in named_by[key]):
         detail = ('<section class="dbrief"><h4>%s</h4><p class="placeholder">Not discussed in class.</p></section>' % it["title"])
     else:
@@ -330,7 +435,7 @@ def outline_node(u, node, cards_by_item, named_by, depth=0):
     head = ('<span class="osec-code">%s</span>' % code_label(code) if code else "") + esc(node["title"])
     hn = "h3" if depth == 0 else "h4"
     sec = content(uid, "sections", code or "all")
-    summary = ('<p class="osec-sum">%s</p>\n              %s' % (sec["summary"], src_line(sec["source"]))
+    summary = ('%s\n              %s' % (prose(sec["summary"], "osec-sum"), src_line(sec["source"]))
                if sec else SUMMARY_TBW)
     if node["section"] and not node["section"]["cards"]:
         # No cases, so nothing to synthesize: the section shows its summary and readings without tabs.
@@ -343,7 +448,7 @@ def outline_node(u, node, cards_by_item, named_by, depth=0):
         reads = ('\n              <ol class="oreads">\n' + "\n".join(
             reading_li(u, it, cards_by_item, named_by) for it in s["items"]) + "\n              </ol>") if s["items"] else ""
         label = esc(plain(node["title"]))
-        syn_text = ('<p class="osec-sum">%s</p>\n              %s' % (sec["synthesis"], src_line(sec["synthesis_source"]))
+        syn_text = ('%s\n              %s' % (prose(sec["synthesis"], "osec-sum"), src_line(sec["synthesis_source"]))
                     if sec and sec.get("synthesis") else
                     '<p class="osec-sum tbw">How the cases connect: to be written.</p>')
         inner = f"""
@@ -423,11 +528,12 @@ def unit_html(u):
             </ul>
           </details>""")
     name = "Introduction" if uid == "intro" else u["num"]
-    return f"""      <section id="{uid}" class="unit">
-        <h2>{fold_head(uid + '-fold', '<span class="num">' + name + '</span><span class="fold-t">' + esc(u['title']) + FOLD_IC + '</span>', icon=False)}</h2>
-        <div class="unit-body fold-body outline" id="{uid}-fold" hidden>
+    return f"""      <section id="{uid}" class="unit" data-page="{uid}">
+        <h2><span class="num">{name}</span>{esc(u['title'])}</h2>
+        <div class="unit-body outline" id="{uid}-fold">
 {chr(10).join(blocks)}
         </div>
+@@PAGER:{uid}@@
       </section>"""
 
 
@@ -446,14 +552,14 @@ def course_html(m):
     else:
         ov = '        <p class="placeholder">To be written.</p>'
     if c.get("themes"):
-        th = "\n".join('          <li><h3>%s</h3><p>%s</p>%s</li>' % (esc(t["title"]), t["text"], src_line(t["source"]))
+        th = "\n".join('          <li><h3>%s</h3>%s%s</li>' % (esc(t["title"]), prose(t["text"]), src_line(t["source"]))
                        for t in c["themes"])
         th = '        <ol class="themes">\n%s\n        </ol>' % th
     else:
         th = '        <p class="placeholder">To be written.</p>'
-    return ('      <section id="overview">\n        <h2><span class="num">Overview</span>What the course covers</h2>\n%s\n'
-            '      </section>\n      <section id="themes">\n        <h2><span class="num">Key themes</span>Ideas that recur '
-            'across the units</h2>\n%s\n      </section>\n' % (ov, th))
+    return ('      <section id="overview" data-page="course">\n        <h2><span class="num">Overview</span>What the course covers</h2>\n%s\n'
+            '      </section>\n      <section id="themes" data-page="course">\n        <h2><span class="num">Key themes</span>Ideas that recur '
+            'across the units</h2>\n%s\n@@PAGER:course@@\n      </section>\n' % (ov, th))
 
 
 def main(page, manifest, dest):
@@ -475,6 +581,14 @@ def main(page, manifest, dest):
     # A link to a card inside a closed "Not discussed in class" fold opens the fold before scrolling.
     open_tab = "if (panel && panel.hidden) document.querySelector('[aria-controls=\"' + panel.id + '\"]').click();"
     assert tail.count(open_tab) == 1
+    old_upd = ("    var line = window.innerHeight * 0.3, id = sections[0].id;\n"
+               "    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= line) id = s.id; });\n")
+    assert tail.count(old_upd) == 1
+    tail = tail.replace(old_upd, "    var shown = sections.filter(function (s) { return !s.hidden; });\n"
+                        "    if (!shown.length) return;\n"
+                        "    var line = window.innerHeight * 0.3, id = shown[0].id;\n"
+                        "    shown.forEach(function (s) { if (s.getBoundingClientRect().top <= line) id = s.id; });\n")
+    tail = tail.replace("  update();\n})();", "  update();\n  window.v2RailUpdate = update;\n})();", 1)
     tail = tail.replace(open_tab, open_tab + "\n    var fold = t.closest('details'); if (fold && !fold.open) fold.open = true;")
     # v2 readings without a case card have no Synthesis link; the drawer hides its link instead of failing.
     old_goto = ("    $('drawer-goto').setAttribute('href', li.querySelector('a.goto').getAttribute('href'));\n"
@@ -485,7 +599,21 @@ def main(page, manifest, dest):
                         "$('drawer-goto').textContent = g.textContent; }\n")
     course = course_html(m)
     body = "\n\n".join(unit_html(u) for u in m["units"])
-    footer = "\n      <footer>v2 skeleton built from the Fall 2026 syllabus tables of contents.</footer>\n"
+    pages = [("course", "overview", "Course overview")] + [
+        (u["id"], u["id"], ("Introduction" if u["id"] == "intro" else u["num"]) + ": " + u["title"]) for u in m["units"]]
+    for i, (pid, _, _) in enumerate(pages):
+        prev_ = ('<a class="pg-prev" href="#%s"><span class="pg-dir">Previous</span>%s</a>' % (pages[i - 1][1], esc(pages[i - 1][2]))
+                 if i else "<span></span>")
+        next_ = ('<a class="pg-next" href="#%s"><span class="pg-dir">Next</span>%s</a>' % (pages[i + 1][1], esc(pages[i + 1][2]))
+                 if i + 1 < len(pages) else "<span></span>")
+        pager = '        <nav class="pager" aria-label="Pages">%s%s</nav>' % (prev_, next_)
+        key = "@@PAGER:%s@@" % pid
+        if key in course:
+            course = course.replace(key, pager)
+        else:
+            assert body.count(key) == 1, key
+            body = body.replace(key, pager)
+    footer = "\n      <footer>Organized like the Fall 2026 syllabus tables of contents.</footer>\n"
     assert tail.count("</body>") == 1
     tail = tail.replace("</body>", FOLD_JS + "</body>")
     out = head + nav + "<main>\n" + course + "\n" + body + footer + tail
