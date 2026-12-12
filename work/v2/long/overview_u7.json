@@ -1,0 +1,56 @@
+{
+ "id": "u7",
+ "lede": "The Double Jeopardy Clause of the Fifth Amendment protects a person from being tried twice for the same offense. In a recorded video lecture, the professor sorted the cases into four situations: a mistrial (a trial ended before a verdict) without the defendant's consent, a mistrial the defendant requested, an acquittal, and the reversal of a conviction on appeal. In each, the defendant's interest in a single trial, which also stops the government from using a first trial to strengthen its case, is weighed against society's interest in one full and fair chance to convict. Class 26 said students should know the video material and expect one or two true/false questions on it; successive prosecutions are not on the exam, and the parts of the unit the video did not cover need not be learned.",
+ "covers": [
+  {
+   "head": "When jeopardy attaches",
+   "text": "There is no double jeopardy problem unless jeopardy has attached, meaning the first trial has formally begun. The note on <i>Crist v. Bretz</i> explains that jeopardy attaches in a jury trial when the jury is impaneled and sworn, not merely selected, and in a bench trial (a trial before a judge alone) when the first witness is sworn. So in a class problem where the government dropped drug charges before the jury was sworn because it could not find its main witness, a later prosecution on those charges was allowed. A double jeopardy claim can be raised before trial and appealed at once, because the right is a right not to be tried at all."
+  },
+  {
+   "head": "Mistrial over the defendant's objection",
+   "text": "When a judge declares a mistrial without the defendant's consent, retrial is allowed only if there was manifest necessity, meaning a high degree of need to end the trial. In <i>Illinois v. Somerville</i>, the indictment left out an element of theft, and under Illinois law any conviction would have been reversed, so the mistrial was proper; it fixed a legal defect and gave the prosecution no chance to strengthen its evidence. In <i>Arizona v. Washington</i>, the Court upheld a mistrial after defense counsel's improper opening statement, deferring to the trial judge's view of possible juror bias even though a curative instruction (telling jurors to disregard something) might have worked. The professor said manifest necessity is more a label for the conclusion than a test, and that in practice retrial after a mistrial is usually allowed."
+  },
+  {
+   "head": "Hung juries and the Allen charge",
+   "text": "A hung jury, one that cannot agree on a verdict, is the classic ground for a mistrial, and the defendant may then be tried again. In <i>Allen v. United States</i>, the Court approved an instruction telling deadlocked jurors to listen to each other's arguments with deference and to reconsider their own views; an instruction of this kind is called an Allen charge. The professor's rule of thumb was that a judge should encourage a verdict but not coerce one, and the Third Circuit's model instruction in the packet tells jurors not to give up an honest conviction just to reach a verdict."
+  },
+  {
+   "head": "Mistrial at the defendant's request",
+   "text": "When the defendant asks for the mistrial, manifest necessity does not apply, and retrial is generally allowed. In <i>Oregon v. Kennedy</i>, the prosecutor asked a witness who had never done business with the defendant, \"Is that because he is a crook?\", and the defense won a mistrial. The Court held that retrial is barred only if the prosecutor intended to provoke the defendant into moving for a mistrial; misconduct aimed at winning a conviction is not enough. The professor noted that a prosecutor's intent is very hard to prove, and that in a joint trial the question is decided separately for each defendant, depending on whether that defendant asked for the mistrial or objected to it."
+  },
+  {
+   "head": "Acquittals are final",
+   "text": "An acquittal bars retrial even when it is wrong: in <i>Fong Foo v. United States</i>, a judge directed acquittals after only a few government witnesses had testified, and the Court held them final even though the court of appeals thought them egregiously erroneous. The government may appeal a ruling for the defendant only if winning would not require a second trial, so in <i>United States v. Wilson</i> it could appeal a judgment of acquittal (a judge's ruling that the evidence is insufficient) entered after the jury had found the defendant guilty, because reversal would simply reinstate the guilty verdict. The note on <i>McElrath</i> (2024) reports the Court's holding that an acquittal is an acquittal even when it seems inconsistent with a guilty verdict on another count. In <i>United States v. Scott</i>, the Court held that a dismissal for preindictment delay (delay in bringing charges) is not an acquittal, because it does not resolve the facts of the offense, so the government could appeal it."
+  },
+  {
+   "head": "Reversal on appeal and venue",
+   "text": "Under <i>United States v. Ball</i>, a defendant whose conviction is reversed for trial error, such as a wrong jury instruction or improperly admitted evidence, may be retried. Under <i>Burks v. United States</i>, a reversal because the evidence was legally insufficient counts as an appellate acquittal and bars retrial; under <i>Lockhart v. Nelson</i>, sufficiency for this purpose is judged on all the evidence the trial court admitted, including evidence admitted in error. In <i>Smith v. United States</i> (2023), the Court held that a defendant whose conviction is reversed for improper venue (trial in the wrong district) may be retried in a proper district, because a venue ruling does not decide whether the defendant is guilty. The professor explained that venue is not an element of the crime and is proved only by a preponderance of the evidence, but that a jury's general verdict of not guilty would probably bar retrial, since no one could tell whether the jury rejected venue or an element."
+  },
+  {
+   "head": "Parts not covered in class",
+   "text": "The video did not cover sections D to F of the unit, and Class 26 said students need not know the parts of double jeopardy that were not covered. Section D concerns multiple punishment in a single trial: <i>Missouri v. Hunter</i> allows cumulative punishment under two statutes when the legislature clearly authorizes it, and the 2026 note on <i>Barrett v. United States</i> reports that one act could not be punished under two firearm provisions because Congress had not authorized it. Sections E and F (<i>Harris v. Oklahoma</i>, <i>Ashe v. Swenson</i>, <i>Harris v. Washington</i>, <i>Currier v. Virginia</i> and the note on the dual sovereignty doctrine) concern successive prosecutions, which the professor said will not be tested."
+  }
+ ],
+ "questions": [
+  "Does the mere availability of an alternative to a mistrial, such as a curative instruction, bar retrial after a mistrial declared over the defendant's objection?",
+  "When a defendant successfully moves for a mistrial because of prosecutorial misconduct, is retrial barred only if the prosecutor intended to provoke that motion?",
+  "May the government appeal a judgment of acquittal that the judge entered after the jury returned a guilty verdict?",
+  "May a defendant be retried after an appellate court reverses the conviction because the trial was held in the wrong venue?",
+  "Was the Court right in <i>Oregon v. Kennedy</i> to make the double jeopardy bar after a defense-requested mistrial depend on the prosecutor's intent rather than on how serious the misconduct was?"
+ ],
+ "sources": {
+  "lede": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 191, 233",
+  "covers.0": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 187, 242-243 (Problem A.4)",
+  "covers.1": "Class 23 notes; Unit 7 packet pp. 188-193",
+  "covers.2": "Class 23 notes; Unit 7 packet pp. 192, 194, 234",
+  "covers.3": "Class 23 notes; Unit 7 packet pp. 195-196, 243 (Problem A.5)",
+  "covers.4": "Class 23 notes; Unit 7 packet pp. 199-206, 236",
+  "covers.5": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 208-216, 243 (Problem B.2)",
+  "covers.6": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 218-221, 223-233",
+  "questions.0": "Class 23 notes; Unit 7 packet pp. 191-193",
+  "questions.1": "Class 23 notes; Unit 7 packet pp. 195-196",
+  "questions.2": "Class 23 notes; Unit 7 packet p. 203",
+  "questions.3": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 214-216",
+  "questions.4": "Class 26 notes (sample essay 2); Unit 7 packet pp. 195-197"
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "part": "p1-intro-u8-u9",
+ "output": "work/v2/parts/p1-intro-u8-u9.json",
+ "units": [
+  {
+   "unit": "intro",
+   "unit_title": "Incorporation",
+   "class_notes": [
+    1
+   ],
+   "packets": [
+    "OCR text/Unit 1-4 Introduction 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 1-4 Introduction 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Palko v. Connecticut",
+    "Powell v. Alabama"
+   ],
+   "sections": [
+    {
+     "code": "all",
+     "title": "Introduction",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "first-revolution",
+     "kind": "Commentary",
+     "title": "A Note on the \"First Criminal Procedure Revolution\"",
+     "meta": "Professor's note",
+     "src": "Packet p. 4",
+     "section": "all",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "powell",
+     "kind": "Case",
+     "title": "Powell v. Alabama",
+     "meta": "U.S. · 1932",
+     "src": "Packet pp. 5–9 · Class 1",
+     "section": "all",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "palko",
+     "kind": "Case",
+     "title": "Palko v. Connecticut",
+     "meta": "U.S. · 1937",
+     "src": "Packet pp. 10–12 · Class 1",
+     "section": "all",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "timbs",
+     "kind": "Case",
+     "title": "Timbs v. Indiana",
+     "meta": "U.S. · 2019",
+     "src": "Packet pp. 13–19",
+     "section": "all",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "vladeck-slaughterhouse",
+     "kind": "Commentary",
+     "title": "Vladeck, The Slaughterhouse Cases",
+     "meta": "Essay · 2023",
+     "src": "Packet pp. 20–25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [
+      "slaughterhouse-cases"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "powell",
+     "name": "Powell v. Alabama",
+     "section": "all",
+     "tier": "main",
+     "why": "8 mentions in the class notes; most-discussed case in its section",
+     "own_item": "powell",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "palko",
+     "name": "Palko v. Connecticut",
+     "section": "all",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "palko",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "timbs",
+     "name": "Timbs v. Indiana",
+     "section": "all",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "timbs",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "slaughterhouse-cases",
+     "name": "Slaughterhouse Cases",
+     "section": "all",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "vladeck-slaughterhouse",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-1",
+     "kind": "Lecture",
+     "title": "Class 1: Incorporation",
+     "meta": "Sept 9, 2026",
+     "src": "Class notes 260909",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "u8",
+   "unit_title": "Appeals",
+   "class_notes": [
+    25
+   ],
+   "packets": [
+    "OCR text/Unit 7 and 8 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 7 and 8 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Chapman v. California",
+    "Hunter v. United States",
+    "Kotteakos v. United States",
+    "Neder v. United States"
+   ],
+   "sections": [
+    {
+     "code": "all",
+     "title": "Appeals",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "appeals-history-note",
+     "kind": "Commentary",
+     "title": "A Note on the History of Criminal Appeals",
+     "meta": "Professor's note",
+     "src": "Packet p. 248 · Class 25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "right-to-appeal-note",
+     "kind": "Commentary",
+     "title": "A Note on the \"Right to Appeal\"",
+     "meta": "Professor's note",
+     "src": "Packet p. 249 · Class 25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "interlocutory-note",
+     "kind": "Commentary",
+     "title": "A Note on Interlocutory Appeals",
+     "meta": "Professor's note",
+     "src": "Packet p. 250 · Classes 25, 26",
+     "section": "all",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "midland",
+     "kind": "Case",
+     "title": "Midland Asphalt Corp. v. United States",
+     "meta": "U.S. · 1989",
+     "src": "Packet pp. 250–251 · Class 25",
+     "section": "all",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "olano",
+     "kind": "Case",
+     "title": "United States v. Olano",
+     "meta": "U.S. · 1993",
+     "src": "Packet pp. 253–257 · Classes 25, 26",
+     "section": "all",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "kotteakos-note",
+     "kind": "Commentary",
+     "title": "A Note on Kotteakos v. United States",
+     "meta": "U.S. · 1946",
+     "src": "Packet p. 258 · Class 25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [
+      "kotteakos-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "chapman",
+     "kind": "Case",
+     "title": "Chapman v. California",
+     "meta": "U.S. · 1967",
+     "src": "Packet pp. 259–260 · Class 25",
+     "section": "all",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "harrington",
+     "kind": "Case",
+     "title": "Harrington v. California",
+     "meta": "U.S. · 1969",
+     "src": "Packet pp. 261–263",
+     "section": "all",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "sullivan-louisiana",
+     "kind": "Case",
+     "title": "Sullivan v. Louisiana",
+     "meta": "U.S. · 1993",
+     "src": "Packet pp. 264–265 · Class 25",
+     "section": "all",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "neder",
+     "kind": "Case",
+     "title": "Neder v. United States",
+     "meta": "U.S. · 1999",
+     "src": "Packet pp. 266–268 · Class 25",
+     "section": "all",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "weaver",
+     "kind": "Case",
+     "title": "Weaver v. Massachusetts (excerpt)",
+     "meta": "U.S. · 2017",
+     "src": "Packet p. 269 · Class 25",
+     "section": "all",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "public-trial-note",
+     "kind": "Commentary",
+     "title": "A Note on the Public Trial Right",
+     "meta": "Professor's note",
+     "src": "Packet p. 270 · Class 25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "dominguez-benitez",
+     "kind": "Case",
+     "title": "United States v. Dominguez Benitez (Scalia, J., concurring)",
+     "meta": "U.S. · 2004",
+     "src": "Packet p. 271",
+     "section": "all",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "griffith",
+     "kind": "Case",
+     "title": "Griffith v. Kentucky",
+     "meta": "U.S. · 1987",
+     "src": "Packet pp. 272–275 · Class 25",
+     "section": "all",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "hunter-2026",
+     "kind": "Case",
+     "title": "Hunter v. United States",
+     "meta": "U.S. · 2026",
+     "src": "Packet pp. 276–287 · Classes 25, 26",
+     "section": "all",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "class-note",
+     "kind": "Commentary",
+     "title": "A Note on Class and the Blackledge-Menna Doctrine",
+     "meta": "U.S. · 2018",
+     "src": "Packet p. 288 · Class 25",
+     "section": "all",
+     "tier": null,
+     "names_cards": [
+      "class-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "midland",
+     "name": "Midland Asphalt Corp. v. United States",
+     "section": "all",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "midland",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "olano",
+     "name": "United States v. Olano",
+     "section": "all",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "olano",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "kotteakos-v-united-states",
+     "name": "Kotteakos v. United States",
+     "section": "all",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": null,
+     "named_in": "kotteakos-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "chapman",
+     "name": "Chapman v. California",
+     "section": "all",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "chapman",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "harrington",
+     "name": "Harrington v. California",
+     "section": "all",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "harrington",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "sullivan-louisiana",
+     "name": "Sullivan v. Louisiana",
+     "section": "all",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "sullivan-louisiana",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "neder",
+     "name": "Neder v. United States",
+     "section": "all",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "neder",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "weaver",
+     "name": "Weaver v. Massachusetts (excerpt)",
+     "section": "all",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "weaver",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "dominguez-benitez",
+     "name": "United States v. Dominguez Benitez (Scalia, J., concurring)",
+     "section": "all",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "dominguez-benitez",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "griffith",
+     "name": "Griffith v. Kentucky",
+     "section": "all",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "griffith",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "hunter-2026",
+     "name": "Hunter v. United States",
+     "section": "all",
+     "tier": "main",
+     "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "hunter-2026",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "class-v-united-states",
+     "name": "Class v. United States",
+     "section": "all",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "class-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-25-u8",
+     "kind": "Lecture",
+     "title": "Class 25: Appeals",
+     "meta": "Dec 2, 2026",
+     "src": "Class notes 261202",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-26-u8",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (appeals points)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u8-problems",
+     "kind": "Problem set",
+     "title": "Appellate review problems",
+     "meta": "5 parts",
+     "src": "Packet pp. 290–292 · Class 25",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "u9",
+   "unit_title": "Habeas",
+   "class_notes": [
+    24,
+    25
+   ],
+   "packets": [
+    "OCR text/Unit 9 HABEAS CORPUS 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 9 HABEAS CORPUS 2026.pdf"
+   ],
+   "main_cases_of_unit": [],
+   "sections": [],
+   "items": [],
+   "cards": [],
+   "class_notes_and_problems": [
+    {
+     "key": "u9-class-25",
+     "kind": "Lecture",
+     "title": "Class 25: Retroactivity (habeas not covered)",
+     "meta": "Dec 2, 2026",
+     "src": "Class notes 261130, 261202",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u9-problems",
+     "kind": "Problem set",
+     "title": "Habeas corpus problems",
+     "meta": "22 problems",
+     "src": "Packet pp. 339–343",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

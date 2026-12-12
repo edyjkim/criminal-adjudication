@@ -1,0 +1,47 @@
+{
+ "id": "u2",
+ "lede": "Unit 2 is about the prosecutor's decision to charge a crime and the few checks on it. The class kept returning to how weak those checks are: courts defer to charging choices, selective prosecution claims rarely succeed, and the grand jury (citizens who decide whether there is enough evidence to charge) has long been seen as rarely refusing to indict.",
+ "covers": [
+  {
+   "head": "Charging discretion",
+   "text": "A prosecutor may charge the harsher of two overlapping statutes, as long as the choice does not discriminate against a class of defendants (<i>United States v. Batchelder</i>)."
+  },
+  {
+   "head": "Selective prosecution",
+   "text": "<i>United States v. Armstrong</i> requires discriminatory effect and purpose. Before getting discovery (access to the government's information), the defendant must show some evidence that similarly situated people of another race were not prosecuted."
+  },
+  {
+   "head": "Grand jury",
+   "text": "The exclusionary rule does not apply before the grand jury (<i>United States v. Calandra</i>), and the prosecutor need not present evidence of innocence (<i>United States v. Williams</i>). Before trial, an error requires dismissal only if it substantially influenced the decision to indict (<i>Bank of Nova Scotia v. United States</i>); after a conviction, it is harmless (<i>United States v. Mechanik</i>)."
+  },
+  {
+   "head": "The charge",
+   "text": "An indictment that tracks the words of the statute is almost always enough (<i>United States v. Resendiz-Ponce</i>); the professor treats <i>Russell v. United States</i>, which struck one down, as limited to its facts. A conviction falls if the trial let the jury convict on a basis the grand jury never charged (<i>Stirone v. United States</i>)."
+  },
+  {
+   "head": "Joint trials",
+   "text": "Codefendants blaming each other does not require separate trials (<i>Zafiro v. United States</i>). A non-testifying codefendant's confession naming the defendant violates the Confrontation Clause (<i>Bruton v. United States</i>), and replacing the name with \"deleted\" does not cure it (<i>Gray v. Maryland</i>), but <i>Samia v. United States</i> allowed a confession that referred to \"the other person.\""
+  },
+  {
+   "head": "Venue",
+   "text": "Venue, the place of trial, lies where the conduct the statute forbids took place (<i>United States v. Cabrales</i>; <i>Abouammo v. United States</i>). <i>United States v. Rodriguez-Moreno</i> allowed a gun charge tied to a kidnapping to be tried in a district the kidnapping passed through."
+  }
+ ],
+ "questions": [
+  "True or false: before obtaining discovery on a selective prosecution claim, a defendant must produce some evidence that similarly situated people of another race were not prosecuted?",
+  "True or false: after <i>Samia</i>, a codefendant's confession that replaces the defendant's name with \"deleted\" may be admitted if the jury is told to use it only against the codefendant?",
+  "Using <i>Armstrong</i> and at least two other cases from this unit, do courts define a right narrowly when the only available remedy, such as dismissal of the charges, seems too drastic?"
+ ],
+ "sources": {
+  "lede": "Class 4, 5 and 7 notes; Unit 2 packet pp. 98-99",
+  "covers.0": "Class 4 notes; Unit 2 packet pp. 100-110",
+  "covers.1": "Class 5 notes; Unit 2 packet pp. 111-117",
+  "covers.2": "Class 6 and 7 notes; Unit 2 packet pp. 145-159",
+  "covers.3": "Class 7 and 8 notes; Class 26 notes; Unit 2 packet pp. 178-183, 190; Class 8 notes; Unit 2 packet pp. 184-189",
+  "covers.4": "Class 9 and 10 notes; Class 26 notes; Unit 2 packet pp. 195-212",
+  "covers.5": "Class 10 notes; Unit 2 packet pp. 221-231",
+  "questions.0": "Class 5 notes; Unit 2 packet pp. 113-115",
+  "questions.1": "Class 9 notes; Class 26 notes; Unit 2 packet pp. 202-212",
+  "questions.2": "Class 5 notes; Class 26 notes; Unit 2 packet pp. 113-116"
+ }
+}

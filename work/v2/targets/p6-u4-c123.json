@@ -1,0 +1,1058 @@
+{
+ "part": "p6-u4-c123",
+ "output": "work/v2/parts/p6-u4-c123.json",
+ "units": [
+  {
+   "unit": "u4",
+   "unit_title": "Trial rights",
+   "class_notes": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "packets": [
+    "OCR text/Unit 4 A&B 2026.pdf.txt",
+    "OCR text/Unit 4 C&D&E 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 4 A&B 2026.pdf",
+    "Reading Materials/Unit 4 C&D&E 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Alleyne v. United States",
+    "Almendarez-Torres v. United States",
+    "Apprendi v. New Jersey",
+    "Arizona v. Youngblood",
+    "Baldwin v. New York",
+    "Barker v. Wingo",
+    "Batson v. Kentucky",
+    "Blakely v. Washington",
+    "Brady v. Maryland",
+    "Giglio v. United States",
+    "Jencks v. United States",
+    "Klopfer v. North Carolina",
+    "Kyles v. Whitley (excerpt)",
+    "Lewis v. United States",
+    "Oregon v. Ice",
+    "Ramos v. Louisiana",
+    "Ring v. Arizona",
+    "Singer v. United States",
+    "Swain v. Alabama",
+    "United States v. Bagley"
+   ],
+   "sections": [
+    {
+     "code": "C",
+     "title": "Trial by jury",
+     "type": "parent",
+     "children": [
+      "C.1",
+      "C.2",
+      "C.3",
+      "C.4.a",
+      "C.4.b",
+      "C.5"
+     ],
+     "needs": [
+      "summary",
+      "source"
+     ]
+    },
+    {
+     "code": "C.1",
+     "title": "Right to jury trial",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C.2",
+     "title": "Jury selection: the venire",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C.3",
+     "title": "Voir dire",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "duncan",
+     "kind": "Case",
+     "title": "Duncan v. Louisiana",
+     "meta": "U.S. · 1968",
+     "src": "Packet pp. 421–425, 545 · Class 16",
+     "section": "C.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "baldwin",
+     "kind": "Case",
+     "title": "Baldwin v. New York",
+     "meta": "U.S. · 1970",
+     "src": "Packet pp. 426–427 · Class 16",
+     "section": "C.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "blanton-lewis-note",
+     "kind": "Commentary",
+     "title": "A Note on Blanton and Lewis",
+     "meta": "Professor's note",
+     "src": "Packet p. 428 · Class 16",
+     "section": "C.1",
+     "tier": null,
+     "names_cards": [
+      "blanton-v-city-of-north-las-vegas",
+      "lewis-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "ramos",
+     "kind": "Case",
+     "title": "Ramos v. Louisiana",
+     "meta": "U.S. · 2020",
+     "src": "Packet pp. 429–433 · Classes 16 and 25",
+     "section": "C.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "williams-fla",
+     "kind": "Case",
+     "title": "Williams v. Florida",
+     "meta": "U.S. · 1970",
+     "src": "Packet pp. 434–437 · Class 16",
+     "section": "C.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "ballew-burch-note",
+     "kind": "Commentary",
+     "title": "A Note on Ballew and Burch",
+     "meta": "Professor's note",
+     "src": "Packet p. 438 · Class 16",
+     "section": "C.1",
+     "tier": null,
+     "names_cards": [
+      "ballew-v-georgia",
+      "burch-v-louisiana"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "khorrami",
+     "kind": "Case",
+     "title": "Khorrami v. Arizona (Gorsuch, J., dissenting from denial of certiorari)",
+     "meta": "U.S. · 2022",
+     "src": "Packet pp. 439–441 · Class 16",
+     "section": "C.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "patton-note",
+     "kind": "Commentary",
+     "title": "A Note on Patton",
+     "meta": "Professor's note",
+     "src": "Packet p. 442 · Class 16",
+     "section": "C.1",
+     "tier": null,
+     "names_cards": [
+      "patton-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "singer",
+     "kind": "Case",
+     "title": "Singer v. United States",
+     "meta": "U.S. · 1965",
+     "src": "Packet pp. 443–444 · Class 16",
+     "section": "C.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "sparf",
+     "kind": "Case",
+     "title": "Sparf v. United States",
+     "meta": "U.S. · 1895",
+     "src": "Packet pp. 445–447 · Class 17",
+     "section": "C.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "dougherty",
+     "kind": "Case",
+     "title": "United States v. Dougherty",
+     "meta": "D.C. Cir. · 1972",
+     "src": "Packet pp. 448–449 · Class 17",
+     "section": "C.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "shannon-note",
+     "kind": "Commentary",
+     "title": "A Note on Shannon",
+     "meta": "Professor's note",
+     "src": "Packet p. 450 · Class 17",
+     "section": "C.1",
+     "tier": null,
+     "names_cards": [
+      "shannon-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "valdivias",
+     "kind": "Case",
+     "title": "United States v. Valdivias",
+     "meta": "D. Kan. · recent (date not shown)",
+     "src": "Packet pp. 451–455",
+     "section": "C.1",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "venire-note",
+     "kind": "Commentary",
+     "title": "A Note on Challenges to the Venire",
+     "meta": "Professor's note",
+     "src": "Packet pp. 456–457 · Class 17",
+     "section": "C.2",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "taylor-la",
+     "kind": "Case",
+     "title": "Taylor v. Louisiana",
+     "meta": "U.S. · 1975",
+     "src": "Packet pp. 458–460 · Class 17",
+     "section": "C.2",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "berghuis",
+     "kind": "Case",
+     "title": "Berghuis v. Smith (Thomas, J., concurring)",
+     "meta": "U.S. · 2010",
+     "src": "Packet p. 461",
+     "section": "C.2",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ham-ristaino-note",
+     "kind": "Commentary",
+     "title": "A Note on Ham and Ristaino",
+     "meta": "Professor's note",
+     "src": "Packet p. 462",
+     "section": "C.3",
+     "tier": null,
+     "names_cards": [
+      "ham-v-south-carolina",
+      "ristaino-v-ross"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "swain",
+     "kind": "Case",
+     "title": "Swain v. Alabama",
+     "meta": "U.S. · 1965",
+     "src": "Packet pp. 463–466 · Class 18",
+     "section": "C.3",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "batson",
+     "kind": "Case",
+     "title": "Batson v. Kentucky",
+     "meta": "U.S. · 1986",
+     "src": "Packet pp. 467–471, 549, 552 · Class 18",
+     "section": "C.3",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "alvarado-note",
+     "kind": "Commentary",
+     "title": "A Note on Alvarado",
+     "meta": "Professor's note",
+     "src": "Packet p. 472",
+     "section": "C.3",
+     "tier": null,
+     "names_cards": [
+      "alvarado-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "powers-note",
+     "kind": "Commentary",
+     "title": "A Note on Powers",
+     "meta": "Professor's note",
+     "src": "Packet pp. 473, 549 · Class 18",
+     "section": "C.3",
+     "tier": null,
+     "names_cards": [
+      "powers-v-ohio"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "mccollum",
+     "kind": "Case",
+     "title": "Georgia v. McCollum",
+     "meta": "U.S. · 1992",
+     "src": "Packet pp. 474–477 · Class 18",
+     "section": "C.3",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "purkett",
+     "kind": "Case",
+     "title": "Purkett v. Elem",
+     "meta": "U.S. · 1995",
+     "src": "Packet pp. 478–479 · Class 18",
+     "section": "C.3",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "miller-el-note",
+     "kind": "Commentary",
+     "title": "A Note on Miller-El, Snyder, Foster and Flowers",
+     "meta": "Professor's note",
+     "src": "Packet pp. 480–483 · Class 18",
+     "section": "C.3",
+     "tier": null,
+     "names_cards": [
+      "miller-el",
+      "snyder-v-louisiana",
+      "foster-v-chatman",
+      "flowers-v-mississippi"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "us-hinton",
+     "kind": "Case",
+     "title": "United States v. Hinton",
+     "meta": "7th Cir. · 1996",
+     "src": "Packet pp. 484–485",
+     "section": "C.3",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "davis-mn",
+     "kind": "Case",
+     "title": "Davis v. Minnesota",
+     "meta": "U.S. · 1994",
+     "src": "Packet pp. 486–487",
+     "section": "C.3",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "wa-gr37",
+     "kind": "Rule or document",
+     "title": "Washington General Rule 37: Jury Selection",
+     "meta": "Wash. court rule · 2018",
+     "src": "Packet pp. 488–491 · Class 18",
+     "section": "C.3",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "duncan",
+     "name": "Duncan v. Louisiana",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "duncan",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "baldwin",
+     "name": "Baldwin v. New York",
+     "section": "C.1",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "baldwin",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "blanton-v-city-of-north-las-vegas",
+     "name": "Blanton v. City of North Las Vegas",
+     "section": "C.1",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "blanton-lewis-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "lewis-v-united-states",
+     "name": "Lewis v. United States",
+     "section": "C.1",
+     "tier": "main",
+     "why": "named in the Class 26 review",
+     "own_item": null,
+     "named_in": "blanton-lewis-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ramos",
+     "name": "Ramos v. Louisiana",
+     "section": "C.1",
+     "tier": "main",
+     "why": "named in the Class 26 review",
+     "own_item": "ramos",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "williams-fla",
+     "name": "Williams v. Florida",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "williams-fla",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ballew-v-georgia",
+     "name": "Ballew v. Georgia",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "ballew-burch-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "burch-v-louisiana",
+     "name": "Burch v. Louisiana",
+     "section": "C.1",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "ballew-burch-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "khorrami",
+     "name": "Khorrami v. Arizona (Gorsuch, J., dissenting from denial of certiorari)",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "khorrami",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "patton-v-united-states",
+     "name": "Patton v. United States",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": null,
+     "named_in": "patton-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "singer",
+     "name": "Singer v. United States",
+     "section": "C.1",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "singer",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "sparf",
+     "name": "Sparf v. United States",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "sparf",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "dougherty",
+     "name": "United States v. Dougherty",
+     "section": "C.1",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "dougherty",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "shannon-v-united-states",
+     "name": "Shannon v. United States",
+     "section": "C.1",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "shannon-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "valdivias",
+     "name": "United States v. Valdivias",
+     "section": "C.1",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "valdivias",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "taylor-la",
+     "name": "Taylor v. Louisiana",
+     "section": "C.2",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "taylor-la",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "berghuis",
+     "name": "Berghuis v. Smith (Thomas, J., concurring)",
+     "section": "C.2",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "berghuis",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ham-v-south-carolina",
+     "name": "Ham v. South Carolina",
+     "section": "C.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "ham-ristaino-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ristaino-v-ross",
+     "name": "Ristaino v. Ross",
+     "section": "C.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "ham-ristaino-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "swain",
+     "name": "Swain v. Alabama",
+     "section": "C.3",
+     "tier": "main",
+     "why": "15 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "swain",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "batson",
+     "name": "Batson v. Kentucky",
+     "section": "C.3",
+     "tier": "main",
+     "why": "21 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "batson",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "alvarado-v-united-states",
+     "name": "Alvarado v. United States",
+     "section": "C.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "alvarado-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "powers-v-ohio",
+     "name": "Powers v. Ohio",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "powers-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "mccollum",
+     "name": "Georgia v. McCollum",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "mccollum",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "purkett",
+     "name": "Purkett v. Elem",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "purkett",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "miller-el",
+     "name": "Miller-El",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "miller-el-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "snyder-v-louisiana",
+     "name": "Snyder v. Louisiana",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "miller-el-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "foster-v-chatman",
+     "name": "Foster v. Chatman",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "miller-el-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "flowers-v-mississippi",
+     "name": "Flowers v. Mississippi",
+     "section": "C.3",
+     "tier": "discussed",
+     "why": "4 mentions in the class notes",
+     "own_item": null,
+     "named_in": "miller-el-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "us-hinton",
+     "name": "United States v. Hinton",
+     "section": "C.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "us-hinton",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "davis-mn",
+     "name": "Davis v. Minnesota",
+     "section": "C.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "davis-mn",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-14",
+     "kind": "Lecture",
+     "title": "Class 14: Discovery",
+     "meta": "Oct 26, 2026",
+     "src": "Class notes 261026",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-15",
+     "kind": "Lecture",
+     "title": "Class 15: Disclosure, lost evidence, defense discovery and speedy trial",
+     "meta": "Oct 28, 2026",
+     "src": "Class notes 261028",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-16-speedy",
+     "kind": "Lecture",
+     "title": "Class 16 (first part): Speedy Trial Act and pre-accusation delay",
+     "meta": "Nov 2, 2026",
+     "src": "Class notes 261102 · Class 17 (Strunk correction)",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-16-jury",
+     "kind": "Lecture",
+     "title": "Class 16: Trial by jury",
+     "meta": "Nov 2, 2026",
+     "src": "Class notes 261102",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-17",
+     "kind": "Lecture",
+     "title": "Class 17: Jury nullification and the venire",
+     "meta": "Nov 4, 2026",
+     "src": "Class notes 261104",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-18",
+     "kind": "Lecture",
+     "title": "Class 18: Peremptory challenges and <i>Batson</i>",
+     "meta": "Nov 9, 2026",
+     "src": "Class notes 261109",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-19-jury",
+     "kind": "Lecture",
+     "title": "Class 19: Reasonable doubt, unanimity and the <i>Apprendi</i> revolution",
+     "meta": "Nov 11, 2026",
+     "src": "Class notes 261111",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-20-silence",
+     "kind": "Lecture",
+     "title": "Class 20: Finishing <i>Apprendi</i>; the right to remain silent",
+     "meta": "Nov 16, 2026",
+     "src": "Class notes 261116",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-discovery-problems",
+     "kind": "Problem set",
+     "title": "Discovery questions",
+     "meta": "3 parts",
+     "src": "Packet pp. 392–393 · Classes 14, 15",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-speedy-problems",
+     "kind": "Problem set",
+     "title": "Speedy dispositions problems",
+     "meta": "3 problems",
+     "src": "Packet pp. 395, 418 · Classes 15, 16",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-problems-a",
+     "kind": "Problem set",
+     "title": "Problems A: Jury trial right",
+     "meta": "2 problems",
+     "src": "Packet p. 559",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-problems-b",
+     "kind": "Problem set",
+     "title": "Problems B: Nullification",
+     "meta": "4 problems",
+     "src": "Packet p. 559 · Class 17",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-problems-c",
+     "kind": "Problem set",
+     "title": "Problems C: Voir dire issues",
+     "meta": "8 problems",
+     "src": "Packet pp. 559–561 · Classes 18 and 20",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-problems-d",
+     "kind": "Problem set",
+     "title": "Problems D: Unanimity",
+     "meta": "7 problems",
+     "src": "Packet pp. 561–562 · Class 19",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u4-problems-e",
+     "kind": "Problem set",
+     "title": "Problems E: <i>Apprendi</i>",
+     "meta": "5 problems",
+     "src": "Packet pp. 562–563 · Classes 19 and 20",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

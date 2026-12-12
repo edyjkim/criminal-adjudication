@@ -1,0 +1,670 @@
+{
+ "part": "p7-u4-c45d",
+ "output": "work/v2/parts/p7-u4-c45d.json",
+ "units": [
+  {
+   "unit": "u4",
+   "unit_title": "Trial rights",
+   "class_notes": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "packets": [
+    "OCR text/Unit 4 A&B 2026.pdf.txt",
+    "OCR text/Unit 4 C&D&E 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 4 A&B 2026.pdf",
+    "Reading Materials/Unit 4 C&D&E 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Alleyne v. United States",
+    "Almendarez-Torres v. United States",
+    "Apprendi v. New Jersey",
+    "Arizona v. Youngblood",
+    "Baldwin v. New York",
+    "Barker v. Wingo",
+    "Batson v. Kentucky",
+    "Blakely v. Washington",
+    "Brady v. Maryland",
+    "Giglio v. United States",
+    "Jencks v. United States",
+    "Klopfer v. North Carolina",
+    "Kyles v. Whitley (excerpt)",
+    "Lewis v. United States",
+    "Oregon v. Ice",
+    "Ramos v. Louisiana",
+    "Ring v. Arizona",
+    "Singer v. United States",
+    "Swain v. Alabama",
+    "United States v. Bagley"
+   ],
+   "sections": [
+    {
+     "code": "C.4",
+     "title": "Reasonable doubt and unanimity",
+     "type": "parent",
+     "children": [
+      "C.4.a",
+      "C.4.b"
+     ],
+     "needs": [
+      "summary",
+      "source"
+     ]
+    },
+    {
+     "code": "C.4.a",
+     "title": "Reasonable doubt",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C.4.b",
+     "title": "Unanimity and inconsistent verdicts",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C.5",
+     "title": "The Apprendi revolution",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Right to remain silent",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "winship",
+     "kind": "Case",
+     "title": "In re Winship",
+     "meta": "U.S. · 1970",
+     "src": "Packet pp. 492–494 · Class 19",
+     "section": "C.4.a",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "hall",
+     "kind": "Case",
+     "title": "United States v. Hall (Posner, J., concurring)",
+     "meta": "7th Cir. · 1988",
+     "src": "Packet pp. 495–496",
+     "section": "C.4.a",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "cage-victor-note",
+     "kind": "Commentary",
+     "title": "A Note on Cage and Victor",
+     "meta": "Professor's note",
+     "src": "Packet p. 497",
+     "section": "C.4.a",
+     "tier": null,
+     "names_cards": [
+      "cage-v-louisiana",
+      "victor-v-nebraska"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "davenport",
+     "kind": "Case",
+     "title": "Davenport v. United States (statement of Sotomayor, J.)",
+     "meta": "U.S. · 2025",
+     "src": "Packet pp. 498–500",
+     "section": "C.4.a",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "us-powell",
+     "kind": "Case",
+     "title": "United States v. Powell",
+     "meta": "U.S. · 1984",
+     "src": "Packet pp. 501–502",
+     "section": "C.4.b",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "schad-note",
+     "kind": "Commentary",
+     "title": "A Note on Schad v. Arizona",
+     "meta": "Professor's note",
+     "src": "Packet p. 503 · Class 19",
+     "section": "C.4.b",
+     "tier": null,
+     "names_cards": [
+      "schad-v-arizona"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "mcmillan-at-note",
+     "kind": "Commentary",
+     "title": "A Note on McMillan and Almendarez-Torres",
+     "meta": "Professor's note",
+     "src": "Packet pp. 504–505 · Class 19",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [
+      "mcmillan-v-pennsylvania",
+      "almendarez-torres-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "guideline-note",
+     "kind": "Commentary",
+     "title": "A Note on Guideline Sentencing",
+     "meta": "Professor's note",
+     "src": "Packet pp. 506–507 · Class 19",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "apprendi",
+     "kind": "Case",
+     "title": "Apprendi v. New Jersey",
+     "meta": "U.S. · 2000",
+     "src": "Packet pp. 508–514 · Class 19",
+     "section": "C.5",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "ring-note",
+     "kind": "Commentary",
+     "title": "A Note on Ring v. Arizona",
+     "meta": "Professor's note",
+     "src": "Packet pp. 516–519 · Class 19",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [
+      "ring-v-arizona"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "blakely",
+     "kind": "Case",
+     "title": "Blakely v. Washington",
+     "meta": "U.S. · 2004",
+     "src": "Packet pp. 520–522 · Classes 19 and 20",
+     "section": "C.5",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "booker-note",
+     "kind": "Commentary",
+     "title": "A Note on United States v. Booker",
+     "meta": "Professor's note",
+     "src": "Packet p. 523 · Classes 19 and 20",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-booker"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "cunningham-note",
+     "kind": "Commentary",
+     "title": "A Note on Cunningham v. California",
+     "meta": "Professor's note",
+     "src": "Packet p. 524 · Class 20",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [
+      "cunningham-v-california"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rangel",
+     "kind": "Case",
+     "title": "Rangel-Reyes v. United States (Thomas, J., dissenting from denial of certiorari)",
+     "meta": "U.S. · 2006",
+     "src": "Packet pp. 525–527 · Class 19",
+     "section": "C.5",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "ice-su-note",
+     "kind": "Commentary",
+     "title": "A Note on Ice and Southern Union",
+     "meta": "Professor's note",
+     "src": "Packet p. 528 · Classes 19 and 26",
+     "section": "C.5",
+     "tier": null,
+     "names_cards": [
+      "oregon-v-ice",
+      "southern-union-co-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "alleyne",
+     "kind": "Case",
+     "title": "Alleyne v. United States",
+     "meta": "U.S. · 2013",
+     "src": "Packet pp. 529–532, 557 · Classes 19 and 20",
+     "section": "C.5",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "erlinger",
+     "kind": "Case",
+     "title": "Erlinger v. United States",
+     "meta": "U.S. · 2024",
+     "src": "Packet pp. 533–542 · Class 20",
+     "section": "C.5",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "rimlawi",
+     "kind": "Case",
+     "title": "Rimlawi v. United States (Gorsuch, J., dissenting from denial of certiorari)",
+     "meta": "U.S. · 2025",
+     "src": "Packet pp. 543–544",
+     "section": "C.5",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "griffin",
+     "kind": "Case",
+     "title": "Griffin v. California",
+     "meta": "U.S. · 1965",
+     "src": "Packet pp. 566–568 · Class 20",
+     "section": "D",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "post-griffin-note",
+     "kind": "Commentary",
+     "title": "A Note on Post-Griffin Cases",
+     "meta": "Professor's note",
+     "src": "Packet pp. 569–570 · Class 20",
+     "section": "D",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "winship",
+     "name": "In re Winship",
+     "section": "C.4.a",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "winship",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "hall",
+     "name": "United States v. Hall (Posner, J., concurring)",
+     "section": "C.4.a",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "hall",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "cage-v-louisiana",
+     "name": "Cage v. Louisiana",
+     "section": "C.4.a",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "cage-victor-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "victor-v-nebraska",
+     "name": "Victor v. Nebraska",
+     "section": "C.4.a",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "cage-victor-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "davenport",
+     "name": "Davenport v. United States (statement of Sotomayor, J.)",
+     "section": "C.4.a",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "davenport",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "us-powell",
+     "name": "United States v. Powell",
+     "section": "C.4.b",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "us-powell",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "schad-v-arizona",
+     "name": "Schad v. Arizona",
+     "section": "C.4.b",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "schad-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "mcmillan-v-pennsylvania",
+     "name": "McMillan v. Pennsylvania",
+     "section": "C.5",
+     "tier": "discussed",
+     "why": "4 mentions in the class notes",
+     "own_item": null,
+     "named_in": "mcmillan-at-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "almendarez-torres-v-united-states",
+     "name": "Almendarez-Torres v. United States",
+     "section": "C.5",
+     "tier": "main",
+     "why": "9 mentions in the class notes; named in the Class 26 review",
+     "own_item": null,
+     "named_in": "mcmillan-at-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "apprendi",
+     "name": "Apprendi v. New Jersey",
+     "section": "C.5",
+     "tier": "main",
+     "why": "66 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "apprendi",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ring-v-arizona",
+     "name": "Ring v. Arizona",
+     "section": "C.5",
+     "tier": "main",
+     "why": "21 mentions in the class notes",
+     "own_item": null,
+     "named_in": "ring-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "blakely",
+     "name": "Blakely v. Washington",
+     "section": "C.5",
+     "tier": "main",
+     "why": "23 mentions in the class notes",
+     "own_item": "blakely",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "united-states-v-booker",
+     "name": "United States v. Booker",
+     "section": "C.5",
+     "tier": "discussed",
+     "why": "7 mentions in the class notes",
+     "own_item": null,
+     "named_in": "booker-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "cunningham-v-california",
+     "name": "Cunningham v. California",
+     "section": "C.5",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "cunningham-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rangel",
+     "name": "Rangel-Reyes v. United States (Thomas, J., dissenting from denial of certiorari)",
+     "section": "C.5",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": "rangel",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "oregon-v-ice",
+     "name": "Oregon v. Ice",
+     "section": "C.5",
+     "tier": "main",
+     "why": "named in the Class 26 review",
+     "own_item": null,
+     "named_in": "ice-su-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "southern-union-co-v-united-states",
+     "name": "Southern Union Co. v. United States",
+     "section": "C.5",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": null,
+     "named_in": "ice-su-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "alleyne",
+     "name": "Alleyne v. United States",
+     "section": "C.5",
+     "tier": "main",
+     "why": "13 mentions in the class notes",
+     "own_item": "alleyne",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "erlinger",
+     "name": "Erlinger v. United States",
+     "section": "C.5",
+     "tier": "discussed",
+     "why": "4 mentions in the class notes",
+     "own_item": "erlinger",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "rimlawi",
+     "name": "Rimlawi v. United States (Gorsuch, J., dissenting from denial of certiorari)",
+     "section": "C.5",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "rimlawi",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "griffin",
+     "name": "Griffin v. California",
+     "section": "D",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "griffin",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    }
+   ],
+   "class_notes_and_problems": []
+  }
+ ]
+}

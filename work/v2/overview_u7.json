@@ -1,0 +1,37 @@
+{
+ "id": "u7",
+ "lede": "The Double Jeopardy Clause protects a person from being tried twice for the same offense. Class 26 said to know the recorded video lecture, which covered mistrials, acquittals and reversals on appeal; successive prosecutions and the other uncovered parts are not tested.",
+ "covers": [
+  {
+   "head": "Mistrial without consent",
+   "text": "Retrial is allowed only if there was manifest necessity, a high degree of need to end the trial (<i>Illinois v. Somerville</i>, <i>Arizona v. Washington</i>). A hung jury is the classic example, and <i>Allen v. United States</i> approved an instruction urging deadlocked jurors to reconsider."
+  },
+  {
+   "head": "Mistrial at the defendant's request",
+   "text": "Retrial is barred only if the prosecutor intended to provoke the mistrial motion (<i>Oregon v. Kennedy</i>)."
+  },
+  {
+   "head": "Acquittals",
+   "text": "An acquittal is final even if wrong (<i>Fong Foo v. United States</i>). The government may appeal only when winning would not require a new trial, as with an acquittal entered after a guilty verdict (<i>United States v. Wilson</i>)."
+  },
+  {
+   "head": "Reversals",
+   "text": "A defendant whose conviction is reversed for trial error may be retried (<i>United States v. Ball</i>), but not after a reversal for insufficient evidence (<i>Burks v. United States</i>)."
+  }
+ ],
+ "questions": [
+  "When a defendant successfully moves for a mistrial because of prosecutorial misconduct, is retrial barred only if the prosecutor intended to provoke that motion?",
+  "May the government appeal a judgment of acquittal that the judge entered after the jury returned a guilty verdict?",
+  "Was the Court right in <i>Oregon v. Kennedy</i> to make the double jeopardy bar after a defense-requested mistrial depend on the prosecutor's intent rather than on how serious the misconduct was?"
+ ],
+ "sources": {
+  "lede": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 191, 233",
+  "covers.0": "Class 23 notes; Unit 7 packet pp. 188-193; Unit 7 packet pp. 192, 194, 234",
+  "covers.1": "Class 23 notes; Unit 7 packet pp. 195-196, 243 (Problem A.5)",
+  "covers.2": "Class 23 notes; Unit 7 packet pp. 199-206, 236",
+  "covers.3": "Class 23 notes; Class 26 notes; Unit 7 packet pp. 208-216, 243 (Problem B.2)",
+  "questions.0": "Class 23 notes; Unit 7 packet pp. 195-196",
+  "questions.1": "Class 23 notes; Unit 7 packet p. 203",
+  "questions.2": "Class 26 notes (sample essay 2); Unit 7 packet pp. 195-197"
+ }
+}

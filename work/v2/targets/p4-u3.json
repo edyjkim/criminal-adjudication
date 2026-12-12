@@ -1,0 +1,760 @@
+{
+ "part": "p4-u3",
+ "output": "work/v2/parts/p4-u3.json",
+ "units": [
+  {
+   "unit": "u3",
+   "unit_title": "Right to counsel",
+   "class_notes": [
+    11,
+    12,
+    13
+   ],
+   "packets": [
+    "OCR text/Unit 3 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 3 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Betts v. Brady",
+    "Douglas v. California",
+    "Faretta v. California",
+    "Gideon v. Wainwright",
+    "Hinton v. Alabama",
+    "McCoy v. Louisiana",
+    "Muniz v. Smith",
+    "Scott v. Illinois",
+    "Strickland v. Washington"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "The right to appointed counsel",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "The right to self-representation",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C",
+     "title": "The right to effective assistance of counsel",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Client control",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "E",
+     "title": "Other",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "betts",
+     "kind": "Case",
+     "title": "Betts v. Brady",
+     "meta": "U.S. · 1942",
+     "src": "Packet pp. 263–265 · Class 12",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "gideon",
+     "kind": "Case",
+     "title": "Gideon v. Wainwright",
+     "meta": "U.S. · 1963",
+     "src": "Packet pp. 266–267 · Class 12",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "douglas",
+     "kind": "Case",
+     "title": "Douglas v. California",
+     "meta": "U.S. · 1963",
+     "src": "Packet pp. 268–269",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "scott",
+     "kind": "Case",
+     "title": "Scott v. Illinois",
+     "meta": "U.S. · 1979",
+     "src": "Packet pp. 270–271 · Class 13",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "nichols-shelton",
+     "kind": "Commentary",
+     "title": "A Note on Nichols and Shelton",
+     "meta": "U.S. · 1994, 2002",
+     "src": "Packet p. 272 · Class 13",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "nichols-v-united-states",
+      "alabama-v-shelton"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "ross",
+     "kind": "Case",
+     "title": "Ross v. Moffitt",
+     "meta": "U.S. · 1974",
+     "src": "Packet pp. 273–274",
+     "section": "A",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "halbert-note",
+     "kind": "Commentary",
+     "title": "A Note on Halbert v. Michigan",
+     "meta": "U.S. · 2005",
+     "src": "Packet p. 275",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "halbert-v-michigan"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "gagnon-note",
+     "kind": "Commentary",
+     "title": "A Note on Gagnon v. Scarpelli",
+     "meta": "U.S. · 1973",
+     "src": "Packet pp. 276–278",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "gagnon-v-scarpelli"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ake-note",
+     "kind": "Commentary",
+     "title": "A Note on Ake v. Oklahoma",
+     "meta": "U.S. · 1985",
+     "src": "Packet p. 279",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "ake-v-oklahoma"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "fuller-note",
+     "kind": "Commentary",
+     "title": "A Note on Fuller v. Oregon",
+     "meta": "U.S. · 1974",
+     "src": "Packet p. 280",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "fuller-v-oregon"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rule-44",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 44(a)–(b)",
+     "meta": "Federal rule",
+     "src": "Supplement",
+     "section": "A",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "faretta",
+     "kind": "Case",
+     "title": "Faretta v. California",
+     "meta": "U.S. · 1975",
+     "src": "Packet pp. 282–283 · Class 13",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "post-faretta",
+     "kind": "Commentary",
+     "title": "Notes on Post-Faretta Cases",
+     "meta": "U.S. · 1984–2008",
+     "src": "Packet pp. 284–287, 329–330",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "strickland",
+     "kind": "Case",
+     "title": "Strickland v. Washington",
+     "meta": "U.S. · 1984",
+     "src": "Packet pp. 289–295",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "cronic-sullivan",
+     "kind": "Commentary",
+     "title": "A Note on Cronic and Sullivan",
+     "meta": "U.S. · 1984, 1980",
+     "src": "Packet p. 296",
+     "section": "C",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-cronic",
+      "cuyler-v-sullivan"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hinton",
+     "kind": "Case",
+     "title": "Hinton v. Alabama",
+     "meta": "U.S. · 2014",
+     "src": "Packet pp. 297–300",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "muniz",
+     "kind": "Case",
+     "title": "Muniz v. Smith",
+     "meta": "6th Cir. · 2011",
+     "src": "Packet pp. 301–302",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "garza",
+     "kind": "Case",
+     "title": "Garza v. Idaho (Thomas, J., dissenting)",
+     "meta": "U.S. · 2019",
+     "src": "Packet pp. 303–304",
+     "section": "C",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hurrell-harring",
+     "kind": "Case",
+     "title": "Hurrell-Harring v. State of New York",
+     "meta": "N.Y. · 2010",
+     "src": "Packet pp. 305–307 · Class 13",
+     "section": "C",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "gonzalez-note",
+     "kind": "Commentary",
+     "title": "A Note on Gonzalez v. United States",
+     "meta": "U.S. · 2008",
+     "src": "Packet pp. 309–310",
+     "section": "D",
+     "tier": null,
+     "names_cards": [
+      "gonzalez-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "mccoy",
+     "kind": "Case",
+     "title": "McCoy v. Louisiana",
+     "meta": "U.S. · 2018",
+     "src": "Packet pp. 311–313, 334",
+     "section": "D",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "geders-perry",
+     "kind": "Commentary",
+     "title": "A Note on Geders, Perry and Villarreal",
+     "meta": "U.S. · 1976, 1989, 2026",
+     "src": "Packet p. 314",
+     "section": "E",
+     "tier": null,
+     "names_cards": [
+      "geders-v-united-states",
+      "perry-v-leeke",
+      "villarreal-v-texas"
+     ],
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "betts",
+     "name": "Betts v. Brady",
+     "section": "A",
+     "tier": "main",
+     "why": "14 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "betts",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "gideon",
+     "name": "Gideon v. Wainwright",
+     "section": "A",
+     "tier": "main",
+     "why": "27 mentions in the class notes; most-discussed case in its section",
+     "own_item": "gideon",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "douglas",
+     "name": "Douglas v. California",
+     "section": "A",
+     "tier": "main",
+     "why": "10 mentions in the class notes",
+     "own_item": "douglas",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "scott",
+     "name": "Scott v. Illinois",
+     "section": "A",
+     "tier": "main",
+     "why": "12 mentions in the class notes; named in the Class 26 review",
+     "own_item": "scott",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "nichols-v-united-states",
+     "name": "Nichols v. United States",
+     "section": "A",
+     "tier": "discussed",
+     "why": "4 mentions in the class notes",
+     "own_item": null,
+     "named_in": "nichols-shelton",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "alabama-v-shelton",
+     "name": "Alabama v. Shelton",
+     "section": "A",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": null,
+     "named_in": "nichols-shelton",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ross",
+     "name": "Ross v. Moffitt",
+     "section": "A",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "ross",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "halbert-v-michigan",
+     "name": "Halbert v. Michigan",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "halbert-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "gagnon-v-scarpelli",
+     "name": "Gagnon v. Scarpelli",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "gagnon-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ake-v-oklahoma",
+     "name": "Ake v. Oklahoma",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "ake-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "fuller-v-oregon",
+     "name": "Fuller v. Oregon",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "fuller-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "faretta",
+     "name": "Faretta v. California",
+     "section": "B",
+     "tier": "main",
+     "why": "named in the Class 26 review; most-discussed case in its section",
+     "own_item": "faretta",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "strickland",
+     "name": "Strickland v. Washington",
+     "section": "C",
+     "tier": "main",
+     "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "strickland",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "united-states-v-cronic",
+     "name": "United States v. Cronic",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "cronic-sullivan",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "cuyler-v-sullivan",
+     "name": "Cuyler v. Sullivan",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "cronic-sullivan",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hinton",
+     "name": "Hinton v. Alabama",
+     "section": "C",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "hinton",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "muniz",
+     "name": "Muniz v. Smith",
+     "section": "C",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "muniz",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "garza",
+     "name": "Garza v. Idaho (Thomas, J., dissenting)",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "garza",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hurrell-harring",
+     "name": "Hurrell-Harring v. State of New York",
+     "section": "C",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes; state case, not on the exam",
+     "own_item": "hurrell-harring",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "gonzalez-v-united-states",
+     "name": "Gonzalez v. United States",
+     "section": "D",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "gonzalez-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "mccoy",
+     "name": "McCoy v. Louisiana",
+     "section": "D",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "mccoy",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "geders-v-united-states",
+     "name": "Geders v. United States",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "geders-perry",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "perry-v-leeke",
+     "name": "Perry v. Leeke",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "geders-perry",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "villarreal-v-texas",
+     "name": "Villarreal v. Texas",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "geders-perry",
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-11",
+     "kind": "Lecture",
+     "title": "Class 11: Guest speaker (public defender)",
+     "meta": "Oct 14, 2026",
+     "src": "Class notes 261014",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-12",
+     "kind": "Lecture",
+     "title": "Class 12: The right to appointed counsel",
+     "meta": "Oct 19, 2026",
+     "src": "Class notes 261019",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-13",
+     "kind": "Lecture",
+     "title": "Class 13: Limits of appointed counsel; self-representation",
+     "meta": "Oct 21, 2026",
+     "src": "Class notes 261021",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u3-problems",
+     "kind": "Problem set",
+     "title": "Right to counsel problems",
+     "meta": "4 parts",
+     "src": "Packet pp. 335–336",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

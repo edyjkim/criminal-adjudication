@@ -1,0 +1,21 @@
+{
+  "briefs": {},
+  "roles": {},
+  "concise": {
+    "u9-class-25": "New constitutional rules apply to all cases on direct review but, under <i>Teague</i>, not on federal habeas. States may give them broader effect, as Oregon did and Louisiana did not for jury unanimity.",
+    "u9-problems": "Twenty-two problems on federal habeas: which claims can be raised, filing deadlines, exhaustion, procedural default and its excuses, deference to state-court rulings, new evidence and successive petitions."
+  },
+  "shorts": {},
+  "sections": {},
+  "notes": {
+    "u9-class-25": {
+      "summary": "Retroactivity asks whether a new constitutional rule helps defendants whose cases began before it. The Warren Court decided the question case by case, but since <i>Griffith v. Kentucky</i> (1987) a new rule applies to every case still on direct review. Under <i>Teague v. Lane</i> (1989), new procedural rules generally do not apply on federal habeas corpus, the separate suit by which a prisoner challenges a final conviction, and <i>Edwards v. Vannoy</i> (2021) held that none can. So the 2020 requirement of unanimous jury verdicts reached cases on direct appeal but not final ones. States may give new rules broader effect: Oregon applied unanimity to everyone convicted by a split jury, while Louisiana did not, leaving about 800 people imprisoned on non-unanimous verdicts. Rules that put conduct beyond the power to punish may apply more broadly, but nearly every rule is procedural.",
+      "source": "Class 25 notes; Class 26 notes; Packet pp. 308–309"
+    },
+    "u9-problems": {
+      "summary": "Twenty-two problems on federal habeas corpus, the suit by which a state prisoner challenges a conviction in federal court. Problems 1–2 ask whether a Fourth Amendment claim, or an ineffective-assistance claim about a missed suppression motion, can be raised on habeas. Problems 3–5 test the one-year filing deadline and when state proceedings pause it, and problem 6 asks about granting relief on a claim never raised in state court. Problems 7–9 and 19–21 ask when a procedural default (a claim lost under a state procedural rule) is excused, including whether ineffective post-conviction or appellate counsel supplies cause under <i>Coleman</i>, <i>Martinez</i> and <i>Shinn</i>. Problems 10–16 ask how much deference a federal court owes a state court’s ruling on the merits. Problem 17 asks whether new expert affidavits may be considered, and problems 18 and 22 ask when a second petition may be filed.",
+      "source": "Packet pp. 339–343"
+    }
+  },
+  "_note": "Merged from work/v2/parts/*.json by check_content.py. Sources: the unit's packet and class notes only. Rules: work/v2/CONTENT_BRIEF.md."
+}

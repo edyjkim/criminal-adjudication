@@ -1,0 +1,42 @@
+{
+ "id": "u3",
+ "lede": "Unit 3 covers the right to counsel: when the state must pay for a lawyer, when a defendant may refuse one, and when a lawyer's work is so poor that a conviction cannot stand. The class kept asking how far cost shapes where the Court draws these lines.",
+ "covers": [
+  {
+   "head": "Appointed counsel",
+   "text": "<i>Gideon v. Wainwright</i> (1963) overruled <i>Betts v. Brady</i> and required counsel for every indigent felony defendant. <i>Douglas v. California</i> extended the right to a first appeal as of right."
+  },
+  {
+   "head": "Misdemeanors",
+   "text": "Under <i>Scott v. Illinois</i>, an indigent misdemeanor defendant gets a lawyer only if actually sentenced to jail, a rule the professor called backward-looking."
+  },
+  {
+   "head": "Self-representation",
+   "text": "<i>Faretta v. California</i> lets a defendant represent himself after knowingly and intelligently giving up counsel."
+  },
+  {
+   "head": "Effective assistance",
+   "text": "<i>Strickland v. Washington</i> requires deficient performance and prejudice, meaning a reasonable probability of a different result. In <i>Hinton v. Alabama</i>, keeping an inadequate expert because of a mistaken belief about a $1,000 funding cap was deficient; in <i>Muniz v. Smith</i>, a lawyer slept during cross-examination, yet the defendant lost because the evidence was overwhelming."
+  },
+  {
+   "head": "Client control",
+   "text": "Under <i>McCoy v. Louisiana</i>, the defendant decides the objective of the defense, so counsel may not concede guilt over his objection."
+  }
+ ],
+ "questions": [
+  "True or false: an indigent defendant charged with a misdemeanor has a constitutional right to appointed counsel whenever the statute authorizes a jail sentence?",
+  "True or false: to show prejudice under <i>Strickland</i>, a defendant must prove that counsel's errors more likely than not changed the outcome?",
+  "Using <i>Scott</i> and <i>Strickland</i> as examples, has the Court narrowed the right to counsel because of what full enforcement would cost, and was it right to do so?"
+ ],
+ "sources": {
+  "lede": "Class 11 notes; Class 12 notes (Scott, costs and policy); Class 13 notes (Strickland, Hurrell-Harring); Unit 3 packet pp. 270-271, 289-295, 305-307",
+  "covers.0": "Class 12 notes (Betts, Gideon, outcome); Class 13 notes (Hurrell-Harring); Unit 3 packet pp. 263-267, 305-307; Class 12 notes (Douglas, Ross); Unit 3 packet pp. 266, 268-269, 273-274",
+  "covers.1": "Class 12 notes (Scott, ex ante/ex post, collateral consequences, Rule 44); Class 13 notes (Nichols, Shelton); Class 26 notes (jury trial vs. right to counsel); Unit 3 packet pp. 270-272, 325",
+  "covers.2": "Class 13 notes (Faretta, McKaskle, Martinez); Unit 3 packet pp. 282-285",
+  "covers.3": "Class 13 notes (Strickland, Hinton, Muniz); Unit 3 packet pp. 290-295, 297-302",
+  "covers.4": "Class 13 notes (client control, McCoy); Unit 3 packet pp. 309-313, 333",
+  "questions.0": "Class 12 notes; Class 26 notes; Unit 3 packet pp. 270-271",
+  "questions.1": "Class 13 notes; Class 26 notes (sample T/F 6); Unit 3 packet pp. 292-293",
+  "questions.2": "Class 12 notes (Brennan, budgets); Class 13 notes (Marshall dissent); Class 26 notes (essay format, right and remedy); Unit 3 packet pp. 271, 293-294"
+ }
+}

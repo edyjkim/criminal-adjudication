@@ -1,0 +1,51 @@
+{
+ "id": "u1",
+ "lede": "Unit 1 covers what happens right after an arrest: a prompt hearing before a judge, the bail decision (whether the defendant is released before trial, and on what conditions), and in some cases detention until trial. The traditional rule, from <i>Stack v. Boyle</i>, is that bail serves only to make sure the defendant returns for trial. <i>United States v. Salerno</i> changed that by upholding detention of defendants found to be dangerous, a result the class debated. A second theme is wealth, because money bail can keep a poor defendant in jail when a richer one in the same position would go free.",
+ "covers": [
+  {
+   "head": "Prompt hearing after arrest",
+   "text": "After a warrantless arrest, the Fourth Amendment requires a prompt decision by a judge on whether there was probable cause (good reason to believe the person committed a crime). <i>County of Riverside v. McLaughlin</i> (1991) held that a decision within 48 hours of arrest generally meets that requirement, although an arrestee can still prove that a shorter delay was unreasonable. After 48 hours, the burden shifts to the government to show an emergency or other extraordinary circumstance, and an intervening weekend does not count. Justice Scalia's dissent argued that no more than 24 hours is needed."
+  },
+  {
+   "head": "Bail's traditional purpose",
+   "text": "<i>Stack</i> (1951) held that bail set higher than an amount reasonably calculated to assure the defendant's presence at trial is \"excessive\" under the Eighth Amendment. Bail must be set for each defendant on that defendant's own circumstances, not inferred from the indictment alone. In <i>Bandy v. United States</i> (1960), Justice Douglas, ruling alone on an application for release, asked whether a poor person can be kept in jail when a wealthy one would go free. He added that long residence, family ties and efficient police may deter flight as well as the threat of losing money does."
+  },
+  {
+   "head": "Wealth and money bail",
+   "text": "<i>ODonnell v. Harris County</i> (5th Cir. 2018) held that a Texas county violated due process and equal protection by applying its bail schedule (a fixed list of bail amounts by charge) mechanically, which kept poor misdemeanor arrestees in jail. The required remedy was an individualized hearing within 48 hours, with notice, a chance to present evidence and a reasoned decision by an impartial decision-maker, not the end of money bail. <i>United States v. Boustani</i> (2d Cir. 2019) held that the Bail Reform Act of 1984 (the federal statute governing release and detention before trial) does not let wealthy defendants avoid detention by paying for private armed guards when a poorer defendant in the same position would be detained. Class 3 called New Jersey's system, in which release without cash bail is the default, the third chapter of bail reform."
+  },
+  {
+   "head": "Preventive detention",
+   "text": "<i>Salerno</i> (1987) upheld preventive detention, meaning detention before trial because the defendant is dangerous rather than likely to flee, against a facial challenge (a claim that a statute is invalid in every application). Under the Bail Reform Act, the government must prove at an adversary hearing, by clear and convincing evidence (a standard above more-likely-than-not but below beyond a reasonable doubt), that no release conditions will reasonably assure the safety of others and the community. The Court held that this detention is regulation, not punishment, so it does not violate due process. It also held that the Eighth Amendment does not limit the government to concerns about flight, calling <i>Stack</i>'s language on that point \"far too slender a reed.\""
+  },
+  {
+   "head": "Detention in practice",
+   "text": "Class 3 noted that detention is common in federal court: about 76 percent of federal defendants were detained in the year ending September 2025, with higher rates in border districts. <i>United States v. Watkins</i> (2d Cir. 2019) held that a felon's possession of ammunition is a crime of violence that entitles the government to a detention hearing under the Act. <i>United States v. Daniels</i> (7th Cir. 1985) held that danger alone justifies detention, even if the defendant is not likely to flee. A note on <i>Kansas v. Hendricks</i> (1997) describes the Court's approval of civil commitment (confinement through a non-criminal proceeding) of a sex offender whose mental abnormality made him dangerous."
+  },
+  {
+   "head": "Counsel and first steps",
+   "text": "The professor's notes say it is surprisingly unclear whether the Sixth Amendment guarantees counsel at a bail hearing. The federal rules provide appointed counsel at the initial appearance, where bail is often set, but a study cited in the notes found that only eight states and the District of Columbia guarantee counsel at bail hearings. Class 3 used Federal Rules of Criminal Procedure 3 and 5 to show how a federal case begins: with a complaint (a sworn written accusation filed with the court), with a warrantless arrest followed by an initial appearance, or with an indictment (a formal charge voted by a grand jury), as in <i>Salerno</i>."
+  }
+ ],
+ "questions": [
+  "True or false: under <i>McLaughlin</i>, a probable cause determination made within 48 hours of a warrantless arrest can still violate the Fourth Amendment if the arrestee proves that the delay was unreasonable?",
+  "True or false: to detain a defendant as dangerous under the Bail Reform Act, the government need only prove by a preponderance of the evidence (more likely than not) that no release conditions will protect the community?",
+  "True or false: <i>Salerno</i> held that the Excessive Bail Clause allows the government to consider only the risk of flight in deciding whether to release a defendant?",
+  "Was <i>Salerno</i> right to allow detention before trial based on predicted dangerousness, or was Justice Marshall right that it undermines the presumption of innocence?",
+  "How should the law keep a defendant's wealth, or lack of it, from deciding whether he is released before trial, in light of <i>Bandy</i>, <i>ODonnell</i> and <i>Boustani</i>?"
+ ],
+ "sources": {
+  "lede": "Class 2 and 3 notes; Unit 1 packet pp. 41, 43-57",
+  "covers.0": "Class 2 notes; Unit 1 packet pp. 38-39",
+  "covers.1": "Class 2 notes; Unit 1 packet pp. 41-43",
+  "covers.2": "Class 2 and 3 notes; Unit 1 packet pp. 44-49",
+  "covers.3": "Class 3 notes; Unit 1 packet pp. 51-55",
+  "covers.4": "Class 3 notes; Unit 1 packet pp. 58-68, 72",
+  "covers.5": "Class 3 notes; Unit 1 packet pp. 74-76",
+  "questions.0": "Class 2 notes; Unit 1 packet p. 38",
+  "questions.1": "Class 3 notes; Unit 1 packet pp. 51, 53",
+  "questions.2": "Class 3 notes; Unit 1 packet pp. 54-55",
+  "questions.3": "Class 3 notes; Unit 1 packet pp. 51-57",
+  "questions.4": "Class 2 and 3 notes; Unit 1 packet pp. 43-49"
+ }
+}

@@ -1,0 +1,1128 @@
+{
+ "part": "p8-u5-u7",
+ "output": "work/v2/parts/p8-u5-u7.json",
+ "units": [
+  {
+   "unit": "u5",
+   "unit_title": "Sentencing",
+   "class_notes": [
+    19,
+    20,
+    21
+   ],
+   "packets": [
+    "OCR text/Unit 5 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 5 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Harmelin v. Michigan",
+    "United States v. Booker"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "Basic principles",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "Guideline sentencing",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C",
+     "title": "First Step Act",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Victims' rights",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "E",
+     "title": "Cruel and unusual punishment",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "williams-ny",
+     "kind": "Case",
+     "title": "Williams v. New York",
+     "meta": "U.S. · 1949",
+     "src": "Packet pp. 4–6 · Class 20",
+     "section": "A",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "rule-32",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 32 (Sentencing and judgment)",
+     "meta": "Federal rule · supplement",
+     "src": "Supplement",
+     "section": "A",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "mistretta-note",
+     "kind": "Commentary",
+     "title": "A Note on Mistretta",
+     "meta": "U.S. · 1989",
+     "src": "Packet p. 8 · Class 21",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "mistretta-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "booker-remedy-note",
+     "kind": "Commentary",
+     "title": "A Note on the Booker Remedial Opinion",
+     "meta": "U.S. · 2005",
+     "src": "Packet pp. 9–10 · Classes 19, 21",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "u5-united-states-v-booker"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "adelson",
+     "kind": "Case",
+     "title": "United States v. Adelson",
+     "meta": "S.D.N.Y. · 2006",
+     "src": "Packet pp. 11–16 · Class 21",
+     "section": "B",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "guideline-provisions",
+     "kind": "Rule or document",
+     "title": "Guideline provisions (skim)",
+     "meta": "U.S. Sentencing Commission",
+     "src": "Packet pp. 17–35, 37–38 · Classes 20–21",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "relevant-conduct-note",
+     "kind": "Commentary",
+     "title": "A Note on Relevant Conduct",
+     "meta": "Professor's note",
+     "src": "Packet p. 36 · Class 26",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "fsa-intro",
+     "kind": "Commentary",
+     "title": "Nellis and Komar, \"The First Step Act: Ending Mass Incarceration in Federal Prisons\"",
+     "meta": "The Sentencing Project · Aug. 2023",
+     "src": "Packet pp. 40–41 · Class 21",
+     "section": "C",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "compassionate-provisions",
+     "kind": "Rule or document",
+     "title": "Compassionate release: provisions",
+     "meta": "Statutes and policy statement",
+     "src": "Packet pp. 42–44",
+     "section": "C",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "beck",
+     "kind": "Case",
+     "title": "United States v. Beck",
+     "meta": "M.D.N.C. · 2019",
+     "src": "Packet pp. 45–51",
+     "section": "C",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rutherford-fernandez",
+     "kind": "Commentary",
+     "title": "A Note on Rutherford and Fernandez",
+     "meta": "U.S. · 2026",
+     "src": "Packet pp. 52–53",
+     "section": "C",
+     "tier": null,
+     "names_cards": [
+      "rutherford-v-united-states",
+      "fernandez-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "antrobus",
+     "kind": "Case",
+     "title": "United States v. Antrobus",
+     "meta": "10th Cir. · 2008",
+     "src": "Packet pp. 55–56",
+     "section": "D",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "weems-note",
+     "kind": "Commentary",
+     "title": "A Note on Weems v. United States",
+     "meta": "U.S. · 1910",
+     "src": "Packet p. 58",
+     "section": "E",
+     "tier": null,
+     "names_cards": [
+      "weems-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harmelin",
+     "kind": "Case",
+     "title": "Harmelin v. Michigan",
+     "meta": "U.S. · 1991",
+     "src": "Packet pp. 59–68 · Class 21",
+     "section": "E",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "fain",
+     "kind": "Case",
+     "title": "State v. Fain",
+     "meta": "Wash. · 1980",
+     "src": "Packet pp. 69–74",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "punitive-damages-note",
+     "kind": "Commentary",
+     "title": "A Note on Punitive Damages",
+     "meta": "Professor's note",
+     "src": "Packet p. 75",
+     "section": "E",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "williams-ny",
+     "name": "Williams v. New York",
+     "section": "A",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "williams-ny",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "mistretta-v-united-states",
+     "name": "Mistretta v. United States",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "mistretta-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "u5-united-states-v-booker",
+     "name": "United States v. Booker",
+     "section": "B",
+     "tier": "main",
+     "why": "12 mentions in the class notes; most-discussed case in its section",
+     "own_item": null,
+     "named_in": "booker-remedy-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "adelson",
+     "name": "United States v. Adelson",
+     "section": "B",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "adelson",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "beck",
+     "name": "United States v. Beck",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "beck",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rutherford-v-united-states",
+     "name": "Rutherford v. United States",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "rutherford-fernandez",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "fernandez-v-united-states",
+     "name": "Fernandez v. United States",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "rutherford-fernandez",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "antrobus",
+     "name": "United States v. Antrobus",
+     "section": "D",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "antrobus",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "weems-v-united-states",
+     "name": "Weems v. United States",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "weems-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harmelin",
+     "name": "Harmelin v. Michigan",
+     "section": "E",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "harmelin",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "fain",
+     "name": "State v. Fain",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "fain",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-19",
+     "kind": "Lecture",
+     "title": "Class 19: <i>Apprendi</i> to <i>Booker</i>",
+     "meta": "Nov 11, 2026",
+     "src": "Class notes 261111",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-20",
+     "kind": "Lecture",
+     "title": "Class 20: Sentencing history and Guidelines calculations",
+     "meta": "Nov 16, 2026",
+     "src": "Class notes 261116",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-21",
+     "kind": "Lecture",
+     "title": "Class 21: Guidelines in practice, First Step Act, and the Eighth Amendment",
+     "meta": "Nov 18, 2026",
+     "src": "Class notes 261118",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-26",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (sentencing portion)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u5-problems",
+     "kind": "Problem set",
+     "title": "Sentencing problems",
+     "meta": "4 parts",
+     "src": "Packet pp. 95–97 · Class 20",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  },
+  {
+   "unit": "u7",
+   "unit_title": "Double jeopardy",
+   "class_notes": [
+    23
+   ],
+   "packets": [
+    "OCR text/Unit 7 and 8 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 7 and 8 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Allen v. United States",
+    "Arizona v. Washington",
+    "Burks v. United States",
+    "Fong Foo v. United States",
+    "Illinois v. Somerville",
+    "Oregon v. Kennedy",
+    "United States v. Ball",
+    "United States v. Wilson"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "Reprosecution after a mistrial",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "Reprosecution after an acquittal",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C",
+     "title": "Reprosecution after a reversal of a conviction",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Multiple punishment",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "E",
+     "title": "Double jeopardy and joinder",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "F",
+     "title": "Reprosecution by a different sovereign",
+     "type": "leaf-without-cases",
+     "needs": [
+      "summary",
+      "source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "somerville",
+     "kind": "Case",
+     "title": "Illinois v. Somerville",
+     "meta": "U.S. · 1973",
+     "src": "Packet pp. 188–190 · Class 23",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "washington",
+     "kind": "Case",
+     "title": "Arizona v. Washington",
+     "meta": "U.S. · 1978",
+     "src": "Packet pp. 191–193 · Class 23",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "allen",
+     "kind": "Case",
+     "title": "Allen v. United States",
+     "meta": "U.S. · 1896",
+     "src": "Packet p. 194 · Class 23",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "kennedy",
+     "kind": "Case",
+     "title": "Oregon v. Kennedy",
+     "meta": "U.S. · 1982",
+     "src": "Packet pp. 195–197 · Classes 23, 26",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "crist-note",
+     "kind": "Commentary",
+     "title": "A Note on Crist v. Bretz",
+     "meta": "U.S. · 1978",
+     "src": "Packet p. 187 · Class 23",
+     "section": "A",
+     "tier": null,
+     "names_cards": [
+      "crist-v-bretz"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "fong-foo",
+     "kind": "Case",
+     "title": "Fong Foo v. United States",
+     "meta": "U.S. · 1962",
+     "src": "Packet pp. 199–201 · Class 23",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "mcelrath-note",
+     "kind": "Commentary",
+     "title": "A Note on McElrath",
+     "meta": "U.S. · 2024",
+     "src": "Packet p. 202",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "mcelrath-v-georgia"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "wilson-note",
+     "kind": "Commentary",
+     "title": "A Note on United States v. Wilson",
+     "meta": "U.S. · 1975",
+     "src": "Packet p. 203 · Classes 23, 25",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-wilson"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "us-v-scott",
+     "kind": "Case",
+     "title": "United States v. Scott",
+     "meta": "U.S. · 1978",
+     "src": "Packet pp. 204–206",
+     "section": "B",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ball-burks-lockhart",
+     "kind": "Commentary",
+     "title": "A Note on Ball, Burks and Lockhart",
+     "meta": "U.S. · 1896, 1978, 1988",
+     "src": "Packet pp. 208–209 · Class 23",
+     "section": "C",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-ball",
+      "burks-v-united-states",
+      "lockhart-v-nelson"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "smith-2023-dj",
+     "kind": "Case",
+     "title": "Smith v. United States (2023)",
+     "meta": "U.S. · 2023",
+     "src": "Packet pp. 210–216 · Classes 23, 26",
+     "section": "C",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "missouri-hunter",
+     "kind": "Case",
+     "title": "Missouri v. Hunter",
+     "meta": "U.S. · 1983",
+     "src": "Packet pp. 218–220",
+     "section": "D",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "barrett-note",
+     "kind": "Commentary",
+     "title": "A Note on Barrett v. United States",
+     "meta": "U.S. · 2026",
+     "src": "Packet p. 221",
+     "section": "D",
+     "tier": null,
+     "names_cards": [
+      "barrett-v-united-states"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harris-oklahoma",
+     "kind": "Case",
+     "title": "Harris v. Oklahoma",
+     "meta": "U.S. · 1977",
+     "src": "Packet p. 223",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ashe",
+     "kind": "Case",
+     "title": "Ashe v. Swenson",
+     "meta": "U.S. · 1970",
+     "src": "Packet pp. 224–226",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harris-washington",
+     "kind": "Case",
+     "title": "Harris v. Washington",
+     "meta": "U.S. · 1971",
+     "src": "Packet pp. 227–228",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "currier",
+     "kind": "Case",
+     "title": "Currier v. Virginia (Gorsuch, J., plurality excerpt)",
+     "meta": "U.S. · 2018",
+     "src": "Packet pp. 229–230",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "dual-sovereignty-note",
+     "kind": "Commentary",
+     "title": "A Note on the Dual Sovereignty Doctrine",
+     "meta": "Professor's note",
+     "src": "Packet p. 232",
+     "section": "F",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "somerville",
+     "name": "Illinois v. Somerville",
+     "section": "A",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "somerville",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "washington",
+     "name": "Arizona v. Washington",
+     "section": "A",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "washington",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "allen",
+     "name": "Allen v. United States",
+     "section": "A",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "allen",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "kennedy",
+     "name": "Oregon v. Kennedy",
+     "section": "A",
+     "tier": "main",
+     "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "kennedy",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "crist-v-bretz",
+     "name": "Crist v. Bretz",
+     "section": "A",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "crist-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "fong-foo",
+     "name": "Fong Foo v. United States",
+     "section": "B",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "fong-foo",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "mcelrath-v-georgia",
+     "name": "McElrath v. Georgia",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "mcelrath-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-wilson",
+     "name": "United States v. Wilson",
+     "section": "B",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": null,
+     "named_in": "wilson-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "us-v-scott",
+     "name": "United States v. Scott",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "us-v-scott",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-ball",
+     "name": "United States v. Ball",
+     "section": "C",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": null,
+     "named_in": "ball-burks-lockhart",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "burks-v-united-states",
+     "name": "Burks v. United States",
+     "section": "C",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": null,
+     "named_in": "ball-burks-lockhart",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "lockhart-v-nelson",
+     "name": "Lockhart v. Nelson",
+     "section": "C",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "ball-burks-lockhart",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "smith-2023-dj",
+     "name": "Smith v. United States (2023)",
+     "section": "C",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "smith-2023-dj",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "missouri-hunter",
+     "name": "Missouri v. Hunter",
+     "section": "D",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "missouri-hunter",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "barrett-v-united-states",
+     "name": "Barrett v. United States",
+     "section": "D",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "barrett-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harris-oklahoma",
+     "name": "Harris v. Oklahoma",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "harris-oklahoma",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "ashe",
+     "name": "Ashe v. Swenson",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "ashe",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "harris-washington",
+     "name": "Harris v. Washington",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "harris-washington",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "currier",
+     "name": "Currier v. Virginia (Gorsuch, J., plurality excerpt)",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "currier",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-23",
+     "kind": "Lecture",
+     "title": "Class 23: Double jeopardy (recorded)",
+     "meta": "Nov 27, 2026",
+     "src": "Class notes 261127",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-26-u7",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (double jeopardy points)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u7-problems",
+     "kind": "Problem set",
+     "title": "Double jeopardy problems",
+     "meta": "5 parts",
+     "src": "Packet pp. 242–245 · Class 23",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

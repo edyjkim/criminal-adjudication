@@ -1,0 +1,2767 @@
+{
+ "powell": {
+  "key": "powell",
+  "name": "Powell v. Alabama",
+  "unit": "intro",
+  "section": "Introduction",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   1
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes; most-discussed case in its section"
+ },
+ "palko": {
+  "key": "palko",
+  "name": "Palko v. Connecticut",
+  "unit": "intro",
+  "section": "Introduction",
+  "mentions": 7,
+  "class26": 0,
+  "classes": [
+   1
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "timbs": {
+  "key": "timbs",
+  "name": "Timbs v. Indiana",
+  "unit": "intro",
+  "section": "Introduction",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "slaughterhouse-cases": {
+  "key": "slaughterhouse-cases",
+  "name": "Slaughterhouse Cases",
+  "unit": "intro",
+  "section": "Introduction",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   1
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "mclaughlin": {
+  "key": "mclaughlin",
+  "name": "County of Riverside v. McLaughlin",
+  "unit": "u1",
+  "section": "A. Initial appearance",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   2
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "stack": {
+  "key": "stack",
+  "name": "Stack v. Boyle",
+  "unit": "u1",
+  "section": "B. Traditional considerations",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   2,
+   3
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "bandy": {
+  "key": "bandy",
+  "name": "Bandy v. United States",
+  "unit": "u1",
+  "section": "B. Traditional considerations",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   2,
+   3
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "odonnell": {
+  "key": "odonnell",
+  "name": "ODonnell v. Harris County",
+  "unit": "u1",
+  "section": "B. Traditional considerations",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   2
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "boustani": {
+  "key": "boustani",
+  "name": "United States v. Boustani",
+  "unit": "u1",
+  "section": "B. Traditional considerations",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   2,
+   3
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "salerno": {
+  "key": "salerno",
+  "name": "United States v. Salerno",
+  "unit": "u1",
+  "section": "C. Preventive detention",
+  "mentions": 13,
+  "class26": 3,
+  "classes": [
+   2,
+   3
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "watkins": {
+  "key": "watkins",
+  "name": "United States v. Watkins",
+  "unit": "u1",
+  "section": "C. Preventive detention",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "daniels": {
+  "key": "daniels",
+  "name": "United States v. Daniels",
+  "unit": "u1",
+  "section": "C. Preventive detention",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "furgal": {
+  "key": "furgal",
+  "name": "State v. Furgal",
+  "unit": "u1",
+  "section": "C. Preventive detention",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": true,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "kansas-v-hendricks": {
+  "key": "kansas-v-hendricks",
+  "name": "Kansas v. Hendricks",
+  "unit": "u1",
+  "section": "C. Preventive detention",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "batchelder": {
+  "key": "batchelder",
+  "name": "United States v. Batchelder",
+  "unit": "u2",
+  "section": "A.1 Prosecutorial discretion: general principles",
+  "mentions": 13,
+  "class26": 0,
+  "classes": [
+   4,
+   5
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes; most-discussed case in its section"
+ },
+ "attica": {
+  "key": "attica",
+  "name": "Inmates of Attica v. Rockefeller",
+  "unit": "u2",
+  "section": "A.1 Prosecutorial discretion: general principles",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   4
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "pataki": {
+  "key": "pataki",
+  "name": "Johnson v. Pataki",
+  "unit": "u2",
+  "section": "A.1 Prosecutorial discretion: general principles",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   5
+  ],
+  "state": true,
+  "tier": "discussed",
+  "why": "1 mention in the class notes; state case, not on the exam"
+ },
+ "in-re-us": {
+  "key": "in-re-us",
+  "name": "In re United States",
+  "unit": "u2",
+  "section": "A.1 Prosecutorial discretion: general principles",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   4
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "oyler": {
+  "key": "oyler",
+  "name": "Oyler v. Boles",
+  "unit": "u2",
+  "section": "A.2 Selective prosecution",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   5
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "armstrong": {
+  "key": "armstrong",
+  "name": "United States v. Armstrong",
+  "unit": "u2",
+  "section": "A.2 Selective prosecution",
+  "mentions": 7,
+  "class26": 2,
+  "classes": [
+   4,
+   5
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; most-discussed case in its section"
+ },
+ "yick-wo": {
+  "key": "yick-wo",
+  "name": "Yick Wo v. Hopkins",
+  "unit": "u2",
+  "section": "A.2 Selective prosecution",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   5
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "hurtado-v-california": {
+  "key": "hurtado-v-california",
+  "name": "Hurtado v. California",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "lem-woon": {
+  "key": "lem-woon",
+  "name": "Lem Woon",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "costello": {
+  "key": "costello",
+  "name": "Costello v. United States",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 7,
+  "class26": 0,
+  "classes": [
+   6,
+   7
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "7 mentions in the class notes"
+ },
+ "united-states-v-calandra": {
+  "key": "united-states-v-calandra",
+  "name": "United States v. Calandra",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   6,
+   7
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "williams": {
+  "key": "williams",
+  "name": "United States v. Williams",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 16,
+  "class26": 0,
+  "classes": [
+   6,
+   7,
+   8
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "16 mentions in the class notes; most-discussed case in its section"
+ },
+ "nova-scotia": {
+  "key": "nova-scotia",
+  "name": "Bank of Nova Scotia v. United States",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   6,
+   7
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "mechanik": {
+  "key": "mechanik",
+  "name": "United States v. Mechanik",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 13,
+  "class26": 0,
+  "classes": [
+   6,
+   7,
+   8
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "harmon": {
+  "key": "harmon",
+  "name": "United States v. Harmon",
+  "unit": "u2",
+  "section": "B. Grand jury screening",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "russell": {
+  "key": "russell",
+  "name": "Russell v. United States",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 17,
+  "class26": 2,
+  "classes": [
+   7,
+   8
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "17 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "resendiz": {
+  "key": "resendiz",
+  "name": "United States v. Resendiz-Ponce",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 9,
+  "class26": 0,
+  "classes": [
+   7,
+   8
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "9 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "stirone": {
+  "key": "stirone",
+  "name": "Stirone v. United States",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 13,
+  "class26": 0,
+  "classes": [
+   8
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "samuels": {
+  "key": "samuels",
+  "name": "United States v. Samuels",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 5,
+  "class26": 0,
+  "classes": [
+   8
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "5 mentions in the class notes"
+ },
+ "miller": {
+  "key": "miller",
+  "name": "United States v. Miller",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 7,
+  "class26": 0,
+  "classes": [
+   8
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "7 mentions in the class notes"
+ },
+ "bell": {
+  "key": "bell",
+  "name": "Bell v. United States",
+  "unit": "u2",
+  "section": "C. The charging instrument",
+  "mentions": 5,
+  "class26": 0,
+  "classes": [
+   8,
+   9
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "5 mentions in the class notes"
+ },
+ "zafiro": {
+  "key": "zafiro",
+  "name": "Zafiro v. United States",
+  "unit": "u2",
+  "section": "D.1 Joinder: general principles",
+  "mentions": 3,
+  "class26": 2,
+  "classes": [
+   8,
+   9
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; most-discussed case in its section"
+ },
+ "bruton": {
+  "key": "bruton",
+  "name": "Bruton v. United States",
+  "unit": "u2",
+  "section": "D.2 Bruton issues",
+  "mentions": 29,
+  "class26": 5,
+  "classes": [
+   8,
+   9,
+   10
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "29 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "gray": {
+  "key": "gray",
+  "name": "Gray v. Maryland",
+  "unit": "u2",
+  "section": "D.2 Bruton issues",
+  "mentions": 11,
+  "class26": 1,
+  "classes": [
+   9
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "11 mentions in the class notes; named in the Class 26 review"
+ },
+ "samia": {
+  "key": "samia",
+  "name": "Samia v. United States",
+  "unit": "u2",
+  "section": "D.2 Bruton issues",
+  "mentions": 16,
+  "class26": 6,
+  "classes": [
+   9,
+   10
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "16 mentions in the class notes; named in the Class 26 review; at least half as many mentions as the most-discussed case in its section"
+ },
+ "ricardo-b": {
+  "key": "ricardo-b",
+  "name": "People v. Ricardo B.",
+  "unit": "u2",
+  "section": "D.2 Bruton issues",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": true,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "smith": {
+  "key": "smith",
+  "name": "Smith v. United States",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   9
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "cabrales": {
+  "key": "cabrales",
+  "name": "United States v. Cabrales",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 5,
+  "class26": 0,
+  "classes": [
+   10
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "rodriguez-moreno": {
+  "key": "rodriguez-moreno",
+  "name": "United States v. Rodriguez-Moreno",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   10
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "abouammo": {
+  "key": "abouammo",
+  "name": "Abouammo v. United States",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   10
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "ramirez-amaya": {
+  "key": "ramirez-amaya",
+  "name": "United States v. Ramirez-Amaya",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "hart-williams": {
+  "key": "hart-williams",
+  "name": "United States v. Hart-Williams",
+  "unit": "u2",
+  "section": "E. Venue and vicinage",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "betts": {
+  "key": "betts",
+  "name": "Betts v. Brady",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 14,
+  "class26": 0,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "14 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "gideon": {
+  "key": "gideon",
+  "name": "Gideon v. Wainwright",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 27,
+  "class26": 0,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "27 mentions in the class notes; most-discussed case in its section"
+ },
+ "douglas": {
+  "key": "douglas",
+  "name": "Douglas v. California",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 10,
+  "class26": 0,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "10 mentions in the class notes"
+ },
+ "scott": {
+  "key": "scott",
+  "name": "Scott v. Illinois",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 12,
+  "class26": 1,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "12 mentions in the class notes; named in the Class 26 review"
+ },
+ "nichols-v-united-states": {
+  "key": "nichols-v-united-states",
+  "name": "Nichols v. United States",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "4 mentions in the class notes"
+ },
+ "alabama-v-shelton": {
+  "key": "alabama-v-shelton",
+  "name": "Alabama v. Shelton",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "ross": {
+  "key": "ross",
+  "name": "Ross v. Moffitt",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   12
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "halbert-v-michigan": {
+  "key": "halbert-v-michigan",
+  "name": "Halbert v. Michigan",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "gagnon-v-scarpelli": {
+  "key": "gagnon-v-scarpelli",
+  "name": "Gagnon v. Scarpelli",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "ake-v-oklahoma": {
+  "key": "ake-v-oklahoma",
+  "name": "Ake v. Oklahoma",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "fuller-v-oregon": {
+  "key": "fuller-v-oregon",
+  "name": "Fuller v. Oregon",
+  "unit": "u3",
+  "section": "A. The right to appointed counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "faretta": {
+  "key": "faretta",
+  "name": "Faretta v. California",
+  "unit": "u3",
+  "section": "B. The right to self-representation",
+  "mentions": 5,
+  "class26": 2,
+  "classes": [
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; most-discussed case in its section"
+ },
+ "strickland": {
+  "key": "strickland",
+  "name": "Strickland v. Washington",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 4,
+  "class26": 1,
+  "classes": [
+   12,
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section"
+ },
+ "united-states-v-cronic": {
+  "key": "united-states-v-cronic",
+  "name": "United States v. Cronic",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "cuyler-v-sullivan": {
+  "key": "cuyler-v-sullivan",
+  "name": "Cuyler v. Sullivan",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "hinton": {
+  "key": "hinton",
+  "name": "Hinton v. Alabama",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 6,
+  "class26": 0,
+  "classes": [
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "muniz": {
+  "key": "muniz",
+  "name": "Muniz v. Smith",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "garza": {
+  "key": "garza",
+  "name": "Garza v. Idaho (Thomas, J., dissenting)",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "hurrell-harring": {
+  "key": "hurrell-harring",
+  "name": "Hurrell-Harring v. State of New York",
+  "unit": "u3",
+  "section": "C. The right to effective assistance of counsel",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   13
+  ],
+  "state": true,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes; state case, not on the exam"
+ },
+ "gonzalez-v-united-states": {
+  "key": "gonzalez-v-united-states",
+  "name": "Gonzalez v. United States",
+  "unit": "u3",
+  "section": "D. Client control",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "mccoy": {
+  "key": "mccoy",
+  "name": "McCoy v. Louisiana",
+  "unit": "u3",
+  "section": "D. Client control",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   13
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "geders-v-united-states": {
+  "key": "geders-v-united-states",
+  "name": "Geders v. United States",
+  "unit": "u3",
+  "section": "E. Other",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "perry-v-leeke": {
+  "key": "perry-v-leeke",
+  "name": "Perry v. Leeke",
+  "unit": "u3",
+  "section": "E. Other",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "villarreal-v-texas": {
+  "key": "villarreal-v-texas",
+  "name": "Villarreal v. Texas",
+  "unit": "u3",
+  "section": "E. Other",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "jencks": {
+  "key": "jencks",
+  "name": "Jencks v. United States",
+  "unit": "u4",
+  "section": "A.1 Statutory discovery for the defense",
+  "mentions": 11,
+  "class26": 2,
+  "classes": [
+   14,
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "11 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "glossip-v-oklahoma": {
+  "key": "glossip-v-oklahoma",
+  "name": "Glossip v. Oklahoma",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "brady": {
+  "key": "brady",
+  "name": "Brady v. Maryland",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 48,
+  "class26": 6,
+  "classes": [
+   14,
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "48 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "giglio": {
+  "key": "giglio",
+  "name": "Giglio v. United States",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes"
+ },
+ "bagley": {
+  "key": "bagley",
+  "name": "United States v. Bagley",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 28,
+  "class26": 2,
+  "classes": [
+   14,
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "28 mentions in the class notes; named in the Class 26 review; at least half as many mentions as the most-discussed case in its section"
+ },
+ "kyles": {
+  "key": "kyles",
+  "name": "Kyles v. Whitley (excerpt)",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes"
+ },
+ "wood-v-bartholomew": {
+  "key": "wood-v-bartholomew",
+  "name": "Wood v. Bartholomew",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   14
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "jordan": {
+  "key": "jordan",
+  "name": "In re Jordan",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 12,
+  "class26": 0,
+  "classes": [
+   14,
+   15
+  ],
+  "state": true,
+  "tier": "discussed",
+  "why": "12 mentions in the class notes; state case, not on the exam"
+ },
+ "carter-burch": {
+  "key": "carter-burch",
+  "name": "Carter v. Burch",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "olsen": {
+  "key": "olsen",
+  "name": "United States v. Olsen (Kozinski, C.J., dissenting)",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "youngblood": {
+  "key": "youngblood",
+  "name": "Arizona v. Youngblood",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 10,
+  "class26": 1,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "10 mentions in the class notes; named in the Class 26 review"
+ },
+ "illinois-v-fisher": {
+  "key": "illinois-v-fisher",
+  "name": "Illinois v. Fisher",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "morales": {
+  "key": "morales",
+  "name": "State v. Morales",
+  "unit": "u4",
+  "section": "A.2 Brady and missing evidence",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": true,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes; state case, not on the exam"
+ },
+ "taylor-illinois": {
+  "key": "taylor-illinois",
+  "name": "Taylor v. Illinois",
+  "unit": "u4",
+  "section": "A.3 Discovery for the prosecution",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "klopfer": {
+  "key": "klopfer",
+  "name": "Klopfer v. North Carolina",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 9,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "9 mentions in the class notes"
+ },
+ "barker": {
+  "key": "barker",
+  "name": "Barker v. Wingo",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 22,
+  "class26": 0,
+  "classes": [
+   15,
+   16
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "22 mentions in the class notes; most-discussed case in its section"
+ },
+ "doggett-v-united-states": {
+  "key": "doggett-v-united-states",
+  "name": "Doggett v. United States",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   15
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "ferreira": {
+  "key": "ferreira",
+  "name": "United States v. Ferreira (Kethledge, J., dissenting)",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-macdonald": {
+  "key": "united-states-v-macdonald",
+  "name": "United States v. MacDonald",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-loud-hawk": {
+  "key": "united-states-v-loud-hawk",
+  "name": "United States v. Loud Hawk",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "strunk": {
+  "key": "strunk",
+  "name": "Strunk v. United States",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   15,
+   17
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "lovasco": {
+  "key": "lovasco",
+  "name": "United States v. Lovasco",
+  "unit": "u4",
+  "section": "B. The right to a speedy disposition",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "duncan": {
+  "key": "duncan",
+  "name": "Duncan v. Louisiana",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "baldwin": {
+  "key": "baldwin",
+  "name": "Baldwin v. New York",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "blanton-v-city-of-north-las-vegas": {
+  "key": "blanton-v-city-of-north-las-vegas",
+  "name": "Blanton v. City of North Las Vegas",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "lewis-v-united-states": {
+  "key": "lewis-v-united-states",
+  "name": "Lewis v. United States",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 1,
+  "class26": 1,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review"
+ },
+ "ramos": {
+  "key": "ramos",
+  "name": "Ramos v. Louisiana",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 2,
+  "class26": 1,
+  "classes": [
+   16,
+   19
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review"
+ },
+ "williams-fla": {
+  "key": "williams-fla",
+  "name": "Williams v. Florida",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "ballew-v-georgia": {
+  "key": "ballew-v-georgia",
+  "name": "Ballew v. Georgia",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "burch-v-louisiana": {
+  "key": "burch-v-louisiana",
+  "name": "Burch v. Louisiana",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "khorrami": {
+  "key": "khorrami",
+  "name": "Khorrami v. Arizona (Gorsuch, J., dissenting from denial of certiorari)",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "patton-v-united-states": {
+  "key": "patton-v-united-states",
+  "name": "Patton v. United States",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "singer": {
+  "key": "singer",
+  "name": "Singer v. United States",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   16,
+   19
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "sparf": {
+  "key": "sparf",
+  "name": "Sparf v. United States",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   17
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "dougherty": {
+  "key": "dougherty",
+  "name": "United States v. Dougherty",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   17
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "shannon-v-united-states": {
+  "key": "shannon-v-united-states",
+  "name": "Shannon v. United States",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "valdivias": {
+  "key": "valdivias",
+  "name": "United States v. Valdivias",
+  "unit": "u4",
+  "section": "C.1 Right to jury trial",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "taylor-la": {
+  "key": "taylor-la",
+  "name": "Taylor v. Louisiana",
+  "unit": "u4",
+  "section": "C.2 Jury selection: the venire",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   17
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "berghuis": {
+  "key": "berghuis",
+  "name": "Berghuis v. Smith (Thomas, J., concurring)",
+  "unit": "u4",
+  "section": "C.2 Jury selection: the venire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "ham-v-south-carolina": {
+  "key": "ham-v-south-carolina",
+  "name": "Ham v. South Carolina",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "ristaino-v-ross": {
+  "key": "ristaino-v-ross",
+  "name": "Ristaino v. Ross",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "swain": {
+  "key": "swain",
+  "name": "Swain v. Alabama",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 15,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "15 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "batson": {
+  "key": "batson",
+  "name": "Batson v. Kentucky",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 21,
+  "class26": 2,
+  "classes": [
+   16,
+   18
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "21 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "alvarado-v-united-states": {
+  "key": "alvarado-v-united-states",
+  "name": "Alvarado v. United States",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "powers-v-ohio": {
+  "key": "powers-v-ohio",
+  "name": "Powers v. Ohio",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "mccollum": {
+  "key": "mccollum",
+  "name": "Georgia v. McCollum",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "purkett": {
+  "key": "purkett",
+  "name": "Purkett v. Elem",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "miller-el": {
+  "key": "miller-el",
+  "name": "Miller-El",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "snyder-v-louisiana": {
+  "key": "snyder-v-louisiana",
+  "name": "Snyder v. Louisiana",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "foster-v-chatman": {
+  "key": "foster-v-chatman",
+  "name": "Foster v. Chatman",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "flowers-v-mississippi": {
+  "key": "flowers-v-mississippi",
+  "name": "Flowers v. Mississippi",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   18
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "4 mentions in the class notes"
+ },
+ "us-hinton": {
+  "key": "us-hinton",
+  "name": "United States v. Hinton",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "davis-mn": {
+  "key": "davis-mn",
+  "name": "Davis v. Minnesota",
+  "unit": "u4",
+  "section": "C.3 Voir dire",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "winship": {
+  "key": "winship",
+  "name": "In re Winship",
+  "unit": "u4",
+  "section": "C.4a Reasonable doubt",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "hall": {
+  "key": "hall",
+  "name": "United States v. Hall (Posner, J., concurring)",
+  "unit": "u4",
+  "section": "C.4a Reasonable doubt",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "cage-v-louisiana": {
+  "key": "cage-v-louisiana",
+  "name": "Cage v. Louisiana",
+  "unit": "u4",
+  "section": "C.4a Reasonable doubt",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "victor-v-nebraska": {
+  "key": "victor-v-nebraska",
+  "name": "Victor v. Nebraska",
+  "unit": "u4",
+  "section": "C.4a Reasonable doubt",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "davenport": {
+  "key": "davenport",
+  "name": "Davenport v. United States (statement of Sotomayor, J.)",
+  "unit": "u4",
+  "section": "C.4a Reasonable doubt",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "us-powell": {
+  "key": "us-powell",
+  "name": "United States v. Powell",
+  "unit": "u4",
+  "section": "C.4b Unanimity and inconsistent verdicts",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   16
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "schad-v-arizona": {
+  "key": "schad-v-arizona",
+  "name": "Schad v. Arizona",
+  "unit": "u4",
+  "section": "C.4b Unanimity and inconsistent verdicts",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "mcmillan-v-pennsylvania": {
+  "key": "mcmillan-v-pennsylvania",
+  "name": "McMillan v. Pennsylvania",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "4 mentions in the class notes"
+ },
+ "almendarez-torres-v-united-states": {
+  "key": "almendarez-torres-v-united-states",
+  "name": "Almendarez-Torres v. United States",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 9,
+  "class26": 1,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "9 mentions in the class notes; named in the Class 26 review"
+ },
+ "apprendi": {
+  "key": "apprendi",
+  "name": "Apprendi v. New Jersey",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 66,
+  "class26": 1,
+  "classes": [
+   18,
+   19,
+   20
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "66 mentions in the class notes; named in the Class 26 review; most-discussed case in its section"
+ },
+ "ring-v-arizona": {
+  "key": "ring-v-arizona",
+  "name": "Ring v. Arizona",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 21,
+  "class26": 0,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "21 mentions in the class notes"
+ },
+ "blakely": {
+  "key": "blakely",
+  "name": "Blakely v. Washington",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 23,
+  "class26": 0,
+  "classes": [
+   19,
+   20
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "23 mentions in the class notes"
+ },
+ "united-states-v-booker": {
+  "key": "united-states-v-booker",
+  "name": "United States v. Booker",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 7,
+  "class26": 0,
+  "classes": [
+   19,
+   20
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "7 mentions in the class notes"
+ },
+ "cunningham-v-california": {
+  "key": "cunningham-v-california",
+  "name": "Cunningham v. California",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "rangel": {
+  "key": "rangel",
+  "name": "Rangel-Reyes v. United States (Thomas, J., dissenting from denial of certiorari)",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "3 mentions in the class notes"
+ },
+ "oregon-v-ice": {
+  "key": "oregon-v-ice",
+  "name": "Oregon v. Ice",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 3,
+  "class26": 1,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review"
+ },
+ "southern-union-co-v-united-states": {
+  "key": "southern-union-co-v-united-states",
+  "name": "Southern Union Co. v. United States",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   19
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "alleyne": {
+  "key": "alleyne",
+  "name": "Alleyne v. United States",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 13,
+  "class26": 0,
+  "classes": [
+   19,
+   20
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes"
+ },
+ "erlinger": {
+  "key": "erlinger",
+  "name": "Erlinger v. United States",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   20
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "4 mentions in the class notes"
+ },
+ "rimlawi": {
+  "key": "rimlawi",
+  "name": "Rimlawi v. United States (Gorsuch, J., dissenting from denial of certiorari)",
+  "unit": "u4",
+  "section": "C.5 The Apprendi revolution",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "griffin": {
+  "key": "griffin",
+  "name": "Griffin v. California",
+  "unit": "u4",
+  "section": "D. Right to remain silent",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   20
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "williams-ny": {
+  "key": "williams-ny",
+  "name": "Williams v. New York",
+  "unit": "u5",
+  "section": "A. Basic principles",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   20
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "mistretta-v-united-states": {
+  "key": "mistretta-v-united-states",
+  "name": "Mistretta v. United States",
+  "unit": "u5",
+  "section": "B. Guideline sentencing",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "u5-united-states-v-booker": {
+  "key": "u5-united-states-v-booker",
+  "name": "United States v. Booker",
+  "unit": "u5",
+  "section": "B. Guideline sentencing",
+  "mentions": 12,
+  "class26": 0,
+  "classes": [
+   19,
+   20,
+   21
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "12 mentions in the class notes; most-discussed case in its section"
+ },
+ "adelson": {
+  "key": "adelson",
+  "name": "United States v. Adelson",
+  "unit": "u5",
+  "section": "B. Guideline sentencing",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   21
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "beck": {
+  "key": "beck",
+  "name": "United States v. Beck",
+  "unit": "u5",
+  "section": "C. First Step Act",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "rutherford-v-united-states": {
+  "key": "rutherford-v-united-states",
+  "name": "Rutherford v. United States",
+  "unit": "u5",
+  "section": "C. First Step Act",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "fernandez-v-united-states": {
+  "key": "fernandez-v-united-states",
+  "name": "Fernandez v. United States",
+  "unit": "u5",
+  "section": "C. First Step Act",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "antrobus": {
+  "key": "antrobus",
+  "name": "United States v. Antrobus",
+  "unit": "u5",
+  "section": "D. Victims' rights",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "weems-v-united-states": {
+  "key": "weems-v-united-states",
+  "name": "Weems v. United States",
+  "unit": "u5",
+  "section": "E. Cruel and unusual punishment",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "harmelin": {
+  "key": "harmelin",
+  "name": "Harmelin v. Michigan",
+  "unit": "u5",
+  "section": "E. Cruel and unusual punishment",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   21
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "fain": {
+  "key": "fain",
+  "name": "State v. Fain",
+  "unit": "u5",
+  "section": "E. Cruel and unusual punishment",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": true,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "boykin": {
+  "key": "boykin",
+  "name": "Boykin v. Alabama",
+  "unit": "u6",
+  "section": "A. Background",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "alford": {
+  "key": "alford",
+  "name": "North Carolina v. Alford",
+  "unit": "u6",
+  "section": "A. Background",
+  "mentions": 7,
+  "class26": 0,
+  "classes": [
+   21
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "cross": {
+  "key": "cross",
+  "name": "In re Cross",
+  "unit": "u6",
+  "section": "A. Background",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": true,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "werker": {
+  "key": "werker",
+  "name": "United States v. Werker",
+  "unit": "u6",
+  "section": "A. Background",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-jackson": {
+  "key": "united-states-v-jackson",
+  "name": "United States v. Jackson",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 8,
+  "class26": 0,
+  "classes": [
+   22
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "brady-v-united-states": {
+  "key": "brady-v-united-states",
+  "name": "Brady v. United States",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   22
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "pearce": {
+  "key": "pearce",
+  "name": "North Carolina v. Pearce",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 11,
+  "class26": 0,
+  "classes": [
+   22
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "11 mentions in the class notes; at least half as many mentions as the most-discussed case in its section"
+ },
+ "blackledge-v-perry": {
+  "key": "blackledge-v-perry",
+  "name": "Blackledge v. Perry",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 6,
+  "class26": 0,
+  "classes": [
+   22
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "6 mentions in the class notes"
+ },
+ "bordenkircher": {
+  "key": "bordenkircher",
+  "name": "Bordenkircher v. Hayes",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 13,
+  "class26": 0,
+  "classes": [
+   22
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "13 mentions in the class notes; most-discussed case in its section"
+ },
+ "wasman-v-united-states": {
+  "key": "wasman-v-united-states",
+  "name": "Wasman v. United States",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "texas-v-mccullough": {
+  "key": "texas-v-mccullough",
+  "name": "Texas v. McCullough",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-goodwin": {
+  "key": "united-states-v-goodwin",
+  "name": "United States v. Goodwin",
+  "unit": "u6",
+  "section": "B. Constitutional considerations",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "santobello": {
+  "key": "santobello",
+  "name": "Santobello v. New York",
+  "unit": "u6",
+  "section": "C. Broken promises",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   24
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "united-states-v-benchimol": {
+  "key": "united-states-v-benchimol",
+  "name": "United States v. Benchimol",
+  "unit": "u6",
+  "section": "C. Broken promises",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   24
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "ruiz": {
+  "key": "ruiz",
+  "name": "United States v. Ruiz",
+  "unit": "u6",
+  "section": "D. Plea bargaining and Brady",
+  "mentions": 5,
+  "class26": 3,
+  "classes": [
+   24
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; most-discussed case in its section"
+ },
+ "alvarez": {
+  "key": "alvarez",
+  "name": "Alvarez v. City of Brownsville",
+  "unit": "u6",
+  "section": "D. Plea bargaining and Brady",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "padilla-v-kentucky": {
+  "key": "padilla-v-kentucky",
+  "name": "Padilla v. Kentucky",
+  "unit": "u6",
+  "section": "E. Plea bargaining and ineffective assistance",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   24
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "frye": {
+  "key": "frye",
+  "name": "Missouri v. Frye",
+  "unit": "u6",
+  "section": "E. Plea bargaining and ineffective assistance",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   24
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "lafler-v-cooper": {
+  "key": "lafler-v-cooper",
+  "name": "Lafler v. Cooper",
+  "unit": "u6",
+  "section": "E. Plea bargaining and ineffective assistance",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "somerville": {
+  "key": "somerville",
+  "name": "Illinois v. Somerville",
+  "unit": "u7",
+  "section": "A. Reprosecution after a mistrial",
+  "mentions": 6,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "washington": {
+  "key": "washington",
+  "name": "Arizona v. Washington",
+  "unit": "u7",
+  "section": "A. Reprosecution after a mistrial",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "allen": {
+  "key": "allen",
+  "name": "Allen v. United States",
+  "unit": "u7",
+  "section": "A. Reprosecution after a mistrial",
+  "mentions": 5,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "kennedy": {
+  "key": "kennedy",
+  "name": "Oregon v. Kennedy",
+  "unit": "u7",
+  "section": "A. Reprosecution after a mistrial",
+  "mentions": 3,
+  "class26": 1,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section"
+ },
+ "crist-v-bretz": {
+  "key": "crist-v-bretz",
+  "name": "Crist v. Bretz",
+  "unit": "u7",
+  "section": "A. Reprosecution after a mistrial",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "fong-foo": {
+  "key": "fong-foo",
+  "name": "Fong Foo v. United States",
+  "unit": "u7",
+  "section": "B. Reprosecution after an acquittal",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "mcelrath-v-georgia": {
+  "key": "mcelrath-v-georgia",
+  "name": "McElrath v. Georgia",
+  "unit": "u7",
+  "section": "B. Reprosecution after an acquittal",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-wilson": {
+  "key": "united-states-v-wilson",
+  "name": "United States v. Wilson",
+  "unit": "u7",
+  "section": "B. Reprosecution after an acquittal",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "us-v-scott": {
+  "key": "us-v-scott",
+  "name": "United States v. Scott",
+  "unit": "u7",
+  "section": "B. Reprosecution after an acquittal",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "united-states-v-ball": {
+  "key": "united-states-v-ball",
+  "name": "United States v. Ball",
+  "unit": "u7",
+  "section": "C. Reprosecution after a reversal of a conviction",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "burks-v-united-states": {
+  "key": "burks-v-united-states",
+  "name": "Burks v. United States",
+  "unit": "u7",
+  "section": "C. Reprosecution after a reversal of a conviction",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "lockhart-v-nelson": {
+  "key": "lockhart-v-nelson",
+  "name": "Lockhart v. Nelson",
+  "unit": "u7",
+  "section": "C. Reprosecution after a reversal of a conviction",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "smith-2023-dj": {
+  "key": "smith-2023-dj",
+  "name": "Smith v. United States (2023)",
+  "unit": "u7",
+  "section": "C. Reprosecution after a reversal of a conviction",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   23
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "missouri-hunter": {
+  "key": "missouri-hunter",
+  "name": "Missouri v. Hunter",
+  "unit": "u7",
+  "section": "D. Multiple punishment",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "barrett-v-united-states": {
+  "key": "barrett-v-united-states",
+  "name": "Barrett v. United States",
+  "unit": "u7",
+  "section": "D. Multiple punishment",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "harris-oklahoma": {
+  "key": "harris-oklahoma",
+  "name": "Harris v. Oklahoma",
+  "unit": "u7",
+  "section": "E. Double jeopardy and joinder",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "ashe": {
+  "key": "ashe",
+  "name": "Ashe v. Swenson",
+  "unit": "u7",
+  "section": "E. Double jeopardy and joinder",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "harris-washington": {
+  "key": "harris-washington",
+  "name": "Harris v. Washington",
+  "unit": "u7",
+  "section": "E. Double jeopardy and joinder",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "currier": {
+  "key": "currier",
+  "name": "Currier v. Virginia (Gorsuch, J., plurality excerpt)",
+  "unit": "u7",
+  "section": "E. Double jeopardy and joinder",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "midland": {
+  "key": "midland",
+  "name": "Midland Asphalt Corp. v. United States",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "olano": {
+  "key": "olano",
+  "name": "United States v. Olano",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "kotteakos-v-united-states": {
+  "key": "kotteakos-v-united-states",
+  "name": "Kotteakos v. United States",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 3,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "chapman": {
+  "key": "chapman",
+  "name": "Chapman v. California",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 6,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "most-discussed case in its section"
+ },
+ "harrington": {
+  "key": "harrington",
+  "name": "Harrington v. California",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "sullivan-louisiana": {
+  "key": "sullivan-louisiana",
+  "name": "Sullivan v. Louisiana",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 2,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "2 mentions in the class notes"
+ },
+ "neder": {
+  "key": "neder",
+  "name": "Neder v. United States",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 4,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "at least half as many mentions as the most-discussed case in its section"
+ },
+ "weaver": {
+  "key": "weaver",
+  "name": "Weaver v. Massachusetts (excerpt)",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "dominguez-benitez": {
+  "key": "dominguez-benitez",
+  "name": "United States v. Dominguez Benitez (Scalia, J., concurring)",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 0,
+  "class26": 0,
+  "classes": [],
+  "state": false,
+  "tier": "none",
+  "why": "not mentioned in the class notes"
+ },
+ "griffith": {
+  "key": "griffith",
+  "name": "Griffith v. Kentucky",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ },
+ "hunter-2026": {
+  "key": "hunter-2026",
+  "name": "Hunter v. United States",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 3,
+  "class26": 1,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "main",
+  "why": "named in the Class 26 review; at least half as many mentions as the most-discussed case in its section"
+ },
+ "class-v-united-states": {
+  "key": "class-v-united-states",
+  "name": "Class v. United States",
+  "unit": "u8",
+  "section": "Appeals",
+  "mentions": 1,
+  "class26": 0,
+  "classes": [
+   25
+  ],
+  "state": false,
+  "tier": "discussed",
+  "why": "1 mention in the class notes"
+ }
+}

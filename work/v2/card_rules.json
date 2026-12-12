@@ -1,0 +1,290 @@
+{
+ "powell": {
+  "rule": "In a capital case, due process requires the court to appoint counsel, in time to prepare, for a defendant who can neither hire a lawyer nor defend himself.",
+  "from": "powell"
+ },
+ "palko": {
+  "rule": "Due process binds the states only to rights \"implicit in the concept of ordered liberty,\" not to every guarantee in the first eight amendments.",
+  "from": "palko"
+ },
+ "stack": {
+  "rule": "Bail set higher than needed to assure the particular defendant's return to court is \"excessive\" under the Eighth Amendment.",
+  "from": "stack"
+ },
+ "bandy": {
+  "rule": "Justice Douglas, sitting alone, asked whether a poor person may be jailed when a rich one would go free, but denied release.",
+  "from": "bandy"
+ },
+ "salerno": {
+  "rule": "Detention before trial for dangerousness, proved by clear and convincing evidence, is regulation, not punishment, and the Excessive Bail Clause does not limit bail to concerns about flight.",
+  "from": "salerno"
+ },
+ "batchelder": {
+  "rule": "When conduct violates two statutes, the prosecutor may charge under either, as long as the choice does not discriminate against a class of defendants.",
+  "from": "batchelder"
+ },
+ "armstrong": {
+  "rule": "To get discovery on a selective prosecution claim, a defendant must show some evidence that similarly situated people of other races were not prosecuted.",
+  "from": "armstrong"
+ },
+ "united-states-v-calandra": {
+  "rule": "The exclusionary rule does not apply before the grand jury.",
+  "from": "calandra-note"
+ },
+ "williams": {
+  "rule": "A court may not dismiss an indictment because the prosecutor withheld evidence pointing toward innocence from the grand jury.",
+  "from": "williams"
+ },
+ "nova-scotia": {
+  "rule": "Before trial, a grand jury error requires dismissal only if it substantially influenced the decision to charge, or leaves grave doubt about it.",
+  "from": "nova-scotia"
+ },
+ "mechanik": {
+  "rule": "After a guilty verdict, a grand jury error is harmless, because the verdict shows there was probable cause to charge.",
+  "from": "mechanik"
+ },
+ "russell": {
+  "rule": "An indictment that does not name the subject under inquiry is invalid, and a bill of particulars cannot save it; the professor treats this as limited to its facts.",
+  "from": "russell"
+ },
+ "resendiz": {
+  "rule": "An indictment for attempt need not allege a specific act, because the word \"attempt\" covers both intent and such an act.",
+  "from": "resendiz"
+ },
+ "stirone": {
+  "rule": "A trial that lets the jury convict on a basis the grand jury never charged is a constructive amendment, which requires reversal.",
+  "from": "stirone"
+ },
+ "zafiro": {
+  "rule": "Codefendants' conflicting defenses do not by themselves require separate trials; severance is needed only for a serious risk to a specific trial right or a reliable verdict.",
+  "from": "zafiro"
+ },
+ "bruton": {
+  "rule": "Admitting a non-testifying codefendant's confession that names the defendant violates the right to cross-examine, even with a limiting instruction.",
+  "from": "bruton"
+ },
+ "gray": {
+  "rule": "An obvious redaction, such as \"deleted\" in place of the defendant's name, is treated like the named confession in <i>Bruton</i>.",
+  "from": "gray"
+ },
+ "samia": {
+  "rule": "A confession altered so it does not directly name the defendant, given with a limiting instruction, does not violate the right to cross-examine.",
+  "from": "samia"
+ },
+ "cabrales": {
+  "rule": "Venue lies where the act the statute forbids took place, so money laundering is tried where the financial transactions happened.",
+  "from": "cabrales"
+ },
+ "rodriguez-moreno": {
+  "rule": "Venue for a gun crime tied to a kidnapping lies in any district the kidnapping passed through.",
+  "from": "rodriguez-moreno"
+ },
+ "abouammo": {
+  "rule": "Falsifying a document to obstruct an investigation is tried only where the falsification happened.",
+  "from": "abouammo"
+ },
+ "betts": {
+  "rule": "States must appoint counsel only when \"special circumstances\" would make a trial without one fundamentally unfair.",
+  "from": "betts"
+ },
+ "gideon": {
+  "rule": "A state must provide a lawyer to every felony defendant too poor to hire one.",
+  "from": "gideon"
+ },
+ "douglas": {
+  "rule": "Under equal protection, a state must provide counsel for an indigent defendant's first appeal as of right.",
+  "from": "douglas"
+ },
+ "scott": {
+  "rule": "An indigent misdemeanor defendant gets appointed counsel only if actually sentenced to jail, not merely because jail is authorized.",
+  "from": "scott"
+ },
+ "faretta": {
+  "rule": "A defendant may conduct his own defense if he knowingly and intelligently gives up counsel, and he should be warned of the dangers.",
+  "from": "faretta"
+ },
+ "strickland": {
+  "rule": "Ineffective assistance requires deficient performance and prejudice, meaning a reasonable probability of a different result, which is less than \"more likely than not.\"",
+  "from": "strickland"
+ },
+ "hinton": {
+  "rule": "A lawyer's ignorance of a basic point of law, such as wrongly believing expert funding was capped, is deficient performance.",
+  "from": "hinton"
+ },
+ "muniz": {
+  "rule": "Even a sleeping lawyer brings no relief without prejudice, which overwhelming evidence rules out.",
+  "from": "muniz"
+ },
+ "mccoy": {
+  "rule": "The defendant decides the objective of the defense, so counsel may not admit guilt over the defendant's express objection.",
+  "from": "mccoy"
+ },
+ "jencks": {
+  "rule": "The defense may inspect a government witness's earlier reports about the events in his testimony without first showing a conflict.",
+  "from": "jencks"
+ },
+ "brady": {
+  "rule": "Suppressing evidence favorable to the accused violates due process when it is material to guilt or punishment, whatever the prosecutor's good or bad faith.",
+  "from": "brady"
+ },
+ "giglio": {
+  "rule": "Impeachment evidence, such as a promise to a key witness, falls under the disclosure duty, and one prosecutor's promise binds the whole office.",
+  "from": "giglio"
+ },
+ "bagley": {
+  "rule": "Evidence is material only if there is a reasonable probability that disclosure would have changed the result.",
+  "from": "bagley"
+ },
+ "kyles": {
+  "rule": "Withheld evidence is judged as a whole, and the prosecutor must learn of favorable evidence known to the police.",
+  "from": "kyles"
+ },
+ "youngblood": {
+  "rule": "Failing to preserve potentially useful evidence violates due process only if the police acted in bad faith.",
+  "from": "youngblood"
+ },
+ "klopfer": {
+  "rule": "The Sixth Amendment right to a speedy trial applies to the states, so a state may not shelve a charge indefinitely.",
+  "from": "klopfer"
+ },
+ "barker": {
+  "rule": "A speedy-trial claim is judged by balancing the length of the delay, the reason for it, whether the defendant asserted the right, and prejudice.",
+  "from": "barker"
+ },
+ "baldwin": {
+  "rule": "A jury is required for any offense punishable by more than six months in prison, judged by the authorized maximum.",
+  "from": "baldwin"
+ },
+ "lewis-v-united-states": {
+  "rule": "Petty offenses charged together are not added up, so there is no jury right even if the combined sentence could exceed six months.",
+  "from": "blanton-lewis-note"
+ },
+ "ramos": {
+  "rule": "A conviction for a serious offense requires a unanimous jury, in state and federal trials alike.",
+  "from": "ramos"
+ },
+ "singer": {
+  "rule": "A federal defendant has no right to a bench trial, so waiving a jury needs the government's consent and the court's approval.",
+  "from": "singer"
+ },
+ "swain": {
+  "rule": "Proving discriminatory peremptory challenges required a pattern of strikes across many cases, not just one trial.",
+  "from": "swain"
+ },
+ "batson": {
+  "rule": "A defendant may prove discriminatory peremptory challenges from his own trial, through a three-step test.",
+  "from": "batson"
+ },
+ "almendarez-torres-v-united-states": {
+  "rule": "A prior conviction that raises the maximum sentence is a sentencing factor for the judge, not an element of the crime.",
+  "from": "mcmillan-at-note"
+ },
+ "apprendi": {
+  "rule": "Other than a prior conviction, any fact that raises the penalty beyond the statutory maximum must be found by a jury beyond a reasonable doubt.",
+  "from": "apprendi"
+ },
+ "ring-v-arizona": {
+  "rule": "Facts needed for a death sentence must be found by a jury, because the maximum is what the verdict alone allows.",
+  "from": "ring-note"
+ },
+ "blakely": {
+  "rule": "The relevant maximum is the most a judge may impose on the facts found by the jury or admitted by the defendant.",
+  "from": "blakely"
+ },
+ "oregon-v-ice": {
+  "rule": "A judge, not a jury, may find the facts that permit consecutive sentences.",
+  "from": "ice-su-note"
+ },
+ "alleyne": {
+  "rule": "Any fact that raises a mandatory minimum sentence must be found by a jury beyond a reasonable doubt.",
+  "from": "alleyne"
+ },
+ "u5-united-states-v-booker": {
+  "rule": "The Sentencing Guidelines are advisory, but judges must still calculate the range first, so it anchors the sentence.",
+  "from": "booker-remedy-note"
+ },
+ "harmelin": {
+  "rule": "Mandatory life without parole for possessing 672 grams of cocaine is not cruel and unusual; only \"grossly disproportionate\" sentences are barred.",
+  "from": "harmelin"
+ },
+ "alford": {
+  "rule": "A judge may accept a guilty plea from a defendant who denies guilt, if the plea is voluntary and intelligent and the record shows strong evidence of guilt.",
+  "from": "alford"
+ },
+ "united-states-v-jackson": {
+  "rule": "A death penalty available only after a jury trial needlessly penalizes the right to a jury, and is invalid.",
+  "from": "jackson-brady"
+ },
+ "pearce": {
+  "rule": "Due process forbids a harsher sentence after retrial to punish a successful appeal, unless it rests on the defendant's later conduct.",
+  "from": "pearce"
+ },
+ "bordenkircher": {
+  "rule": "A prosecutor may threaten a harsher charge if the defendant refuses a plea offer, because the defendant is free to accept or reject it.",
+  "from": "bordenkircher"
+ },
+ "santobello": {
+  "rule": "A prosecutor's promise that induced a guilty plea must be kept, even if broken by mistake.",
+  "from": "santobello"
+ },
+ "ruiz": {
+  "rule": "The Constitution does not require disclosing impeachment information before a guilty plea.",
+  "from": "ruiz"
+ },
+ "padilla-v-kentucky": {
+  "rule": "Counsel must give correct advice when a plea clearly leads to deportation, and must warn of the risk when the law is unclear.",
+  "from": "padilla"
+ },
+ "frye": {
+  "rule": "Failing to pass on a formal plea offer is ineffective assistance of counsel.",
+  "from": "frye"
+ },
+ "somerville": {
+  "rule": "A mistrial to cure a legal defect that would doom any conviction meets manifest necessity, so retrial is allowed.",
+  "from": "somerville"
+ },
+ "washington": {
+  "rule": "A trial judge's finding that a remark may have biased the jury deserves great deference, so retrial after the mistrial is allowed.",
+  "from": "washington"
+ },
+ "allen": {
+  "rule": "A judge may urge jurors who cannot agree to weigh each other's views, but may not coerce a verdict.",
+  "from": "allen"
+ },
+ "kennedy": {
+  "rule": "After a mistrial the defendant requested, retrial is barred only if the prosecutor intended to provoke that request.",
+  "from": "kennedy"
+ },
+ "fong-foo": {
+  "rule": "An acquittal is final, even if egregiously wrong.",
+  "from": "fong-foo"
+ },
+ "united-states-v-wilson": {
+  "rule": "The government may appeal an acquittal entered after a guilty verdict, because winning would only reinstate the verdict.",
+  "from": "wilson-note"
+ },
+ "united-states-v-ball": {
+  "rule": "A defendant whose conviction is reversed for an error at trial may be tried again.",
+  "from": "ball-burks-lockhart"
+ },
+ "burks-v-united-states": {
+  "rule": "A reversal because the evidence was insufficient counts as an acquittal, so retrial is barred.",
+  "from": "ball-burks-lockhart"
+ },
+ "kotteakos-v-united-states": {
+  "rule": "An error that is not constitutional is harmless if it did not substantially sway the verdict.",
+  "from": "kotteakos-note"
+ },
+ "chapman": {
+  "rule": "A constitutional error is harmless only if the government proves beyond a reasonable doubt that it did not contribute to the verdict.",
+  "from": "chapman"
+ },
+ "neder": {
+  "rule": "Leaving an element out of the jury instructions gets harmless-error review, not automatic reversal.",
+  "from": "neder"
+ },
+ "hunter-2026": {
+  "rule": "An appeal waiver cannot be enforced when enforcing it would cause a miscarriage of justice.",
+  "from": "hunter-2026"
+ }
+}

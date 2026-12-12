@@ -1,0 +1,776 @@
+{
+ "part": "p5-u4-ab",
+ "output": "work/v2/parts/p5-u4-ab.json",
+ "units": [
+  {
+   "unit": "u4",
+   "unit_title": "Trial rights",
+   "class_notes": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "packets": [
+    "OCR text/Unit 4 A&B 2026.pdf.txt",
+    "OCR text/Unit 4 C&D&E 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 4 A&B 2026.pdf",
+    "Reading Materials/Unit 4 C&D&E 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Alleyne v. United States",
+    "Almendarez-Torres v. United States",
+    "Apprendi v. New Jersey",
+    "Arizona v. Youngblood",
+    "Baldwin v. New York",
+    "Barker v. Wingo",
+    "Batson v. Kentucky",
+    "Blakely v. Washington",
+    "Brady v. Maryland",
+    "Giglio v. United States",
+    "Jencks v. United States",
+    "Klopfer v. North Carolina",
+    "Kyles v. Whitley (excerpt)",
+    "Lewis v. United States",
+    "Oregon v. Ice",
+    "Ramos v. Louisiana",
+    "Ring v. Arizona",
+    "Singer v. United States",
+    "Swain v. Alabama",
+    "United States v. Bagley"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "Discovery",
+     "type": "parent",
+     "children": [
+      "A.1",
+      "A.2",
+      "A.3"
+     ],
+     "needs": [
+      "summary",
+      "source"
+     ]
+    },
+    {
+     "code": "A.1",
+     "title": "Statutory discovery for the defense",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "A.2",
+     "title": "Brady and missing evidence",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "A.3",
+     "title": "Discovery for the prosecution",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "The right to a speedy disposition",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "brennan-discovery-note",
+     "kind": "Commentary",
+     "title": "A Note on Justice Brennan and Discovery",
+     "meta": "Professor's note",
+     "src": "Packet pp. 339–340 · Class 14",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "jencks",
+     "kind": "Case",
+     "title": "Jencks v. United States",
+     "meta": "U.S. · 1957",
+     "src": "Packet pp. 341–343 · Class 14",
+     "section": "A.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "ny-discovery-note",
+     "kind": "Commentary",
+     "title": "A Note on New York's Discovery Reform",
+     "meta": "Professor's note",
+     "src": "Packet p. 344 · Class 14",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "rule-16",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 16 (discovery and inspection)",
+     "meta": "Federal rule",
+     "src": "Supplement · Classes 14, 15, 26",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "rule-26-2",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 26.2 (producing witness statements)",
+     "meta": "Federal rule",
+     "src": "Supplement · Classes 15, 26",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "glossip-note",
+     "kind": "Commentary",
+     "title": "A Note on Glossip",
+     "meta": "U.S. · 2025",
+     "src": "Packet p. 345",
+     "section": "A.2",
+     "tier": null,
+     "names_cards": [
+      "glossip-v-oklahoma"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "brady",
+     "kind": "Case",
+     "title": "Brady v. Maryland",
+     "meta": "U.S. · 1963",
+     "src": "Packet pp. 346–347 · Classes 14, 15",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "giglio",
+     "kind": "Case",
+     "title": "Giglio v. United States",
+     "meta": "U.S. · 1972",
+     "src": "Packet pp. 348–350 · Class 15",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "bagley",
+     "kind": "Case",
+     "title": "United States v. Bagley",
+     "meta": "U.S. · 1985",
+     "src": "Packet pp. 351–356 · Classes 14, 15",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "kyles",
+     "kind": "Case",
+     "title": "Kyles v. Whitley (excerpt)",
+     "meta": "U.S. · 1995",
+     "src": "Packet pp. 357–359 · Class 15",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "wood-note",
+     "kind": "Commentary",
+     "title": "A Note on Wood v. Bartholomew",
+     "meta": "U.S. · 1995",
+     "src": "Packet p. 360 · Class 14",
+     "section": "A.2",
+     "tier": null,
+     "names_cards": [
+      "wood-v-bartholomew"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "jordan",
+     "kind": "Case",
+     "title": "In re Jordan",
+     "meta": "La. · 2005",
+     "src": "Packet pp. 361–364 · Class 15",
+     "section": "A.2",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "carter-burch",
+     "kind": "Case",
+     "title": "Carter v. Burch",
+     "meta": "4th Cir. · 1994",
+     "src": "Packet pp. 365–368",
+     "section": "A.2",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "olsen",
+     "kind": "Case",
+     "title": "United States v. Olsen (Kozinski, C.J., dissenting)",
+     "meta": "9th Cir. · 2013",
+     "src": "Packet pp. 369–371",
+     "section": "A.2",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "youngblood",
+     "kind": "Case",
+     "title": "Arizona v. Youngblood",
+     "meta": "U.S. · 1988",
+     "src": "Packet pp. 372–374 · Classes 15, 26",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "fisher-note",
+     "kind": "Commentary",
+     "title": "A Note on Fisher",
+     "meta": "U.S. · 2004",
+     "src": "Packet p. 375 · Class 15",
+     "section": "A.2",
+     "tier": null,
+     "names_cards": [
+      "illinois-v-fisher"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "morales",
+     "kind": "Case",
+     "title": "State v. Morales",
+     "meta": "Conn. · 1995",
+     "src": "Packet pp. 376–379 · Class 15",
+     "section": "A.2",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "taylor-illinois",
+     "kind": "Case",
+     "title": "Taylor v. Illinois",
+     "meta": "U.S. · 1988",
+     "src": "Packet pp. 380–383",
+     "section": "A.3",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rules-12-1-3",
+     "kind": "Rule or document",
+     "title": "Federal Rules of Criminal Procedure 12.1, 12.2 and 12.3 (notice of defenses)",
+     "meta": "Federal rules",
+     "src": "Supplement · Class 15",
+     "section": "A.3",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "klopfer",
+     "kind": "Case",
+     "title": "Klopfer v. North Carolina",
+     "meta": "U.S. · 1967",
+     "src": "Packet pp. 396–398, 412 · Class 15",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "barker",
+     "kind": "Case",
+     "title": "Barker v. Wingo",
+     "meta": "U.S. · 1972",
+     "src": "Packet pp. 399–403 · Classes 15, 16",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "doggett-note",
+     "kind": "Commentary",
+     "title": "A Note on Doggett v. United States",
+     "meta": "U.S. · 1992",
+     "src": "Packet p. 404 · Class 15",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "doggett-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "ferreira",
+     "kind": "Case",
+     "title": "United States v. Ferreira (Kethledge, J., dissenting)",
+     "meta": "6th Cir. · 2011",
+     "src": "Packet pp. 405–406",
+     "section": "B",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "macdonald-loud-hawk-note",
+     "kind": "Commentary",
+     "title": "A Note on United States v. MacDonald and United States v. Loud Hawk",
+     "meta": "U.S. · 1982, 1986",
+     "src": "Packet p. 407",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-macdonald",
+      "united-states-v-loud-hawk"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "strunk",
+     "kind": "Case",
+     "title": "Strunk v. United States",
+     "meta": "U.S. · 1973",
+     "src": "Packet p. 408 · Classes 15, 17",
+     "section": "B",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "lovasco",
+     "kind": "Case",
+     "title": "United States v. Lovasco",
+     "meta": "U.S. · 1977",
+     "src": "Packet pp. 409–411 · Class 16",
+     "section": "B",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "speedy-trial-act",
+     "kind": "Rule or document",
+     "title": "Speedy Trial Act (18 U.S.C. §§ 3161–3162) and a sample exclusion order",
+     "meta": "Federal statute · 1975",
+     "src": "Packet pp. 413–417 (skim) · Class 16",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "jencks",
+     "name": "Jencks v. United States",
+     "section": "A.1",
+     "tier": "main",
+     "why": "11 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "jencks",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "glossip-v-oklahoma",
+     "name": "Glossip v. Oklahoma",
+     "section": "A.2",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "glossip-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "brady",
+     "name": "Brady v. Maryland",
+     "section": "A.2",
+     "tier": "main",
+     "why": "48 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "brady",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "giglio",
+     "name": "Giglio v. United States",
+     "section": "A.2",
+     "tier": "main",
+     "why": "8 mentions in the class notes",
+     "own_item": "giglio",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "bagley",
+     "name": "United States v. Bagley",
+     "section": "A.2",
+     "tier": "main",
+     "why": "28 mentions in the class notes; named in the Class 26 review; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "bagley",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "kyles",
+     "name": "Kyles v. Whitley (excerpt)",
+     "section": "A.2",
+     "tier": "main",
+     "why": "8 mentions in the class notes",
+     "own_item": "kyles",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "wood-v-bartholomew",
+     "name": "Wood v. Bartholomew",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "wood-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "jordan",
+     "name": "In re Jordan",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "12 mentions in the class notes; state case, not on the exam",
+     "own_item": "jordan",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "carter-burch",
+     "name": "Carter v. Burch",
+     "section": "A.2",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "carter-burch",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "olsen",
+     "name": "United States v. Olsen (Kozinski, C.J., dissenting)",
+     "section": "A.2",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "olsen",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "youngblood",
+     "name": "Arizona v. Youngblood",
+     "section": "A.2",
+     "tier": "main",
+     "why": "10 mentions in the class notes; named in the Class 26 review",
+     "own_item": "youngblood",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "illinois-v-fisher",
+     "name": "Illinois v. Fisher",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": null,
+     "named_in": "fisher-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "morales",
+     "name": "State v. Morales",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes; state case, not on the exam",
+     "own_item": "morales",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "taylor-illinois",
+     "name": "Taylor v. Illinois",
+     "section": "A.3",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "taylor-illinois",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "klopfer",
+     "name": "Klopfer v. North Carolina",
+     "section": "B",
+     "tier": "main",
+     "why": "9 mentions in the class notes",
+     "own_item": "klopfer",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "barker",
+     "name": "Barker v. Wingo",
+     "section": "B",
+     "tier": "main",
+     "why": "22 mentions in the class notes; most-discussed case in its section",
+     "own_item": "barker",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "doggett-v-united-states",
+     "name": "Doggett v. United States",
+     "section": "B",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "doggett-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ferreira",
+     "name": "United States v. Ferreira (Kethledge, J., dissenting)",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "ferreira",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-macdonald",
+     "name": "United States v. MacDonald",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "macdonald-loud-hawk-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-loud-hawk",
+     "name": "United States v. Loud Hawk",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "macdonald-loud-hawk-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "strunk",
+     "name": "Strunk v. United States",
+     "section": "B",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": "strunk",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "lovasco",
+     "name": "United States v. Lovasco",
+     "section": "B",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "lovasco",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    }
+   ],
+   "class_notes_and_problems": []
+  }
+ ]
+}

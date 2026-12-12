@@ -1,0 +1,56 @@
+{
+ "id": "u6",
+ "lede": "About 97 percent of criminal cases end in a guilty plea rather than a trial. Plea bargaining means the defendant gives up a trial in exchange for a concession, usually a reduced charge or a lower sentence. The class kept asking whether plea bargaining is constitutional, because offering leniency for a plea looks like penalizing defendants who insist on their right to a jury trial. The professor's answer was that <i>Bordenkircher v. Hayes</i> effectively shielded plea bargaining from constitutional challenge, however coercive the offer.",
+ "covers": [
+  {
+   "head": "Taking a valid plea",
+   "text": "In <i>Boykin v. Alabama</i>, the Court held that a guilty plea waives the rights to a jury trial, to confront accusers and against self-incrimination, so a judge may not accept it on a silent record. Rule 11 of the Federal Rules of Criminal Procedure requires a plea colloquy, in which the judge personally questions the defendant in open court about the rights given up, the charge, the possible punishment, whether the plea is voluntary, and the facts that support it. In <i>North Carolina v. Alford</i>, the Court allowed a judge to accept a guilty plea from a defendant who denies guilt, if the plea is voluntary and intelligent and the record shows strong evidence of guilt. Rule 11(c)(1) keeps the federal judge out of plea discussions, and in <i>United States v. Werker</i> the Second Circuit held that a judge may not tell a defendant before the plea what sentence he would impose, because the judge's power to sentence makes that offer coercive."
+  },
+  {
+   "head": "Jackson and Brady",
+   "text": "In <i>United States v. Jackson</i>, the Court struck down the death penalty provision of the federal kidnapping statute, which allowed death only on a jury's recommendation, because its inevitable effect was to deter defendants from demanding a jury trial. In <i>Brady v. United States</i>, a case under the same statute, the Court upheld a guilty plea entered to avoid a possible death sentence. It adopted Judge Tuttle's test: a plea by a defendant who fully understands its direct consequences stands unless it was induced by threats, misrepresentation, or improper promises such as bribes. Justice Brennan objected that defendants who resisted the pressure got relief while those who gave in got none, and the professor agreed that the two cases are very hard to square."
+  },
+  {
+   "head": "Vindictiveness after an appeal",
+   "text": "In <i>North Carolina v. Pearce</i>, the Court held that due process forbids a judge to give a harsher sentence after a retrial in order to punish the defendant for winning an appeal. To guard against that motive, the reasons for any harsher sentence must appear on the record and must rest on objective information about the defendant's conduct after the first sentencing. In <i>Blackledge v. Perry</i>, the Court applied the same idea to a prosecutor who answered a misdemeanor defendant's appeal for a fresh trial in a higher court by bringing a felony charge for the same conduct, even though there was no proof of bad faith. The note on <i>Wasman</i> and <i>McCullough</i> shows that the Court later relaxed the <i>Pearce</i> rule toward Justice White's view, which allowed a harsher sentence based on objective information the first judge did not have."
+  },
+  {
+   "head": "Bordenkircher v. Hayes",
+   "text": "Hayes was charged with passing a forged check for $88.30, and the prosecutor offered to recommend five years if he pleaded guilty but threatened, if he went to trial, to add a habitual-offender charge (a repeat-offender charge) carrying a mandatory life sentence. Hayes went to trial and received life, and the Court found no due process violation, because in the give-and-take of plea bargaining there is no punishment so long as the defendant is free to accept or reject the offer. The dissents would have treated the threat as vindictiveness, but the professor showed that prosecutors could avoid either dissent's rule by bringing the life charge at the outset or by changing how they explain it. The professor argued that bargaining which reflects the odds of conviction is legitimate, as in a civil settlement, but said a judge cannot tell it apart from a penalty for going to trial."
+  },
+  {
+   "head": "Broken promises",
+   "text": "In <i>Santobello v. New York</i>, the prosecutor promised to make no sentencing recommendation, but a new prosecutor who did not know of the promise asked for the maximum. The Court held that when a plea rests in a significant degree on a prosecutor's promise, the promise must be kept, even if the breach was inadvertent and the judge said the recommendation did not influence him. It left the remedy to the state court: either specific performance, meaning resentencing before a different judge with the promise honored, or withdrawal of the guilty plea. Plea agreements are read like contracts, so in <i>United States v. Benchimol</i> there was no breach when the government made the promised recommendation without enthusiasm, because it had never promised enthusiasm."
+  },
+  {
+   "head": "Disclosure before a plea",
+   "text": "For trial, the prosecution must disclose evidence favorable to the defense, often called Brady material after a different case from <i>Brady v. United States</i>. In <i>United States v. Ruiz</i>, the Court held that the Constitution does not require disclosure of impeachment information about government witnesses (evidence that would undercut their credibility) before a guilty plea, because that information bears on the fairness of a trial, not on whether a plea is voluntary. The plea agreement in <i>Ruiz</i> promised to disclose any information showing factual innocence, and the professor stressed that the Court has not decided whether that kind of evidence must be disclosed before a plea; he thinks it must. Judge Higginson's concurrence in <i>Alvarez v. City of Brownsville</i> agreed that the trial disclosure duty should not be moved to the plea stage, and asked who would owe any such duty, what it would cover and when it would arise."
+  },
+  {
+   "head": "Ineffective assistance in plea bargaining",
+   "text": "Because most cases end in pleas, the right to effective counsel applies to plea bargaining, under the usual two-part test: deficient performance by the lawyer, and prejudice, meaning a reasonable probability that the result would otherwise have been different. In <i>Padilla v. Kentucky</i>, the Court held that counsel must give correct advice when a plea clearly leads to deportation, and that when the law is unclear counsel need only warn of a risk. In <i>Missouri v. Frye</i>, the Court held that counsel must tell the client about formal plea offers, and that to show prejudice the defendant must show a reasonable probability that he would have accepted, that the prosecution would not have withdrawn the offer, and that the court would have accepted it. In <i>Lafler v. Cooper</i>, bad advice led the defendant to reject an offer and receive a much harsher sentence after a fair trial; the Court held that the fair trial did not cure the error and ordered the offer made again, leaving the sentence to the trial judge's discretion."
+  }
+ ],
+ "questions": [
+  "Does the Constitution require the prosecution to disclose impeachment information about its witnesses before a defendant pleads guilty?",
+  "May a federal judge tell a defendant, before the plea, what sentence the judge would impose if the defendant pleads guilty?",
+  "Is a prosecutor's broken plea promise excused if the sentencing judge says the prosecutor's recommendation did not influence the sentence?",
+  "Is it ineffective assistance of counsel to let a formal plea offer expire without telling the client about it?",
+  "Was the Court right in <i>Bordenkircher v. Hayes</i> to treat a threat of life imprisonment for going to trial as legitimate bargaining rather than as the vindictiveness condemned in <i>Pearce</i> and <i>Perry</i>?"
+ ],
+ "sources": {
+  "lede": "Class 21 notes; Class 22 notes; Unit 6 packet pp. 112, 120-121, 136",
+  "covers.0": "Class 21 notes; Class 24 notes; Unit 6 packet pp. 101-104, 107-109",
+  "covers.1": "Class 22 notes; Unit 6 packet pp. 112-114",
+  "covers.2": "Class 22 notes; Unit 6 packet pp. 116-119, 123",
+  "covers.3": "Class 22 notes; Unit 6 packet pp. 120-122",
+  "covers.4": "Class 24 notes; Unit 6 packet pp. 126-128",
+  "covers.5": "Class 24 notes; Class 26 notes; Unit 6 packet pp. 130-132",
+  "covers.6": "Class 24 notes; Unit 6 packet pp. 134-139",
+  "questions.0": "Class 26 notes (sample true/false 3); Unit 6 packet pp. 130-131",
+  "questions.1": "Class 24 notes; Unit 6 packet pp. 107-109",
+  "questions.2": "Class 24 notes; Unit 6 packet pp. 126-127",
+  "questions.3": "Class 24 notes; Unit 6 packet p. 137",
+  "questions.4": "Class 22 notes; Class 26 notes (essay format); Unit 6 packet pp. 116-122"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "batchelder": {
+  "summary": "A previously convicted felon received a firearm, conduct that violated two overlapping federal statutes, and he was sentenced under the one allowing five years rather than two. The Court held that when conduct violates two statutes, the prosecutor may charge under either, as long as the choice does not discriminate against a class of defendants, such as a racial group. The professor's lesson: where statutes overlap, prosecutors have broad discretion.",
+  "source": "Unit 2 packet pp. 100-101; Class 4 notes; Class 5 notes"
+ },
+ "armstrong": {
+  "summary": "Black defendants charged with federal crack cocaine offenses asked for discovery (access to government files) to support a selective prosecution claim: that they were charged because of their race. The Court held that, to get discovery, a defendant must show some evidence that similarly situated people of other races could have been prosecuted but were not. The professor said this leaves such claims effectively a dead letter.",
+  "source": "Unit 2 packet pp. 113-116; Class 5 notes; Class 26 notes"
+ },
+ "calandra-note": {
+  "summary": "The packet's note describes <i>United States v. Calandra</i>, in which a grand jury witness refused to answer questions based on evidence from an unlawful search. (A grand jury is a group of citizens that decides whether to bring charges.) The Court held that the exclusionary rule, which bars illegally obtained evidence, does not apply before the grand jury, because suppression hearings would delay and disrupt grand jury proceedings.",
+  "source": "Unit 2 packet p. 148; Class 6 notes; Class 7 notes"
+ },
+ "williams": {
+  "summary": "Williams was indicted (formally charged) for giving banks false financial statements, and the prosecutor did not show the grand jury (citizens who decide whether to charge) records suggesting he never meant to mislead. The Court held that a court may not dismiss the charge because the prosecutor withheld evidence pointing toward innocence. The professor stressed that courts may enforce existing grand jury rules but may not create new ones.",
+  "source": "Unit 2 packet pp. 149-153; Class 6 notes; Class 7 notes"
+ },
+ "nova-scotia": {
+  "summary": "A trial court dismissed an indictment (the formal charge) because prosecutors broke rules for the grand jury (citizens who decide whether to charge), such as swearing IRS agents as grand jury \"agents\" and letting two agents appear together. The Court held that, before trial ends, such errors require dismissal only if they substantially influenced the decision to charge, or leave grave doubt about it. The professor doubted these errors mattered.",
+  "source": "Unit 2 packet pp. 154-157; Class 6 notes; Class 7 notes"
+ },
+ "mechanik": {
+  "summary": "Two government agents testified together before the grand jury (citizens who decide whether to charge), which the rules forbid; the defendants learned of it during trial. The Court held that the trial jury's guilty verdict showed there was probable cause (enough evidence to charge), so the error was harmless, meaning too minor to require reversal. The professor contrasted this rule after conviction with <i>Bank of Nova Scotia</i>'s rule before trial.",
+  "source": "Unit 2 packet pp. 158-159; Class 6 notes; Class 7 notes"
+ },
+ "russell": {
+  "summary": "Russell refused to answer a House subcommittee's questions, and his indictment (the formal charge) repeated the statute's words without naming the subject under inquiry. The Court held the indictment invalid, because guilt turned on whether the questions related to that subject, and a bill of particulars (a later statement of details) cannot save an invalid indictment. The professor treats <i>Russell</i> as an exception limited to its facts.",
+  "source": "Unit 2 packet pp. 178-180; Class 7 notes; Class 8 notes; Class 26 notes"
+ },
+ "resendiz": {
+  "summary": "Resendiz-Ponce showed a border agent his cousin's identification, and his indictment (the formal charge) for attempted illegal reentry named no specific act toward entry. The Court held the indictment valid, because the word \"attempt\" covers both intent and such an act, and the time and place gave enough notice. The professor stressed that the Court thus dodged whether a missing element can be harmless error (too minor to require reversal).",
+  "source": "Unit 2 packet pp. 181-183; Class 7 notes; Class 8 notes"
+ },
+ "stirone": {
+  "summary": "Stirone's indictment (the formal charge) said his extortion obstructed sand shipped into Pennsylvania, but the judge let the jury convict on sand or on future steel shipments out of the state. The Court reversed, because the trial broadened the charge beyond what the grand jury (citizens who decide whether to charge) approved. The professor called this a constructive amendment, which requires reversal, not a mere variance between charge and proof.",
+  "source": "Unit 2 packet pp. 184-186; Class 8 notes"
+ },
+ "zafiro": {
+  "summary": "Four defendants were tried together on drug charges, and several denied knowing about the drugs while shifting blame to a codefendant. The Court held that such conflicting defenses do not by themselves require severance (separate trials); severance is needed only for a serious risk to a specific trial right or a reliable verdict. The professor stressed that courts assume jurors follow instructions to consider each defendant separately.",
+  "source": "Unit 2 packet pp. 195-198; Class 9 notes; Class 26 notes"
+ },
+ "bruton": {
+  "summary": "At a joint trial, a postal inspector testified that codefendant Evans, who did not testify, had confessed that he and Bruton committed an armed postal robbery. The Court held that, despite a limiting instruction (telling jurors to use the confession only against Evans), admitting it violated Bruton's Sixth Amendment right to cross-examine witnesses against him. The professor treats <i>Bruton</i> as the high point that <i>Samia</i> later narrowed.",
+  "source": "Unit 2 packet pp. 199-201; Class 9 notes; Class 10 notes; Class 26 notes"
+ },
+ "gray": {
+  "summary": "At a joint murder trial, a detective read codefendant Bell's confession, saying \"deleted\" wherever Gray's name appeared, and Bell did not testify. The Court held that obvious redactions (edits removing a name) are treated like the named confession in <i>Bruton</i>, so an instruction to use the confession only against Bell does not cure the problem. The professor stressed that the prosecutor's next question, about arresting Gray, removed any doubt.",
+  "source": "Unit 2 packet pp. 202-204; Class 9 notes; Class 26 notes"
+ },
+ "samia": {
+  "summary": "At a joint murder trial, an agent recounted codefendant Stillwell's confession, replacing Samia's name with \"the other person,\" and Stillwell did not testify. The Court held that a confession altered so it does not directly name the defendant, with a limiting instruction (telling jurors to use it only against the confessor), does not violate the right to cross-examine one's accusers. The professor called it a counter-revolution that narrowed <i>Bruton</i>.",
+  "source": "Unit 2 packet pp. 205-212; Class 9 notes; Class 10 notes; Class 26 notes"
+ },
+ "cabrales": {
+  "summary": "Cabrales was charged in Missouri with laundering, in Florida, money from cocaine sales in Missouri. The Court held that venue (the place of trial) for the money-laundering counts lay only in Florida, because those statutes forbid only the financial transactions, which happened entirely there. The professor called this the verb test, which looks to the act the statute forbids; the Court noted Missouri could still try her for conspiracy.",
+  "source": "Unit 2 packet pp. 223-224; Class 10 notes"
+ },
+ "rodriguez-moreno": {
+  "summary": "Kidnappers took their captive from Texas through New Jersey and New York to Maryland, where Rodriguez-Moreno used a gun, and he was tried in New Jersey on a federal gun charge. The Court held venue (the place of trial) proper in New Jersey, because the gun crime includes the kidnapping, which continued until the victim was free. The professor highlighted Justice Scalia's dissent, which would allow trial only in Maryland.",
+  "source": "Unit 2 packet pp. 225-227; Class 10 notes"
+ },
+ "abouammo": {
+  "summary": "During an FBI interview at his Seattle home, Abouammo made a fake invoice and emailed it to an agent, and he was tried in Northern California for falsifying a document to obstruct an investigation. The Court held that venue (the place of trial) lies only where the falsification happened: Seattle. The professor saw a return to the verb test, but questioned footnote 3, which suggests a venue statute may matter.",
+  "source": "Unit 2 packet pp. 228-234; Class 10 notes"
+ }
+}

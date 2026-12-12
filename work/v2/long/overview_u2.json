@@ -1,0 +1,56 @@
+{
+ "id": "u2",
+ "lede": "Unit 2 is about the prosecutor's decision to charge a crime and the few checks on that decision. Robert Jackson warned in 1940 that the prosecutor's most dangerous power is to pick a person first and then search the law books for an offense. The class kept returning to how weak the checks are: courts defer to charging choices, selective prosecution claims almost never succeed, and the grand jury (a body of citizens that decides whether there is enough evidence to charge) has long been seen as rarely refusing to indict. The professor said that, as a defendant, he would rather have a sympathetic prosecutor than a sympathetic judge, because the prosecutor's power is so much greater.",
+ "covers": [
+  {
+   "head": "Charging discretion",
+   "text": "<i>United States v. Batchelder</i> (1979) held that when two statutes forbid the same conduct with different maximum penalties, the prosecutor may charge the harsher one, as long as the choice does not discriminate against a class of defendants. <i>Inmates of Attica v. Rockefeller</i> (2d Cir. 1973) refused to order prosecutions over the retaking of Attica prison, because courts have no workable standard for reviewing a decision not to prosecute. In <i>In re United States</i> (7th Cir. 2003), Judge Posner held that Rule 48(a)'s requirement of court permission to dismiss charges mainly protects defendants from harassment, so a judge may not block a dismissal simply because he disagrees with it. Thomas Frampton's article argues that the rule's history shows a different purpose: to let judges guard the public interest against dismissals that look like favoritism."
+  },
+  {
+   "head": "Selective prosecution",
+   "text": "A selective prosecution claim argues that the prosecutor chose the defendant for a forbidden reason, such as race, in violation of equal protection. <i>Oyler v. Boles</i> (1962) held that the conscious exercise of some selectivity in enforcement is not unconstitutional unless the choice rests on an unjustifiable standard such as race or religion. <i>United States v. Armstrong</i> (1996) requires proof of both discriminatory effect and discriminatory purpose, and before a defendant can even get discovery (court-ordered access to the government's information) he must show some evidence that similarly situated people of another race were not prosecuted. The Court cited <i>Yick Wo v. Hopkins</i> (1886), where San Francisco denied laundry permits to about 200 Chinese applicants and granted them to 80 others, to show that such a claim is not impossible."
+  },
+  {
+   "head": "Grand jury screening",
+   "text": "Under <i>Hurtado v. California</i>, the Fifth Amendment's grand jury requirement does not bind the states, so the grand jury cases in this unit are federal. <i>Costello v. United States</i> upheld an indictment based entirely on hearsay (testimony repeating what others said), and <i>United States v. Calandra</i> held that the exclusionary rule, which bars illegally seized evidence at trial, does not apply before the grand jury. <i>United States v. Williams</i> held that the prosecutor has no duty to present exculpatory evidence (evidence pointing to innocence) and that courts may not use their supervisory power to create such a duty. Before trial, <i>Bank of Nova Scotia v. United States</i> allows dismissal for a grand jury error only if it substantially influenced the decision to indict, but after a trial jury convicts, <i>United States v. Mechanik</i> treats the error as harmless (not a ground for reversal)."
+  },
+  {
+   "head": "Pleading the charge",
+   "text": "An indictment that tracks the words of the statute and gives a date and place is almost always sufficient. <i>United States v. Resendiz-Ponce</i> (2007) upheld an indictment for attempted illegal reentry that did not allege a specific overt act, because the word \"attempt\" conveys both intent and a substantial step toward the crime. <i>Russell v. United States</i> (1962), which struck down a contempt-of-Congress indictment for not naming the subject under inquiry, is an exception the professor treats as limited to its facts. <i>Bell v. United States</i> (1955) applied the rule of lenity (resolving real doubt about a criminal statute in the defendant's favor) to hold that transporting two women in one vehicle is one offense under the Mann Act, not two."
+  },
+  {
+   "head": "Charge versus proof",
+   "text": "A constructive amendment occurs when the evidence or jury instructions at trial let the jury convict on a basis the grand jury never charged, which violates the Fifth Amendment grand jury right. In <i>Stirone v. United States</i> (1960), the indictment charged interference with sand shipments into a steel mill, but the jury was also allowed to rely on future steel shipments out of the mill, so the conviction was reversed. Courts usually treat such drift as a mere variance (a difference between charge and proof that stands unless it caused prejudice), as the Second Circuit did in <i>United States v. Samuels</i> (2024). <i>United States v. Miller</i> (1985) held that proving only part of a scheme the indictment charged is a permissible narrowing, which is why indictments join alternative theories with \"and.\""
+  },
+  {
+   "head": "Joint trials and Bruton",
+   "text": "Rule 14 lets a judge order separate trials (severance) when a joint trial prejudices a defendant, but <i>Zafiro v. United States</i> (1993) held that codefendants blaming each other does not by itself require severance. <i>Bruton v. United States</i> (1968) held that admitting a non-testifying codefendant's confession that names the defendant violates the Confrontation Clause (the Sixth Amendment right to cross-examine one's accusers), even with a limiting instruction (an instruction to use the evidence only against the codefendant who confessed). <i>Gray v. Maryland</i> (1998) held that an obvious redaction (an edit removing a name), such as replacing the defendant's name with \"deleted,\" does not cure the problem. <i>Samia v. United States</i> (2023) allowed a confession that referred to \"the other person,\" together with a limiting instruction, and the class saw the path from <i>Bruton</i> to <i>Samia</i> as a counter-revolution against the Warren Court."
+  },
+  {
+   "head": "Venue and vicinage",
+   "text": "Venue is the place of trial: Article III and the Sixth Amendment require trial where the crime was committed, and the Sixth Amendment's vicinage clause requires a jury drawn from that state and district. <i>United States v. Cabrales</i> (1998) placed venue where the conduct the statute forbids took place, so money laundered in Florida could not be tried in Missouri, where the drug money was made. <i>United States v. Rodriguez-Moreno</i> (1999) refused to look only at a statute's verbs and allowed a gun charge tied to a kidnapping to be tried in a district the kidnapping passed through. <i>Abouammo v. United States</i> (2026) returned to the conduct the statute forbids and held that falsifying a record to obstruct an investigation must be tried where the falsification happened, not where the investigation was based."
+  }
+ ],
+ "questions": [
+  "True or false: before obtaining discovery on a selective prosecution claim, a defendant must produce some evidence that similarly situated people of another race were not prosecuted?",
+  "True or false: after a trial jury convicts, a violation of the grand jury rules that might have affected the decision to indict still requires reversal of the conviction?",
+  "True or false: venue is an element of the crime that the government must prove beyond a reasonable doubt?",
+  "True or false: after <i>Samia</i>, a codefendant's confession that replaces the defendant's name with \"deleted\" may be admitted if the jury is told to use it only against the codefendant?",
+  "Using <i>Armstrong</i> and at least two other cases from this unit, do courts define a right narrowly when the only available remedy, such as dismissal of the charges, seems too drastic?"
+ ],
+ "sources": {
+  "lede": "Class 4, 5 and 7 notes; Unit 2 packet pp. 98-99",
+  "covers.0": "Class 4 notes; Unit 2 packet pp. 100-110",
+  "covers.1": "Class 5 notes; Unit 2 packet pp. 111-117",
+  "covers.2": "Class 6 and 7 notes; Unit 2 packet pp. 145-159",
+  "covers.3": "Class 7 and 8 notes; Class 26 notes; Unit 2 packet pp. 178-183, 190",
+  "covers.4": "Class 8 notes; Unit 2 packet pp. 184-189",
+  "covers.5": "Class 9 and 10 notes; Class 26 notes; Unit 2 packet pp. 195-212",
+  "covers.6": "Class 10 notes; Unit 2 packet pp. 221-231",
+  "questions.0": "Class 5 notes; Unit 2 packet pp. 113-115",
+  "questions.1": "Class 6 and 7 notes; Unit 2 packet pp. 157-159",
+  "questions.2": "Class 10 notes; Class 26 notes; Unit 2 packet p. 238",
+  "questions.3": "Class 9 notes; Class 26 notes; Unit 2 packet pp. 202-212",
+  "questions.4": "Class 5 notes; Class 26 notes; Unit 2 packet pp. 113-116"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "intro",
+ "lede": "The Introduction asks how the Bill of Rights, which at first limited only the federal government, came to limit the states as well. The answer is incorporation: the Supreme Court reads the Fourteenth Amendment's Due Process Clause, which binds the states, to include most of the guarantees in the first eight amendments. Class 1 kept returning to one question: is a given right so fundamental to liberty that due process requires the states to respect it? The Court's answer today is that most rights are, but not all, and the main exception in criminal procedure is the grand jury.",
+ "covers": [
+  {
+   "head": "Counsel in a capital case",
+   "text": "<i>Powell v. Alabama</i> (1932), the Scottsboro case, reversed the death sentences of young, illiterate Black defendants for whom no lawyer was clearly named until the morning of trial. The Court held that in a capital case (one in which death is a possible sentence), when the defendant cannot hire a lawyer and cannot defend himself because of ignorance, illiteracy or the like, due process requires the court to appoint counsel in time for counsel to prepare. Class 1 contrasted this narrow holding with the opinion's broad statement that the right to be heard would mean little without the right to be heard by counsel. Justice Butler's dissent objected that the decision extended federal authority into a field that had belonged to the states."
+  },
+  {
+   "head": "Palko and ordered liberty",
+   "text": "In <i>Palko v. Connecticut</i> (1937), the state appealed Palko's second-degree murder conviction, won a new trial, and obtained a first-degree conviction and a death sentence. Palko's lawyer argued for total incorporation, the view that the Fourteenth Amendment applies every guarantee in the first eight amendments to the states. Justice Cardozo rejected that view and asked instead whether the retrial was a hardship \"so acute and shocking\" that the legal system could not tolerate it. He held that it was not, because the state had only been given a \"reciprocal privilege\" to appeal legal errors, as defendants already could."
+  },
+  {
+   "head": "Three approaches",
+   "text": "Class 1 set out three views of how the Fourteenth Amendment relates to the Bill of Rights: fundamental fairness (Cardozo and Frankfurter), total incorporation (Justice Black) and selective incorporation (Justice Brennan). Fundamental fairness asks, case by case, whether a state's procedure violates principles of liberty and justice that are fundamental. Selective incorporation, which prevailed, applies a guarantee to the states in full once the Court finds that guarantee fundamental. Almost every guarantee is now incorporated; the exceptions noted in class are the Fifth Amendment's grand jury requirement and the Seventh Amendment's right to a jury in civil cases."
+  },
+  {
+   "head": "Why due process",
+   "text": "Steve Vladeck's essay explains why incorporation runs through the Due Process Clause. In the <i>Slaughterhouse Cases</i> (1873), a 5-4 majority read the Fourteenth Amendment's Privileges or Immunities Clause so narrowly that it gave almost no protection against the states. Vladeck argues that this led the twentieth-century Court to incorporate rights one at a time through the Due Process Clause, instead of the total incorporation the clause was likely meant to achieve. Class 1 noted that Palko's lawyer had relied on a book arguing that <i>Slaughterhouse</i> was wrongly decided."
+  },
+  {
+   "head": "Timbs and the modern test",
+   "text": "<i>Timbs v. Indiana</i> (2019) held that the Eighth Amendment's Excessive Fines Clause is incorporated, so it applies to Indiana's attempt to take Timbs's car through civil forfeiture (a lawsuit to take property used in a crime). The test is whether a right is \"fundamental to our scheme of ordered liberty\" or \"deeply rooted in this Nation's history and tradition.\" Once a right is incorporated, it applies to the states by the same standards as to the federal government. Justices Gorsuch and Thomas wrote separately that the Privileges or Immunities Clause may be the better source of incorporation."
+  },
+  {
+   "head": "The first revolution",
+   "text": "The professor's note on the \"first criminal procedure revolution\" reports Professor Emma Kaufman's argument that, beginning in the 1870s, procedural requirements once treated as fixed became rights that a defendant could waive or trade. The note links the change to efficiency, because waiver made bench trials (trials by a judge without a jury), waivers of indictment and plea bargaining possible. On this view, the Warren Court's expansion of defendants' rights in the 1960s, which much of the course covers, was the second revolution."
+  }
+ ],
+ "questions": [
+  "True or false: the Fifth Amendment's requirement of indictment by a grand jury has been incorporated against the states?",
+  "True or false: in <i>Palko</i>, the Court held that the Fourteenth Amendment makes every guarantee in the first eight amendments binding on the states?",
+  "True or false: under <i>Powell</i>, due process is satisfied in a capital case as long as some lawyer is appointed before the trial begins, however late?",
+  "Which approach to incorporation (fundamental fairness, total incorporation or selective incorporation) best protects defendants while respecting the states' authority over their own criminal courts, and why?"
+ ],
+ "sources": {
+  "lede": "Class 1 notes; Introduction packet pp. 10-12, 14",
+  "covers.0": "Class 1 notes; Introduction packet pp. 5-9",
+  "covers.1": "Class 1 notes; Introduction packet pp. 10-12",
+  "covers.2": "Class 1 notes; Introduction packet pp. 15, 24",
+  "covers.3": "Class 1 notes; Introduction packet pp. 20-24",
+  "covers.4": "Introduction packet pp. 13-19",
+  "covers.5": "Introduction packet p. 4; Class 1 notes",
+  "questions.0": "Class 1 notes; Class 6 notes",
+  "questions.1": "Class 1 notes; Introduction packet pp. 10-11",
+  "questions.2": "Class 1 notes; Introduction packet pp. 7-8",
+  "questions.3": "Class 1 notes; Introduction packet pp. 9-12, 24"
+ }
+}

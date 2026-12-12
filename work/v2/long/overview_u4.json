@@ -1,0 +1,56 @@
+{
+ "id": "u4",
+ "lede": "Unit 4 covers the defendant's rights on the way to trial and at trial: discovery (the pretrial exchange of evidence between the parties), disclosure of favorable evidence, a speedy trial, a jury that is fairly chosen and unanimous, proof beyond a reasonable doubt, and silence. The class kept asking how a right and its remedy shape each other. When the only remedy is drastic, such as dismissing the charges, courts tend to define the right narrowly or hesitate to find a violation. The cases that follow <i>Apprendi v. New Jersey</i> add a second question: which facts a jury, rather than a judge, must find.",
+ "covers": [
+  {
+   "head": "Discovery runs both ways",
+   "text": "In <i>Jencks v. United States</i>, Justice Brennan, a leading advocate of broader criminal discovery, held that the defense may inspect a government witness's earlier reports about the events in his testimony without first showing that they conflict with it. Federal Rule of Criminal Procedure 16 requires the government, on request, to hand over the defendant's own statements, his prior record, and documents and test results that it will use or that are material to the defense, but not its internal reports or the statements of its future witnesses. In practice, Rule 16 material arrives about a month after indictment, and witness statements arrive a week or two before trial. The defense has duties too: Rule 16(b) reaches items it will use at trial, Rule 26.2 (the \"reverse Jencks\" rule) makes it produce a defense witness's prior statements after the witness testifies, and Rules 12.1 and 12.2 require advance notice of an alibi or an insanity defense."
+  },
+  {
+   "head": "Brady and lost evidence",
+   "text": "<i>Brady v. Maryland</i> holds that the prosecution violates due process when it suppresses evidence favorable to the accused that is material to guilt or punishment, whatever the prosecutor's good or bad faith. The duty covers impeachment evidence, meaning evidence that undercuts a witness's credibility, such as the undisclosed promise not to prosecute the key witness in <i>Giglio v. United States</i>, and <i>Kyles v. Whitley</i> extends it to favorable evidence known to the police. <i>United States v. Bagley</i> counts evidence as material only if there is a reasonable probability that disclosure would have changed the result, which forces the prosecutor to predict the verdict before trial. When the police fail to preserve evidence that might have helped, <i>Arizona v. Youngblood</i> and <i>Illinois v. Fisher</i> require the defendant to show bad faith, partly because a new trial cannot restore lost evidence and the remedy would have to be dismissal."
+  },
+  {
+   "head": "Speedy trial",
+   "text": "<i>Barker v. Wingo</i> judges the Sixth Amendment speedy-trial right, which <i>Klopfer v. North Carolina</i> made binding on the states, by balancing four factors: the length of the delay, the reason for it, whether the defendant asserted the right, and prejudice to the defendant. The balance is hard to predict: Barker lost despite a delay of more than five years, while in <i>Doggett v. United States</i> a long delay caused by government negligence was enough to presume prejudice. Under <i>Strunk v. United States</i>, the only remedy for a constitutional violation is dismissal with prejudice (a dismissal that bars a new prosecution), while a violation of the Speedy Trial Act's 70-day trial clock leads to dismissal with or without prejudice. Delay before arrest or charge is governed instead by the statute of limitations and by due process, which <i>United States v. Lovasco</i> says is violated by deliberate delay to gain a tactical advantage but not by investigative delay."
+  },
+  {
+   "head": "Who gets a jury",
+   "text": "<i>Duncan v. Louisiana</i> made the Sixth Amendment jury right binding on the states for serious crimes, and a crime punishable by two years in prison is serious. <i>Baldwin v. New York</i> draws the line at an authorized maximum of more than six months, and the note on <i>Lewis v. United States</i> adds that petty offenses (offenses punishable by six months or less) are not added together when several are charged. <i>Williams v. Florida</i> allowed six-person juries, calling the number twelve a historical accident, but <i>Ballew v. Georgia</i> struck down a five-person jury, and Justice Gorsuch in <i>Khorrami v. Arizona</i> argued from founding-era sources that the Constitution requires twelve. <i>Ramos v. Louisiana</i> requires a unanimous verdict in state and federal trials alike, and the jurors must agree on the elements of the offense but not on the means of committing it (<i>Schad v. Arizona</i>)."
+  },
+  {
+   "head": "Waiver, nullification and silence",
+   "text": "A defendant may waive the jury (<i>Patton v. United States</i>), but <i>Singer v. United States</i> holds that there is no right to a bench trial (a trial before a judge alone), so a federal waiver needs the government's consent and the court's approval. <i>Sparf v. United States</i> settled that the judge decides the law and the jury decides the facts. Because an acquittal cannot be appealed, a jury keeps the power to nullify (to acquit despite proof of guilt because it rejects the law in the case), but <i>United States v. Dougherty</i> holds that the judge need not tell jurors about that power. <i>Griffin v. California</i> forbids the prosecutor and the judge to comment on a defendant's failure to testify, because comment penalizes the use of the Fifth Amendment privilege against self-incrimination."
+  },
+  {
+   "head": "Choosing the jury",
+   "text": "Under <i>Taylor v. Louisiana</i>, the venire (the pool from which jurors are chosen) must reflect a fair cross-section of the community, so a state may not keep women off it by requiring them to opt in. <i>Batson v. Kentucky</i> replaced <i>Swain v. Alabama</i>, which demanded proof of a pattern across many cases, with a three-step test for peremptory challenges (strikes made without stating a reason): a prima facie showing (an initial showing that supports an inference) of discrimination, a race-neutral explanation, and the judge's decision whether that explanation is a pretext. <i>Batson</i> now protects a defendant of a different race from the excluded juror (<i>Powers v. Ohio</i>) and also bars discriminatory strikes by defense counsel (<i>Georgia v. McCollum</i>). The professor thought <i>Batson</i> weak, mainly because <i>Purkett v. Elem</i> accepts any facially race-neutral reason at step two, even a silly or implausible one."
+  },
+  {
+   "head": "The Apprendi line",
+   "text": "<i>Apprendi</i> holds that, other than the fact of a prior conviction, any fact that increases the penalty beyond the statutory maximum (the highest sentence the statute allows) must be found by a jury beyond a reasonable doubt, the standard that <i>In re Winship</i> made a requirement of due process. <i>Ring v. Arizona</i> changed the question to the most the defendant could receive on the facts in the jury verdict or the guilty plea alone, so <i>Blakely v. Washington</i> barred a judge from raising a sentence above Washington's mandatory guideline range on his own finding, and <i>United States v. Booker</i> left the federal sentencing guidelines (rules that set a sentencing range from facts the judge finds) only advisory. <i>Alleyne v. United States</i> extends the rule to facts that trigger a mandatory minimum sentence, but under <i>Oregon v. Ice</i> a judge may still find the facts that permit consecutive sentences. The prior-conviction exception of <i>Almendarez-Torres v. United States</i> survives, but <i>Erlinger v. United States</i> limits the judge to finding what crime, with what elements, the defendant was convicted of."
+  }
+ ],
+ "questions": [
+  "Must the defense ask for favorable evidence before the prosecution has a duty under <i>Brady</i> to disclose it?",
+  "May a judge, rather than a jury, find the facts that permit consecutive sentences, and may a judge find that the defendant was on probation when he committed the crime?",
+  "Has the Supreme Court extended <i>Batson</i> to peremptory challenges based on religion?",
+  "Using <i>Strunk</i>, <i>Youngblood</i> and <i>Batson</i> as examples, how does the remedy for a violation shape the way the Court defines the right?",
+  "Was the Court right to make <i>Youngblood</i> turn on the bad faith of the police, and <i>Batson</i> on the prosecutor's discriminatory purpose, rather than on objective circumstances?"
+ ],
+ "sources": {
+  "lede": "Class 15 notes (opening; Strunk); Class 18 notes (Batson remedy); Class 19 notes (two themes behind Apprendi); Class 26 notes (sample essay 1)",
+  "covers.0": "Class 14 notes (Jencks; Rule 16 text and timing; 3500 vs. Rule 16 material); Class 15 notes (Rules 16(b), 26.2, 12.1, 12.2); Unit 4 A&B packet pp. 339-343",
+  "covers.1": "Class 14 notes (Brady; Bagley; weaknesses); Class 15 notes (Giglio; Kyles; Youngblood and Fisher; why bad faith); Unit 4 A&B packet pp. 347, 348-349, 353, 359, 373, 375",
+  "covers.2": "Class 15 notes (Klopfer; Barker; Doggett; Strunk); Class 16 notes (Speedy Trial Act; Lovasco); Class 17 notes (Strunk correction); Unit 4 A&B packet pp. 396-398, 401-402, 404, 408, 411, 413-416",
+  "covers.3": "Class 16 notes (Duncan; Baldwin; Lewis; Williams; Ballew; Khorrami; Ramos); Class 19 notes (unanimity: elements, not means); Unit 4 C&D&E packet pp. 423, 426, 428, 429-431, 436, 438, 439-441, 503",
+  "covers.4": "Class 16 notes (Patton; Singer); Class 17 notes (Sparf; Dougherty); Class 20 notes (Griffin); Unit 4 C&D&E packet pp. 442, 443-444, 445-447, 448-449, 566-567",
+  "covers.5": "Class 17 notes (Taylor v. Louisiana); Class 18 notes (Swain; Batson; Powers; McCollum; Purkett; weaknesses); Unit 4 C&D&E packet pp. 458-460, 463-466, 469, 473, 476, 478-479",
+  "covers.6": "Class 19 notes (Winship; Apprendi; Ring; Blakely; Booker; Ice; Almendarez-Torres; Alleyne); Class 20 notes (Erlinger problem); Unit 4 C&D&E packet pp. 493, 511, 517, 520-523, 528, 529-532, 536",
+  "questions.0": "Class 26 notes (Brady/Bagley: is a request required?); Class 15 notes (no defense request required); Unit 4 A&B packet pp. 347, 358-359",
+  "questions.1": "Class 19 notes (Oregon v. Ice); Class 20 notes (Problem 4 and Erlinger); Class 26 notes (sample true/false 4); Unit 4 C&D&E packet pp. 528, 536, 563",
+  "questions.2": "Class 26 notes (sample true/false 5); Unit 4 C&D&E packet p. 486",
+  "questions.3": "Class 15 notes (right and remedy; Youngblood; Strunk); Class 18 notes (Batson remedy and harmless error); Class 26 notes (sample essay 1); Unit 4 A&B packet pp. 400, 408",
+  "questions.4": "Class 26 notes (sample essay 2: Batson and Youngblood); Class 15 notes (Youngblood bad faith); Class 18 notes (Batson purposeful discrimination); Unit 4 A&B packet p. 373; Unit 4 C&D&E packet p. 469"
+ }
+}

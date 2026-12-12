@@ -1,0 +1,602 @@
+{
+ "part": "p3-u2-cde",
+ "output": "work/v2/parts/p3-u2-cde.json",
+ "units": [
+  {
+   "unit": "u2",
+   "unit_title": "The charging decision",
+   "class_notes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "packets": [
+    "OCR text/Unit 2 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 2 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Abouammo v. United States",
+    "Bank of Nova Scotia v. United States",
+    "Bruton v. United States",
+    "Gray v. Maryland",
+    "Russell v. United States",
+    "Samia v. United States",
+    "Stirone v. United States",
+    "United States v. Armstrong",
+    "United States v. Batchelder",
+    "United States v. Cabrales",
+    "United States v. Calandra",
+    "United States v. Mechanik",
+    "United States v. Resendiz-Ponce",
+    "United States v. Rodriguez-Moreno",
+    "United States v. Williams",
+    "Zafiro v. United States"
+   ],
+   "sections": [
+    {
+     "code": "C",
+     "title": "The charging instrument",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Joinder of charges and defendants",
+     "type": "parent",
+     "children": [
+      "D.1",
+      "D.2"
+     ],
+     "needs": [
+      "summary",
+      "source"
+     ]
+    },
+    {
+     "code": "D.1",
+     "title": "Joinder: general principles",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D.2",
+     "title": "Bruton issues",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "E",
+     "title": "Venue and vicinage",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "russell",
+     "kind": "Case",
+     "title": "Russell v. United States",
+     "meta": "U.S. · 1962",
+     "src": "Packet pp. 178–180",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "resendiz",
+     "kind": "Case",
+     "title": "United States v. Resendiz-Ponce",
+     "meta": "U.S. · 2007",
+     "src": "Packet pp. 181–183",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "stirone",
+     "kind": "Case",
+     "title": "Stirone v. United States",
+     "meta": "U.S. · 1960",
+     "src": "Packet pp. 184–186 · Class 8",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "samuels",
+     "kind": "Case",
+     "title": "United States v. Samuels",
+     "meta": "2d Cir. · 2024",
+     "src": "Packet p. 187 · Class 8",
+     "section": "C",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "miller",
+     "kind": "Case",
+     "title": "United States v. Miller",
+     "meta": "U.S. · 1985",
+     "src": "Packet pp. 188–189 · Class 8",
+     "section": "C",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "bell",
+     "kind": "Case",
+     "title": "Bell v. United States",
+     "meta": "U.S. · 1955",
+     "src": "Packet p. 190 · Class 8",
+     "section": "C",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "pleading-rules",
+     "kind": "Rule or document",
+     "title": "Federal Rules of Criminal Procedure 7(c)–(f) and 12(a)–(e)",
+     "meta": "Federal rules",
+     "src": "Supplement · Classes 7–8",
+     "section": "C",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "zafiro",
+     "kind": "Case",
+     "title": "Zafiro v. United States",
+     "meta": "U.S. · 1993",
+     "src": "Packet pp. 195–198 · Class 9",
+     "section": "D.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "joinder-rules",
+     "kind": "Rule or document",
+     "title": "Federal Rules of Criminal Procedure 8, 13 and 14",
+     "meta": "Federal rules",
+     "src": "Supplement · Classes 8–9",
+     "section": "D.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "bruton",
+     "kind": "Case",
+     "title": "Bruton v. United States",
+     "meta": "U.S. · 1968",
+     "src": "Packet pp. 199–201 · Class 9",
+     "section": "D.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "gray",
+     "kind": "Case",
+     "title": "Gray v. Maryland",
+     "meta": "U.S. · 1998",
+     "src": "Packet pp. 202–204 · Class 9",
+     "section": "D.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "samia",
+     "kind": "Case",
+     "title": "Samia v. United States",
+     "meta": "U.S. · 2023",
+     "src": "Packet pp. 205–212 · Class 10",
+     "section": "D.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "ricardo-b",
+     "kind": "Case",
+     "title": "People v. Ricardo B.",
+     "meta": "N.Y. · 1989",
+     "src": "Packet pp. 213–214",
+     "section": "D.2",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "smith",
+     "kind": "Case",
+     "title": "Smith v. United States",
+     "meta": "U.S. · 2023",
+     "src": "Packet pp. 221–222; Unit 7 pp. 210–216 · Class 23",
+     "section": "E",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "cabrales",
+     "kind": "Case",
+     "title": "United States v. Cabrales",
+     "meta": "U.S. · 1998",
+     "src": "Packet pp. 223–224 · Class 10",
+     "section": "E",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "rodriguez-moreno",
+     "kind": "Case",
+     "title": "United States v. Rodriguez-Moreno",
+     "meta": "U.S. · 1999",
+     "src": "Packet pp. 225–227",
+     "section": "E",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "abouammo",
+     "kind": "Case",
+     "title": "Abouammo v. United States",
+     "meta": "U.S. · 2026",
+     "src": "Packet pp. 228–234",
+     "section": "E",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "ramirez-amaya",
+     "kind": "Case",
+     "title": "United States v. Ramirez-Amaya",
+     "meta": "2d Cir. · 1987",
+     "src": "Packet pp. 235–236",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hart-williams",
+     "kind": "Case",
+     "title": "United States v. Hart-Williams",
+     "meta": "E.D.N.Y. · 1997",
+     "src": "Packet pp. 237–239",
+     "section": "E",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "venue-law",
+     "kind": "Rule or document",
+     "title": "Federal Rules of Criminal Procedure 18 and 21",
+     "meta": "Federal rules and statutes",
+     "src": "Supplement · Packet pp. 240–241 · Class 10",
+     "section": "E",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "russell",
+     "name": "Russell v. United States",
+     "section": "C",
+     "tier": "main",
+     "why": "17 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "russell",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "resendiz",
+     "name": "United States v. Resendiz-Ponce",
+     "section": "C",
+     "tier": "main",
+     "why": "9 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "resendiz",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "stirone",
+     "name": "Stirone v. United States",
+     "section": "C",
+     "tier": "main",
+     "why": "13 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "stirone",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "samuels",
+     "name": "United States v. Samuels",
+     "section": "C",
+     "tier": "discussed",
+     "why": "5 mentions in the class notes",
+     "own_item": "samuels",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "miller",
+     "name": "United States v. Miller",
+     "section": "C",
+     "tier": "discussed",
+     "why": "7 mentions in the class notes",
+     "own_item": "miller",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "bell",
+     "name": "Bell v. United States",
+     "section": "C",
+     "tier": "discussed",
+     "why": "5 mentions in the class notes",
+     "own_item": "bell",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "zafiro",
+     "name": "Zafiro v. United States",
+     "section": "D.1",
+     "tier": "main",
+     "why": "named in the Class 26 review; most-discussed case in its section",
+     "own_item": "zafiro",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "bruton",
+     "name": "Bruton v. United States",
+     "section": "D.2",
+     "tier": "main",
+     "why": "29 mentions in the class notes; named in the Class 26 review; most-discussed case in its section",
+     "own_item": "bruton",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "gray",
+     "name": "Gray v. Maryland",
+     "section": "D.2",
+     "tier": "main",
+     "why": "11 mentions in the class notes; named in the Class 26 review",
+     "own_item": "gray",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "samia",
+     "name": "Samia v. United States",
+     "section": "D.2",
+     "tier": "main",
+     "why": "16 mentions in the class notes; named in the Class 26 review; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "samia",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ricardo-b",
+     "name": "People v. Ricardo B.",
+     "section": "D.2",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "ricardo-b",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "smith",
+     "name": "Smith v. United States",
+     "section": "E",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": "smith",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "cabrales",
+     "name": "United States v. Cabrales",
+     "section": "E",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "cabrales",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "rodriguez-moreno",
+     "name": "United States v. Rodriguez-Moreno",
+     "section": "E",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "rodriguez-moreno",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "abouammo",
+     "name": "Abouammo v. United States",
+     "section": "E",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": "abouammo",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ramirez-amaya",
+     "name": "United States v. Ramirez-Amaya",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "ramirez-amaya",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "hart-williams",
+     "name": "United States v. Hart-Williams",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "hart-williams",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": []
+  }
+ ]
+}

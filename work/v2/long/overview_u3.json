@@ -1,0 +1,51 @@
+{
+ "id": "u3",
+ "lede": "Unit 3 covers the Sixth Amendment right to counsel: when the government must pay for a lawyer for a defendant who cannot afford one (an indigent defendant), when a defendant may refuse or overrule a lawyer, and when a lawyer's work is so poor that a conviction cannot stand. The class kept returning to where the Court draws its lines, and to how much cost shapes those lines. Justice Brennan's dissent in <i>Scott v. Illinois</i> insisted that constitutional rights cannot depend on state budgets, while the professor stressed that states must also pay for schools and roads. The class also measured the right on paper against the defense poor people actually get, from the deferential test of <i>Strickland v. Washington</i> to the underfunded offices described in <i>Hurrell-Harring v. State of New York</i> and by the public defender who spoke in Class 11.",
+ "covers": [
+  {
+   "head": "From Betts to Gideon",
+   "text": "<i>Betts v. Brady</i> (1942) required a state to appoint counsel only when 'special circumstances' made a trial without a lawyer unfair. <i>Gideon v. Wainwright</i> (1963) overruled <i>Betts</i> and required states to provide counsel to every indigent defendant charged with a felony. The professor stressed that only five states lacked such a right or practice by then, so <i>Gideon</i> changed practice more than doctrine. In <i>Hurrell-Harring</i> (N.Y. 2010), a state case, the court let indigent defendants sue over allegations that they had no lawyer at arraignment (their first court appearance), which showed that the promise of <i>Gideon</i> was still unmet."
+  },
+  {
+   "head": "Counsel on appeal",
+   "text": "<i>Douglas v. California</i> (1963), decided the same day as <i>Gideon</i>, relied on the Equal Protection Clause, which forbids the state to discriminate against the poor in this setting. It held that an indigent defendant must have appointed counsel for his first appeal as of right (an appeal the court must hear), because California made him show the value of a lawyer without having one. <i>Ross v. Moffitt</i> (1974) refused to extend <i>Douglas</i> to discretionary review, where a higher court chooses which cases to hear. By that stage the defendant already has a lawyer's brief and usually an appellate opinion to show the reviewing court."
+  },
+  {
+   "head": "Misdemeanors: actual imprisonment",
+   "text": "<i>Scott</i> (1979) held that an indigent misdemeanor defendant has a right to appointed counsel only if he is actually sentenced to jail, not whenever the statute authorizes jail. The professor called this a 'crazy backward-looking rule', because the judge must decide before trial whether to keep jail available, and because the test ignores consequences such as deportation. <i>Nichols v. United States</i> (1994) lets a valid uncounseled conviction (one obtained without a lawyer) increase the sentence for a later crime, but <i>Alabama v. Shelton</i> (2002) forbids an uncounseled defendant a suspended jail term (one that takes effect only if probation is violated). In federal court the problem does not arise, because Federal Rule of Criminal Procedure 44 gives an indigent defendant appointed counsel at every stage."
+  },
+  {
+   "head": "Self-representation",
+   "text": "<i>Faretta v. California</i> (1975) held that a defendant may represent himself (proceed pro se) if he gives up counsel knowingly and intelligently. The judge should make him aware of the dangers and disadvantages, and he cannot later complain that his own defense was ineffective. The notes on post-<i>Faretta</i> cases add that a judge may appoint standby counsel (a lawyer who assists and can take over) even over the defendant's objection, so long as the defendant keeps actual control and appears to the jury to be in control. They also hold that there is no constitutional right to represent oneself on direct appeal (the ordinary first appeal from a conviction)."
+  },
+  {
+   "head": "Effective assistance",
+   "text": "<i>Strickland</i> (1984) requires the defendant to prove both deficient performance, meaning work below an objective standard of reasonableness, and prejudice, meaning a reasonable probability that the result would have been different. A reasonable probability is less than 'more likely than not', and courts strongly presume that counsel's choices were sound strategy. <i>Hinton v. Alabama</i> (2014) found deficient performance where a lawyer kept an expert he knew was inadequate because he wrongly believed that state law capped expert funds at $1,000. <i>Muniz v. Smith</i> (6th Cir. 2011) denied relief although the lawyer slept during the defendant's cross-examination, because the evidence was overwhelming, which the professor used to illustrate Justice Marshall's objection that bad lawyering alone wins nothing."
+  },
+  {
+   "head": "Who controls the defense",
+   "text": "<i>McCoy v. Louisiana</i> (2018) held that the defendant decides the objective of the defense, so counsel may not concede guilt over the defendant's express objection, even to avoid a death sentence. The defendant also decides whether to plead guilty, waive a jury, testify and appeal. Counsel decides matters of trial management, and <i>Gonzalez v. United States</i> (2008) treated counsel's consent to a magistrate judge (a lower-ranking federal judge) presiding over jury selection as counsel's call. The professor said that 'fundamental' and 'strategic' are only labels, since testifying is highly strategic yet belongs to the defendant."
+  }
+ ],
+ "questions": [
+  "True or false: an indigent defendant charged with a misdemeanor has a constitutional right to appointed counsel whenever the statute authorizes a jail sentence?",
+  "True or false: to show prejudice under <i>Strickland</i>, a defendant must prove that counsel's errors more likely than not changed the outcome?",
+  "True or false: a defendant who wants to represent himself should be made aware of the dangers and disadvantages of self-representation?",
+  "True or false: defense counsel may concede the client's guilt to the jury, over the client's express objection, if counsel reasonably believes this is the best way to avoid a death sentence?",
+  "Using <i>Scott</i> and <i>Strickland</i> as examples, has the Court narrowed the right to counsel because of what full enforcement would cost, and was it right to do so?"
+ ],
+ "sources": {
+  "lede": "Class 11 notes; Class 12 notes (Scott, costs and policy); Class 13 notes (Strickland, Hurrell-Harring); Unit 3 packet pp. 270-271, 289-295, 305-307",
+  "covers.0": "Class 12 notes (Betts, Gideon, outcome); Class 13 notes (Hurrell-Harring); Unit 3 packet pp. 263-267, 305-307",
+  "covers.1": "Class 12 notes (Douglas, Ross); Unit 3 packet pp. 266, 268-269, 273-274",
+  "covers.2": "Class 12 notes (Scott, ex ante/ex post, collateral consequences, Rule 44); Class 13 notes (Nichols, Shelton); Class 26 notes (jury trial vs. right to counsel); Unit 3 packet pp. 270-272, 325",
+  "covers.3": "Class 13 notes (Faretta, McKaskle, Martinez); Unit 3 packet pp. 282-285",
+  "covers.4": "Class 13 notes (Strickland, Hinton, Muniz); Unit 3 packet pp. 290-295, 297-302",
+  "covers.5": "Class 13 notes (client control, McCoy); Unit 3 packet pp. 309-313, 333",
+  "questions.0": "Class 12 notes; Class 26 notes; Unit 3 packet pp. 270-271",
+  "questions.1": "Class 13 notes; Class 26 notes (sample T/F 6); Unit 3 packet pp. 292-293",
+  "questions.2": "Class 13 notes; Class 26 notes (sample T/F 7); Unit 3 packet p. 283",
+  "questions.3": "Class 13 notes (McCoy, alibi problem); Unit 3 packet pp. 311-313",
+  "questions.4": "Class 12 notes (Brennan, budgets); Class 13 notes (Marshall dissent); Class 26 notes (essay format, right and remedy); Unit 3 packet pp. 271, 293-294"
+ }
+}

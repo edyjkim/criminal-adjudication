@@ -1,0 +1,56 @@
+{
+ "id": "u8",
+ "lede": "Unit 8 asks when a convicted defendant can appeal and what an appeals court does when it finds an error in the trial. Most of the unit is about remedy. Whether an error leads to a new trial depends on whether the defense objected, who carries the burden, and whether the error's effect can be measured at all. The professor kept returning to one theme: the Warren Court allowed constitutional errors to be harmless and limited how far back new rules reach, so that it could create new rights without forcing new trials for large numbers of prisoners.",
+ "covers": [
+  {
+   "head": "Right to appeal and timing",
+   "text": "The Supreme Court has said in passing that there is no constitutional right to appeal, and Justice Brennan disagreed in a separate opinion. Under the final judgment rule, a defendant cannot appeal until judgment is entered, which in a criminal case means sentencing. An interlocutory appeal (an appeal taken before the case ends) is allowed only for a few rulings whose value would be lost if review waited: bail rulings, double jeopardy claims and Speech or Debate Clause claims. In <i>Midland Asphalt Corp. v. United States</i> (1989), the Court refused an immediate appeal from the denial of a motion to dismiss for a breach of grand jury secrecy."
+  },
+  {
+   "head": "Waiver, forfeiture, plain error",
+   "text": "A waived issue (a right the defense knowingly gave up, such as agreeing to continue with 11 jurors) cannot be raised on appeal. A forfeited issue (one the defense simply failed to object to) can still be reviewed, but only for plain error under Rule 52(b). Under <i>United States v. Olano</i> (1993), the defendant must show an error that is plain (clear or obvious) and that affected the outcome, and the appeals court should correct it only if it seriously affects the fairness, integrity or public reputation of judicial proceedings. In <i>Olano</i>, alternate jurors sat in on deliberations, but the Court refused relief because the defendants, who carry the burden, showed no prejudice."
+  },
+  {
+   "head": "Harmless error",
+   "text": "Harmless error is an error the appeals court disregards because it did not affect the verdict; it applies when the defense did object, and the government carries the burden. For errors that are not constitutional, the note on <i>Kotteakos v. United States</i> (1946) asks whether the error substantially swayed the verdict. <i>Chapman v. California</i> (1967) held for the first time that a constitutional error can be harmless, but only if the government shows beyond a reasonable doubt that the error did not contribute to the verdict. In <i>Harrington v. California</i> (1969), the Court found an error harmless because the untainted evidence was overwhelming, and Justice Brennan's dissent said this abandoned <i>Chapman</i>'s focus on the effect of the tainted evidence."
+  },
+  {
+   "head": "Structural error",
+   "text": "A structural error is one that requires automatic reversal, with no inquiry into whether it affected the outcome. In <i>Sullivan v. Louisiana</i> (1993), Justice Scalia held that a defective reasonable-doubt instruction is structural, because without it there is no jury verdict of guilt beyond a reasonable doubt for harmless-error review to test. The <i>Weaver v. Massachusetts</i> (2017) excerpt gives three reasons an error may be structural: the right protects an interest other than avoiding a wrong conviction, the error's effects are too hard to measure, or the error always makes the trial fundamentally unfair. The note on the public trial right says a violation requires automatic reversal, yet several circuits allow a \"triviality exception\", which the professor called incoherent because finding an error trivial is finding it harmless."
+  },
+  {
+   "head": "Leaving out an element",
+   "text": "In <i>Neder v. United States</i> (1999), the trial judge did not let the jury decide materiality, one element of the tax fraud charges. The Court held that leaving an element out of the jury instructions is subject to <i>Chapman</i> harmless-error review, and it treated the error as harmless because Neder never contested materiality. Justice Scalia, joined by Justices Souter and Ginsburg, dissented in part: taking an element from the jury is like a directed verdict (a judge ordering a guilty verdict), and the Court gave no rule for how many elements may be taken. The professor thinks Scalia is wrong, because everyone agrees that a bad instruction on an element gets harmless-error review, so it makes little sense to treat no instruction more harshly."
+  },
+  {
+   "head": "Retroactivity on direct review",
+   "text": "A new rule is retroactive when it applies to cases that began before the rule was announced. <i>Griffith v. Kentucky</i> (1987) held that a new rule for criminal prosecutions applies to every state or federal case still pending on direct review (the ordinary appeal, through a petition for certiorari, the Supreme Court's discretionary review), even if the rule is a \"clear break\" with the past. The Court took two reasons from Justice Harlan: a court decides cases rather than legislating, and defendants in the same position should be treated alike. The professor's account was that the Warren Court, which created new rights often, denied retroactivity case by case to avoid mass new trials, while later Courts created fewer rights and could afford full retroactivity on direct review."
+  },
+  {
+   "head": "Guilty pleas and appeal waivers",
+   "text": "A guilty plea gives up appeals on issues that go to factual guilt, such as a search or a confession, but the note on <i>Class v. United States</i> (2018) explains that a claim that the government had no power to prosecute at all, such as a claim that the statute is unconstitutional, survives the plea. An appeal waiver is a promise in a plea agreement not to appeal the conviction or sentence. <i>Hunter v. United States</i> (2026) held that such a waiver cannot be enforced when enforcement would leave in place a miscarriage of justice: an obvious, egregious error that would bring the judicial system into disrepute, such as a sentence above the statutory maximum or a sentence based on race. The Court rejected the Fifth Circuit's narrower rule and sent the case back, and the professor reported that courts have found a miscarriage of justice in almost none of the roughly 100 appeals since <i>Hunter</i>."
+  }
+ ],
+ "questions": [
+  "True or false: a defendant who loses a pretrial motion to dismiss on double jeopardy grounds may appeal that ruling before trial?",
+  "True or false: under <i>Olano</i>, when the defense did not object at trial, the government must prove that the error did not affect the defendant's substantial rights?",
+  "True or false: after <i>Neder</i>, a judge's failure to instruct the jury on an element of the offense can be harmless error?",
+  "True or false: after <i>Hunter</i>, a valid appeal waiver bars every sentencing claim except ineffective assistance of counsel and a sentence above the statutory maximum?",
+  "Using <i>Chapman</i>, <i>Griffith</i> and the structural-error cases, how did the remedy the Court was willing to give shape the rights it recognized, and which of these choices do you think was wrong?"
+ ],
+ "sources": {
+  "lede": "Class 25 notes (sections 3-7, reference table); Unit 7-8 packet pp. 253-260",
+  "covers.0": "Class 25 notes (sections 1-2); Unit 7-8 packet pp. 248-251",
+  "covers.1": "Class 25 notes (section 3); Class 26 notes (waiver vs. forfeiture); Unit 7-8 packet pp. 253-257",
+  "covers.2": "Class 25 notes (section 4); Unit 7-8 packet pp. 254, 258-263",
+  "covers.3": "Class 25 notes (section 5, public trial problem); Unit 7-8 packet pp. 264-265, 269-270",
+  "covers.4": "Class 25 notes (section 6C); Unit 7-8 packet pp. 266-268",
+  "covers.5": "Class 25 notes (section 7A-B); Unit 7-8 packet pp. 272-274",
+  "covers.6": "Class 25 notes (section 8); Class 26 notes (appeal waivers and IAC); Unit 7-8 packet pp. 276-280, 288",
+  "questions.0": "Class 25 notes (section 2C); Class 26 notes (double jeopardy before trial); Unit 7-8 packet pp. 250-251",
+  "questions.1": "Class 25 notes (section 3C, reference table); Unit 7-8 packet p. 254",
+  "questions.2": "Class 25 notes (section 6C); Unit 7-8 packet pp. 266-267",
+  "questions.3": "Class 25 notes (section 8B); Unit 7-8 packet pp. 277-280",
+  "questions.4": "Class 25 notes (sections 4D, 5, 7B); Class 26 notes (sample essay 1, right and remedy); Unit 7-8 packet pp. 259-260, 272-274"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "u5",
+ "lede": "Unit 5 asks how a judge chooses a sentence and who controls that choice. The course traced a swing from broad discretion, to binding Sentencing Guidelines, to advisory Guidelines after <i>United States v. Booker</i>.",
+ "covers": [
+  {
+   "head": "How the Guidelines work",
+   "text": "Wide discretion made outcomes depend on the judge, so the Guidelines set a range from an offense level (the seriousness of the crime) and a criminal history category (the defendant's record). In fraud cases the range turns mainly on the amount of loss, which the professor called a poor measure of blame."
+  },
+  {
+   "head": "Advisory Guidelines",
+   "text": "<i>Booker</i>'s remedial opinion struck the provisions that made the Guidelines binding. Judges must still calculate the range, finding facts by a preponderance of the evidence (more likely than not), so the range still anchors the sentence."
+  },
+  {
+   "head": "Compassionate release",
+   "text": "The First Step Act of 2018 lets a prisoner ask the court directly, after first asking the warden, to cut a prison term for \"extraordinary and compelling reasons\" such as terminal illness."
+  },
+  {
+   "head": "Eighth Amendment",
+   "text": "<i>Harmelin v. Michigan</i> upheld mandatory life without parole for a first offender. Only a narrow rule against \"grossly disproportionate\" prison sentences survives."
+  }
+ ],
+ "questions": [
+  "True or false: after <i>Booker</i>, a federal judge who plans to sentence outside the Guidelines range need not calculate that range?",
+  "True or false: a majority of the Court in <i>Harmelin</i> held that the Eighth Amendment contains no proportionality guarantee for prison sentences?"
+ ],
+ "sources": {
+  "lede": "Class 19 notes (sentencing part); Class 20 notes (history, Guidelines); Class 21 notes (Adelson, Eighth Amendment); Unit 5 packet pp. 4-5, 9-16, 59-65",
+  "covers.0": "Class 19 notes (federal fraud statute, Guidelines response); Class 20 notes (Guidelines calculations, amount as proxy); Unit 5 packet pp. 8, 20-34",
+  "covers.1": "Class 19 notes (federal fraud statute, Guidelines response); Class 20 notes (Guidelines calculations, amount as proxy); Unit 5 packet pp. 8, 20-34; Class 19 notes (Booker remedial majority, anchor effect); Class 21 notes (departures and variances, continuing influence); Unit 5 packet pp. 9-10",
+  "covers.2": "Class 21 notes (compassionate release); Unit 5 packet pp. 40-53",
+  "covers.3": "Class 21 notes (Harmelin, Scalia v. Kennedy, parking hypothetical); Unit 5 packet pp. 59-68",
+  "questions.0": "Class 19 notes; Class 21 notes; Unit 5 packet p. 9",
+  "questions.1": "Class 21 notes; Unit 5 packet pp. 59, 63-64"
+ }
+}

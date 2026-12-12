@@ -1,0 +1,47 @@
+{
+ "id": "u4",
+ "lede": "Unit 4 covers the defendant's rights before and at trial: disclosure of evidence, a speedy trial, the jury, and proof beyond a reasonable doubt. Two questions recur: how a right's remedy shapes the right, and which facts a jury rather than a judge must find.",
+ "covers": [
+  {
+   "head": "Discovery",
+   "text": "<i>Jencks v. United States</i> let the defense inspect a government witness's earlier reports about the events in his testimony without first showing that they conflict with it."
+  },
+  {
+   "head": "Brady",
+   "text": "<i>Brady v. Maryland</i> requires the prosecution to disclose favorable evidence that is material, including impeachment evidence (<i>Giglio v. United States</i>) and evidence known to the police (<i>Kyles v. Whitley</i>). Evidence is material if there is a reasonable probability it would have changed the result (<i>United States v. Bagley</i>). For evidence the police failed to preserve, the defendant must show bad faith (<i>Arizona v. Youngblood</i>)."
+  },
+  {
+   "head": "Speedy trial",
+   "text": "<i>Klopfer v. North Carolina</i> made the speedy-trial right binding on the states. <i>Barker v. Wingo</i> balances four factors: the length of the delay, the reason for it, whether the defendant asserted the right, and prejudice."
+  },
+  {
+   "head": "The jury",
+   "text": "A jury is required for crimes punishable by more than six months (<i>Baldwin v. New York</i>), and petty offenses charged together are not added up (<i>Lewis v. United States</i>). Verdicts must be unanimous (<i>Ramos v. Louisiana</i>), and a federal defendant cannot waive a jury without the government's consent (<i>Singer v. United States</i>)."
+  },
+  {
+   "head": "Jury selection",
+   "text": "<i>Batson v. Kentucky</i> replaced <i>Swain v. Alabama</i>, which demanded proof of a pattern across many cases, with a three-step test for race-based peremptory challenges (strikes made without a stated reason)."
+  },
+  {
+   "head": "The Apprendi line",
+   "text": "Under <i>Apprendi v. New Jersey</i>, any fact that raises the maximum sentence, other than a prior conviction (<i>Almendarez-Torres v. United States</i>), must be found by a jury beyond a reasonable doubt. <i>Ring v. Arizona</i> and <i>Blakely v. Washington</i> measure that maximum by the facts in the verdict alone, <i>Alleyne v. United States</i> extends the rule to mandatory minimums, and <i>Oregon v. Ice</i> lets a judge find the facts for consecutive sentences."
+  }
+ ],
+ "questions": [
+  "Must the defense ask for favorable evidence before the prosecution has a duty under <i>Brady</i> to disclose it?",
+  "May a judge, rather than a jury, find the facts that permit consecutive sentences, and may a judge find that the defendant was on probation when he committed the crime?",
+  "Was the Court right to make <i>Youngblood</i> turn on the bad faith of the police, and <i>Batson</i> on the prosecutor's discriminatory purpose, rather than on objective circumstances?"
+ ],
+ "sources": {
+  "lede": "Class 15 notes (opening; Strunk); Class 18 notes (Batson remedy); Class 19 notes (two themes behind Apprendi); Class 26 notes (sample essay 1)",
+  "covers.0": "Class 14 notes (Jencks; Rule 16 text and timing; 3500 vs. Rule 16 material); Class 15 notes (Rules 16(b), 26.2, 12.1, 12.2); Unit 4 A&B packet pp. 339-343",
+  "covers.1": "Class 14 notes (Brady; Bagley; weaknesses); Class 15 notes (Giglio; Kyles; Youngblood and Fisher; why bad faith); Unit 4 A&B packet pp. 347, 348-349, 353, 359, 373, 375",
+  "covers.2": "Class 15 notes (Klopfer; Barker; Doggett; Strunk); Class 16 notes (Speedy Trial Act; Lovasco); Class 17 notes (Strunk correction); Unit 4 A&B packet pp. 396-398, 401-402, 404, 408, 411, 413-416",
+  "covers.3": "Class 16 notes (Duncan; Baldwin; Lewis; Williams; Ballew; Khorrami; Ramos); Class 19 notes (unanimity: elements, not means); Unit 4 C&D&E packet pp. 423, 426, 428, 429-431, 436, 438, 439-441, 503; Class 16 notes (Patton; Singer); Class 17 notes (Sparf; Dougherty); Class 20 notes (Griffin); Unit 4 C&D&E packet pp. 442, 443-444, 445-447, 448-449, 566-567",
+  "covers.4": "Class 17 notes (Taylor v. Louisiana); Class 18 notes (Swain; Batson; Powers; McCollum; Purkett; weaknesses); Unit 4 C&D&E packet pp. 458-460, 463-466, 469, 473, 476, 478-479",
+  "covers.5": "Class 19 notes (Winship; Apprendi; Ring; Blakely; Booker; Ice; Almendarez-Torres; Alleyne); Class 20 notes (Erlinger problem); Unit 4 C&D&E packet pp. 493, 511, 517, 520-523, 528, 529-532, 536",
+  "questions.0": "Class 26 notes (Brady/Bagley: is a request required?); Class 15 notes (no defense request required); Unit 4 A&B packet pp. 347, 358-359",
+  "questions.1": "Class 19 notes (Oregon v. Ice); Class 20 notes (Problem 4 and Erlinger); Class 26 notes (sample true/false 4); Unit 4 C&D&E packet pp. 528, 536, 563",
+  "questions.2": "Class 26 notes (sample essay 2: Batson and Youngblood); Class 15 notes (Youngblood bad faith); Class 18 notes (Batson purposeful discrimination); Unit 4 A&B packet p. 373; Unit 4 C&D&E packet p. 469"
+ }
+}

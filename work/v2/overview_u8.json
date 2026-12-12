@@ -1,0 +1,40 @@
+{
+ "id": "u8",
+ "lede": "Unit 8 asks what an appeals court does with an error at trial. The answer turns on whether the defense objected, who bears the burden, and whether the error's effect can be measured.",
+ "covers": [
+  {
+   "head": "Plain error",
+   "text": "When the defense did not object, the appeals court reviews only for plain error: the defendant must show an error that is clear or obvious and that affected the outcome."
+  },
+  {
+   "head": "Harmless error",
+   "text": "When the defense did object, the government must show the error was harmless. For errors that are not constitutional, the note on <i>Kotteakos v. United States</i> asks whether the error substantially swayed the verdict; <i>Chapman v. California</i> requires proof beyond a reasonable doubt that a constitutional error did not contribute to it."
+  },
+  {
+   "head": "Leaving out an element",
+   "text": "<i>Neder v. United States</i> applies <i>Chapman</i> even when an element was left out of the jury instructions, and found the error harmless because Neder never contested that element."
+  },
+  {
+   "head": "Structural error",
+   "text": "A few errors, such as a defective reasonable-doubt instruction, require automatic reversal with no inquiry into their effect."
+  },
+  {
+   "head": "Appeal waivers",
+   "text": "An appeal waiver in a plea agreement cannot be enforced when enforcing it would leave a miscarriage of justice (<i>Hunter v. United States</i>)."
+  }
+ ],
+ "questions": [
+  "True or false: after <i>Neder</i>, a judge's failure to instruct the jury on an element of the offense can be harmless error?",
+  "True or false: after <i>Hunter</i>, a valid appeal waiver bars every sentencing claim except ineffective assistance of counsel and a sentence above the statutory maximum?"
+ ],
+ "sources": {
+  "lede": "Class 25 notes (sections 3-7, reference table); Unit 7-8 packet pp. 253-260",
+  "covers.0": "Class 25 notes (section 3); Class 26 notes (waiver vs. forfeiture); Unit 7-8 packet pp. 253-257",
+  "covers.1": "Class 25 notes (section 4); Unit 7-8 packet pp. 254, 258-263",
+  "covers.2": "Class 25 notes (section 6C); Unit 7-8 packet pp. 266-268",
+  "covers.3": "Class 25 notes (section 5, public trial problem); Unit 7-8 packet pp. 264-265, 269-270",
+  "covers.4": "Class 25 notes (section 8); Class 26 notes (appeal waivers and IAC); Unit 7-8 packet pp. 276-280, 288",
+  "questions.0": "Class 25 notes (section 6C); Unit 7-8 packet pp. 266-267",
+  "questions.1": "Class 25 notes (section 8B); Unit 7-8 packet pp. 277-280"
+ }
+}

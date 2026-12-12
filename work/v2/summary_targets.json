@@ -1,0 +1,731 @@
+{
+ "intro": [
+  {
+   "item": "powell",
+   "title": "<i>Powell v. Alabama</i>",
+   "kind": "Case",
+   "src": "Packet pp. 5–9 · Class 1",
+   "section": "Introduction",
+   "main_cases": [
+    "Powell v. Alabama"
+   ]
+  },
+  {
+   "item": "palko",
+   "title": "<i>Palko v. Connecticut</i>",
+   "kind": "Case",
+   "src": "Packet pp. 10–12 · Class 1",
+   "section": "Introduction",
+   "main_cases": [
+    "Palko v. Connecticut"
+   ]
+  }
+ ],
+ "u1": [
+  {
+   "item": "stack",
+   "title": "<i>Stack v. Boyle</i>",
+   "kind": "Case",
+   "src": "Packet pp. 41–42 · Class 2",
+   "section": "B. Traditional considerations",
+   "main_cases": [
+    "Stack v. Boyle"
+   ]
+  },
+  {
+   "item": "bandy",
+   "title": "<i>Bandy v. United States</i>",
+   "kind": "Case",
+   "src": "Packet p. 43 · Class 2",
+   "section": "B. Traditional considerations",
+   "main_cases": [
+    "Bandy v. United States"
+   ]
+  },
+  {
+   "item": "salerno",
+   "title": "<i>United States v. Salerno</i>",
+   "kind": "Case",
+   "src": "Packet pp. 51–57 · Class 3",
+   "section": "C. Preventive detention",
+   "main_cases": [
+    "United States v. Salerno"
+   ]
+  }
+ ],
+ "u2": [
+  {
+   "item": "batchelder",
+   "title": "<i>United States v. Batchelder</i>",
+   "kind": "Case",
+   "src": "Packet pp. 100–101 · Class 4",
+   "section": "A.1 Prosecutorial discretion: general principles",
+   "main_cases": [
+    "United States v. Batchelder"
+   ]
+  },
+  {
+   "item": "armstrong",
+   "title": "<i>United States v. Armstrong</i>",
+   "kind": "Case",
+   "src": "Packet pp. 113–116 · Class 5",
+   "section": "A.2 Selective prosecution",
+   "main_cases": [
+    "United States v. Armstrong"
+   ]
+  },
+  {
+   "item": "calandra-note",
+   "title": "A Note on <i>United States v. Calandra</i>",
+   "kind": "Commentary",
+   "src": "Packet p. 148 · Class 6",
+   "section": "B. Grand jury screening",
+   "main_cases": [
+    "United States v. Calandra"
+   ]
+  },
+  {
+   "item": "williams",
+   "title": "<i>United States v. Williams</i>",
+   "kind": "Case",
+   "src": "Packet pp. 149–153 · Class 6",
+   "section": "B. Grand jury screening",
+   "main_cases": [
+    "United States v. Williams"
+   ]
+  },
+  {
+   "item": "nova-scotia",
+   "title": "<i>Bank of Nova Scotia v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 154–157 · Class 7",
+   "section": "B. Grand jury screening",
+   "main_cases": [
+    "Bank of Nova Scotia v. United States"
+   ]
+  },
+  {
+   "item": "mechanik",
+   "title": "<i>United States v. Mechanik</i>",
+   "kind": "Case",
+   "src": "Packet pp. 158–159 · Class 7",
+   "section": "B. Grand jury screening",
+   "main_cases": [
+    "United States v. Mechanik"
+   ]
+  },
+  {
+   "item": "russell",
+   "title": "<i>Russell v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 178–180",
+   "section": "C. The charging instrument",
+   "main_cases": [
+    "Russell v. United States"
+   ]
+  },
+  {
+   "item": "resendiz",
+   "title": "<i>United States v. Resendiz-Ponce</i>",
+   "kind": "Case",
+   "src": "Packet pp. 181–183",
+   "section": "C. The charging instrument",
+   "main_cases": [
+    "United States v. Resendiz-Ponce"
+   ]
+  },
+  {
+   "item": "stirone",
+   "title": "<i>Stirone v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 184–186 · Class 8",
+   "section": "C. The charging instrument",
+   "main_cases": [
+    "Stirone v. United States"
+   ]
+  },
+  {
+   "item": "zafiro",
+   "title": "<i>Zafiro v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 195–198 · Class 9",
+   "section": "D.1 Joinder: general principles",
+   "main_cases": [
+    "Zafiro v. United States"
+   ]
+  },
+  {
+   "item": "bruton",
+   "title": "<i>Bruton v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 199–201 · Class 9",
+   "section": "D.2 Bruton issues",
+   "main_cases": [
+    "Bruton v. United States"
+   ]
+  },
+  {
+   "item": "gray",
+   "title": "<i>Gray v. Maryland</i>",
+   "kind": "Case",
+   "src": "Packet pp. 202–204 · Class 9",
+   "section": "D.2 Bruton issues",
+   "main_cases": [
+    "Gray v. Maryland"
+   ]
+  },
+  {
+   "item": "samia",
+   "title": "<i>Samia v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 205–212 · Class 10",
+   "section": "D.2 Bruton issues",
+   "main_cases": [
+    "Samia v. United States"
+   ]
+  },
+  {
+   "item": "cabrales",
+   "title": "<i>United States v. Cabrales</i>",
+   "kind": "Case",
+   "src": "Packet pp. 223–224 · Class 10",
+   "section": "E. Venue and vicinage",
+   "main_cases": [
+    "United States v. Cabrales"
+   ]
+  },
+  {
+   "item": "rodriguez-moreno",
+   "title": "<i>United States v. Rodriguez-Moreno</i>",
+   "kind": "Case",
+   "src": "Packet pp. 225–227",
+   "section": "E. Venue and vicinage",
+   "main_cases": [
+    "United States v. Rodriguez-Moreno"
+   ]
+  },
+  {
+   "item": "abouammo",
+   "title": "<i>Abouammo v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 228–234",
+   "section": "E. Venue and vicinage",
+   "main_cases": [
+    "Abouammo v. United States"
+   ]
+  }
+ ],
+ "u3": [
+  {
+   "item": "betts",
+   "title": "<i>Betts v. Brady</i>",
+   "kind": "Case",
+   "src": "Packet pp. 263–265 · Class 12",
+   "section": "A. The right to appointed counsel",
+   "main_cases": [
+    "Betts v. Brady"
+   ]
+  },
+  {
+   "item": "gideon",
+   "title": "<i>Gideon v. Wainwright</i>",
+   "kind": "Case",
+   "src": "Packet pp. 266–267 · Class 12",
+   "section": "A. The right to appointed counsel",
+   "main_cases": [
+    "Gideon v. Wainwright"
+   ]
+  },
+  {
+   "item": "douglas",
+   "title": "<i>Douglas v. California</i>",
+   "kind": "Case",
+   "src": "Packet pp. 268–269",
+   "section": "A. The right to appointed counsel",
+   "main_cases": [
+    "Douglas v. California"
+   ]
+  },
+  {
+   "item": "scott",
+   "title": "<i>Scott v. Illinois</i>",
+   "kind": "Case",
+   "src": "Packet pp. 270–271 · Class 13",
+   "section": "A. The right to appointed counsel",
+   "main_cases": [
+    "Scott v. Illinois"
+   ]
+  },
+  {
+   "item": "faretta",
+   "title": "<i>Faretta v. California</i>",
+   "kind": "Case",
+   "src": "Packet pp. 282–283 · Class 13",
+   "section": "B. The right to self-representation",
+   "main_cases": [
+    "Faretta v. California"
+   ]
+  },
+  {
+   "item": "strickland",
+   "title": "<i>Strickland v. Washington</i>",
+   "kind": "Case",
+   "src": "Packet pp. 289–295",
+   "section": "C. The right to effective assistance of counsel",
+   "main_cases": [
+    "Strickland v. Washington"
+   ]
+  },
+  {
+   "item": "hinton",
+   "title": "<i>Hinton v. Alabama</i>",
+   "kind": "Case",
+   "src": "Packet pp. 297–300",
+   "section": "C. The right to effective assistance of counsel",
+   "main_cases": [
+    "Hinton v. Alabama"
+   ]
+  },
+  {
+   "item": "muniz",
+   "title": "<i>Muniz v. Smith</i>",
+   "kind": "Case",
+   "src": "Packet pp. 301–302",
+   "section": "C. The right to effective assistance of counsel",
+   "main_cases": [
+    "Muniz v. Smith"
+   ]
+  },
+  {
+   "item": "mccoy",
+   "title": "<i>McCoy v. Louisiana</i>",
+   "kind": "Case",
+   "src": "Packet pp. 311–313, 334",
+   "section": "D. Client control",
+   "main_cases": [
+    "McCoy v. Louisiana"
+   ]
+  }
+ ],
+ "u4": [
+  {
+   "item": "jencks",
+   "title": "<i>Jencks v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 341–343 · Class 14",
+   "section": "A.1 Statutory discovery for the defense",
+   "main_cases": [
+    "Jencks v. United States"
+   ]
+  },
+  {
+   "item": "brady",
+   "title": "<i>Brady v. Maryland</i>",
+   "kind": "Case",
+   "src": "Packet pp. 346–347 · Classes 14, 15",
+   "section": "A.2 Brady and missing evidence",
+   "main_cases": [
+    "Brady v. Maryland"
+   ]
+  },
+  {
+   "item": "giglio",
+   "title": "<i>Giglio v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 348–350 · Class 15",
+   "section": "A.2 Brady and missing evidence",
+   "main_cases": [
+    "Giglio v. United States"
+   ]
+  },
+  {
+   "item": "bagley",
+   "title": "<i>United States v. Bagley</i>",
+   "kind": "Case",
+   "src": "Packet pp. 351–356 · Classes 14, 15",
+   "section": "A.2 Brady and missing evidence",
+   "main_cases": [
+    "United States v. Bagley"
+   ]
+  },
+  {
+   "item": "kyles",
+   "title": "<i>Kyles v. Whitley</i> (excerpt)",
+   "kind": "Case",
+   "src": "Packet pp. 357–359 · Class 15",
+   "section": "A.2 Brady and missing evidence",
+   "main_cases": [
+    "Kyles v. Whitley (excerpt)"
+   ]
+  },
+  {
+   "item": "youngblood",
+   "title": "<i>Arizona v. Youngblood</i>",
+   "kind": "Case",
+   "src": "Packet pp. 372–374 · Classes 15, 26",
+   "section": "A.2 Brady and missing evidence",
+   "main_cases": [
+    "Arizona v. Youngblood"
+   ]
+  },
+  {
+   "item": "klopfer",
+   "title": "<i>Klopfer v. North Carolina</i>",
+   "kind": "Case",
+   "src": "Packet pp. 396–398, 412 · Class 15",
+   "section": "B. The right to a speedy disposition",
+   "main_cases": [
+    "Klopfer v. North Carolina"
+   ]
+  },
+  {
+   "item": "barker",
+   "title": "<i>Barker v. Wingo</i>",
+   "kind": "Case",
+   "src": "Packet pp. 399–403 · Classes 15, 16",
+   "section": "B. The right to a speedy disposition",
+   "main_cases": [
+    "Barker v. Wingo"
+   ]
+  },
+  {
+   "item": "baldwin",
+   "title": "<i>Baldwin v. New York</i>",
+   "kind": "Case",
+   "src": "Packet pp. 426–427 · Class 16",
+   "section": "C.1 Right to jury trial",
+   "main_cases": [
+    "Baldwin v. New York"
+   ]
+  },
+  {
+   "item": "blanton-lewis-note",
+   "title": "A Note on <i>Blanton</i> and <i>Lewis</i>",
+   "kind": "Commentary",
+   "src": "Packet p. 428 · Class 16",
+   "section": "C.1 Right to jury trial",
+   "main_cases": [
+    "Lewis v. United States"
+   ]
+  },
+  {
+   "item": "ramos",
+   "title": "<i>Ramos v. Louisiana</i>",
+   "kind": "Case",
+   "src": "Packet pp. 429–433 · Classes 16 and 25",
+   "section": "C.1 Right to jury trial",
+   "main_cases": [
+    "Ramos v. Louisiana"
+   ]
+  },
+  {
+   "item": "singer",
+   "title": "<i>Singer v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 443–444 · Class 16",
+   "section": "C.1 Right to jury trial",
+   "main_cases": [
+    "Singer v. United States"
+   ]
+  },
+  {
+   "item": "swain",
+   "title": "<i>Swain v. Alabama</i>",
+   "kind": "Case",
+   "src": "Packet pp. 463–466 · Class 18",
+   "section": "C.3 Voir dire",
+   "main_cases": [
+    "Swain v. Alabama"
+   ]
+  },
+  {
+   "item": "batson",
+   "title": "<i>Batson v. Kentucky</i>",
+   "kind": "Case",
+   "src": "Packet pp. 467–471, 549, 552 · Class 18",
+   "section": "C.3 Voir dire",
+   "main_cases": [
+    "Batson v. Kentucky"
+   ]
+  },
+  {
+   "item": "mcmillan-at-note",
+   "title": "A Note on <i>McMillan</i> and <i>Almendarez-Torres</i>",
+   "kind": "Commentary",
+   "src": "Packet pp. 504–505 · Class 19",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Almendarez-Torres v. United States"
+   ]
+  },
+  {
+   "item": "apprendi",
+   "title": "<i>Apprendi v. New Jersey</i>",
+   "kind": "Case",
+   "src": "Packet pp. 508–514 · Class 19",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Apprendi v. New Jersey"
+   ]
+  },
+  {
+   "item": "ring-note",
+   "title": "A Note on <i>Ring v. Arizona</i>",
+   "kind": "Commentary",
+   "src": "Packet pp. 516–519 · Class 19",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Ring v. Arizona"
+   ]
+  },
+  {
+   "item": "blakely",
+   "title": "<i>Blakely v. Washington</i>",
+   "kind": "Case",
+   "src": "Packet pp. 520–522 · Classes 19 and 20",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Blakely v. Washington"
+   ]
+  },
+  {
+   "item": "ice-su-note",
+   "title": "A Note on <i>Ice</i> and <i>Southern Union</i>",
+   "kind": "Commentary",
+   "src": "Packet p. 528 · Classes 19 and 26",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Oregon v. Ice"
+   ]
+  },
+  {
+   "item": "alleyne",
+   "title": "<i>Alleyne v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 529–532, 557 · Classes 19 and 20",
+   "section": "C.5 The Apprendi revolution",
+   "main_cases": [
+    "Alleyne v. United States"
+   ]
+  }
+ ],
+ "u5": [
+  {
+   "item": "booker-remedy-note",
+   "title": "A Note on the <i>Booker</i> Remedial Opinion",
+   "kind": "Commentary",
+   "src": "Packet pp. 9–10 · Classes 19, 21",
+   "section": "B. Guideline sentencing",
+   "main_cases": [
+    "United States v. Booker"
+   ]
+  },
+  {
+   "item": "harmelin",
+   "title": "<i>Harmelin v. Michigan</i>",
+   "kind": "Case",
+   "src": "Packet pp. 59–68 · Class 21",
+   "section": "E. Cruel and unusual punishment",
+   "main_cases": [
+    "Harmelin v. Michigan"
+   ]
+  }
+ ],
+ "u6": [
+  {
+   "item": "alford",
+   "title": "<i>North Carolina v. Alford</i>",
+   "kind": "Case",
+   "src": "Packet §A, pp. 103–104 · Class 21",
+   "section": "A. Background",
+   "main_cases": [
+    "North Carolina v. Alford"
+   ]
+  },
+  {
+   "item": "jackson-brady",
+   "title": "A Note on <i>Jackson</i> and <i>Brady</i>",
+   "kind": "Commentary",
+   "src": "Packet §B, pp. 112–115 · Class 22",
+   "section": "B. Constitutional considerations",
+   "main_cases": [
+    "United States v. Jackson"
+   ]
+  },
+  {
+   "item": "pearce",
+   "title": "<i>North Carolina v. Pearce</i>",
+   "kind": "Case",
+   "src": "Packet §B, pp. 116–118 · Class 22",
+   "section": "B. Constitutional considerations",
+   "main_cases": [
+    "North Carolina v. Pearce"
+   ]
+  },
+  {
+   "item": "bordenkircher",
+   "title": "<i>Bordenkircher v. Hayes</i>",
+   "kind": "Case",
+   "src": "Packet §B, pp. 120–122 · Class 22",
+   "section": "B. Constitutional considerations",
+   "main_cases": [
+    "Bordenkircher v. Hayes"
+   ]
+  },
+  {
+   "item": "santobello",
+   "title": "<i>Santobello v. New York</i>",
+   "kind": "Case",
+   "src": "Packet §C, pp. 126–127 · Class 24",
+   "section": "C. Broken promises",
+   "main_cases": [
+    "Santobello v. New York"
+   ]
+  },
+  {
+   "item": "ruiz",
+   "title": "<i>United States v. Ruiz</i>",
+   "kind": "Case",
+   "src": "Packet §D, pp. 130–131 · Class 24",
+   "section": "D. Plea bargaining and Brady",
+   "main_cases": [
+    "United States v. Ruiz"
+   ]
+  },
+  {
+   "item": "padilla",
+   "title": "A Note on <i>Padilla v. Kentucky</i>",
+   "kind": "Commentary",
+   "src": "Packet §E, pp. 134–135 · Class 24",
+   "section": "E. Plea bargaining and ineffective assistance",
+   "main_cases": [
+    "Padilla v. Kentucky"
+   ]
+  },
+  {
+   "item": "frye",
+   "title": "<i>Missouri v. Frye</i>",
+   "kind": "Case",
+   "src": "Packet §E, pp. 136–138 · Class 24",
+   "section": "E. Plea bargaining and ineffective assistance",
+   "main_cases": [
+    "Missouri v. Frye"
+   ]
+  }
+ ],
+ "u7": [
+  {
+   "item": "somerville",
+   "title": "<i>Illinois v. Somerville</i>",
+   "kind": "Case",
+   "src": "Packet pp. 188–190 · Class 23",
+   "section": "A. Reprosecution after a mistrial",
+   "main_cases": [
+    "Illinois v. Somerville"
+   ]
+  },
+  {
+   "item": "washington",
+   "title": "<i>Arizona v. Washington</i>",
+   "kind": "Case",
+   "src": "Packet pp. 191–193 · Class 23",
+   "section": "A. Reprosecution after a mistrial",
+   "main_cases": [
+    "Arizona v. Washington"
+   ]
+  },
+  {
+   "item": "allen",
+   "title": "<i>Allen v. United States</i>",
+   "kind": "Case",
+   "src": "Packet p. 194 · Class 23",
+   "section": "A. Reprosecution after a mistrial",
+   "main_cases": [
+    "Allen v. United States"
+   ]
+  },
+  {
+   "item": "kennedy",
+   "title": "<i>Oregon v. Kennedy</i>",
+   "kind": "Case",
+   "src": "Packet pp. 195–197 · Classes 23, 26",
+   "section": "A. Reprosecution after a mistrial",
+   "main_cases": [
+    "Oregon v. Kennedy"
+   ]
+  },
+  {
+   "item": "fong-foo",
+   "title": "<i>Fong Foo v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 199–201 · Class 23",
+   "section": "B. Reprosecution after an acquittal",
+   "main_cases": [
+    "Fong Foo v. United States"
+   ]
+  },
+  {
+   "item": "wilson-note",
+   "title": "A Note on <i>United States v. Wilson</i>",
+   "kind": "Commentary",
+   "src": "Packet p. 203 · Classes 23, 25",
+   "section": "B. Reprosecution after an acquittal",
+   "main_cases": [
+    "United States v. Wilson"
+   ]
+  },
+  {
+   "item": "ball-burks-lockhart",
+   "title": "A Note on <i>Ball</i>, <i>Burks</i> and <i>Lockhart</i>",
+   "kind": "Commentary",
+   "src": "Packet pp. 208–209 · Class 23",
+   "section": "C. Reprosecution after a reversal of a conviction",
+   "main_cases": [
+    "United States v. Ball",
+    "Burks v. United States"
+   ]
+  }
+ ],
+ "u8": [
+  {
+   "item": "kotteakos-note",
+   "title": "A Note on <i>Kotteakos v. United States</i>",
+   "kind": "Commentary",
+   "src": "Packet p. 258 · Class 25",
+   "section": "Appeals",
+   "main_cases": [
+    "Kotteakos v. United States"
+   ]
+  },
+  {
+   "item": "chapman",
+   "title": "<i>Chapman v. California</i>",
+   "kind": "Case",
+   "src": "Packet pp. 259–260 · Class 25",
+   "section": "Appeals",
+   "main_cases": [
+    "Chapman v. California"
+   ]
+  },
+  {
+   "item": "neder",
+   "title": "<i>Neder v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 266–268 · Class 25",
+   "section": "Appeals",
+   "main_cases": [
+    "Neder v. United States"
+   ]
+  },
+  {
+   "item": "hunter-2026",
+   "title": "<i>Hunter v. United States</i>",
+   "kind": "Case",
+   "src": "Packet pp. 276–287 · Classes 25, 26",
+   "section": "Appeals",
+   "main_cases": [
+    "Hunter v. United States"
+   ]
+  }
+ ]
+}

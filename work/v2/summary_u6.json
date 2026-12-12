@@ -1,0 +1,34 @@
+{
+ "alford": {
+  "summary": "Alford, charged with first-degree murder, a crime punishable by death, pleaded guilty to second-degree murder and got 30 years while testifying that he was innocent. The Court held that a judge may accept a guilty plea from a defendant who denies guilt if the plea is voluntary and intelligent and the record shows strong evidence of guilt. The professor stressed that such a plea is still a conviction.",
+  "source": "Unit 6 packet pp. 103-104; Class 21 notes (Alford pleas)"
+ },
+ "jackson-brady": {
+  "summary": "A federal kidnapping statute allowed death only on a jury's recommendation, so defendants who pleaded guilty or gave up a jury faced at most life. The note explains that <i>United States v. Jackson</i> struck the death provision because it needlessly penalized the right to a jury trial. The professor said this threatened plea bargaining (trading a guilty plea for leniency), but the Court soon upheld pleas entered to avoid death.",
+  "source": "Unit 6 packet pp. 112-115; Class 22 notes (Jackson, Brady)"
+ },
+ "pearce": {
+  "summary": "Pearce had his conviction overturned, was convicted again at a retrial, and received a sentence that, counting time served, was longer than his first. The Court held that due process forbids punishing a defendant for successfully attacking a conviction. A harsher sentence after retrial must rest on stated reasons about the defendant's conduct after the first sentencing; the professor called the first sentence a ceiling.",
+  "source": "Unit 6 packet pp. 116-118; Class 22 notes (Pearce)"
+ },
+ "bordenkircher": {
+  "summary": "Hayes was charged with passing an $88.30 forged check. The prosecutor offered to recommend five years for a guilty plea and threatened otherwise to add a habitual-offender charge (a repeat-offender charge) carrying mandatory life; Hayes went to trial and got life. The Court found no due process violation because Hayes was free to accept or reject the offer, and the professor said the case effectively shielded plea bargaining from constitutional challenge.",
+  "source": "Unit 6 packet pp. 120-122; Class 22 notes (Bordenkircher, significance)"
+ },
+ "santobello": {
+  "summary": "Santobello pleaded guilty to a lesser gambling charge on the prosecutor's promise to make no sentencing recommendation, but a new prosecutor sought the one-year maximum, and the judge imposed it. The Court held that a promise that induced a plea must be kept, even if broken by mistake and even if the judge was not influenced. The state court decides whether to enforce the promise or allow withdrawal of the plea.",
+  "source": "Unit 6 packet pp. 126-127; Class 24 notes (Broken promises, Santobello)"
+ },
+ "ruiz": {
+  "summary": "Ruiz refused a \"fast track\" plea offer that required her to give up impeachment information (evidence undercutting government witnesses' credibility), then pleaded guilty without a deal. The Court held that the Constitution does not require disclosing impeachment information before a guilty plea, because it bears on trial fairness, not on whether a plea is voluntary. The professor stressed that <i>Ruiz</i> left open whether evidence of factual innocence must be disclosed.",
+  "source": "Unit 6 packet pp. 130-131; Class 24 notes (Ruiz); Class 26 notes (sample true/false 3; waiving Brady rights)"
+ },
+ "padilla": {
+  "summary": "Padilla, a lawful permanent resident for over 40 years, pleaded guilty to drug charges after his lawyer wrongly told him the plea would not lead to deportation. The packet's note explains that the Court found this advice constitutionally deficient under the Sixth Amendment right to effective counsel. When the deportation consequence is clear, counsel must give correct advice; when it is unclear, counsel need only warn of a risk.",
+  "source": "Unit 6 packet pp. 134-135; Class 24 notes (Padilla)"
+ },
+ "frye": {
+  "summary": "Frye's lawyer never told him about written plea offers, including a misdemeanor with a 90-day recommendation, and they expired; Frye then pleaded guilty to the felony and got three years. The Court held that failing to pass on a formal plea offer is ineffective assistance (lawyering so poor that it violates the right to counsel). Frye must also show a reasonable probability that he would have accepted and the deal would have stood.",
+  "source": "Unit 6 packet pp. 136-138; Class 24 notes (Frye)"
+ }
+}

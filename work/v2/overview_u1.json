@@ -1,0 +1,32 @@
+{
+ "id": "u1",
+ "lede": "Unit 1 covers the bail decision: whether a defendant is released before trial, and on what terms. The class contrasted <i>Stack v. Boyle</i>'s rule that bail only assures return to court with <i>United States v. Salerno</i>'s approval of detaining dangerous defendants, and kept asking how wealth affects release.",
+ "covers": [
+  {
+   "head": "Bail's purpose",
+   "text": "<i>Stack</i> (1951) held that bail set higher than needed to assure the defendant's presence at trial is excessive under the Eighth Amendment. Bail must be set on each defendant's own circumstances."
+  },
+  {
+   "head": "Wealth",
+   "text": "In <i>Bandy v. United States</i> (1960), Justice Douglas asked whether a poor person can be kept in jail when a rich one would go free. He suggested that family ties and long residence can deter flight as well as the threat of losing money."
+  },
+  {
+   "head": "Preventive detention",
+   "text": "<i>Salerno</i> (1987) upheld detention before trial because of dangerousness, which the government must prove at a hearing by clear and convincing evidence. The Court called it regulation rather than punishment, and called <i>Stack</i>'s language limiting bail to flight \"far too slender a reed.\" About 76 percent of federal defendants are now detained."
+  }
+ ],
+ "questions": [
+  "True or false: to detain a defendant as dangerous under the Bail Reform Act, the government need only prove by a preponderance of the evidence (more likely than not) that no release conditions will protect the community?",
+  "True or false: <i>Salerno</i> held that the Excessive Bail Clause allows the government to consider only the risk of flight in deciding whether to release a defendant?",
+  "Was <i>Salerno</i> right to allow detention before trial based on predicted dangerousness, or was Justice Marshall right that it undermines the presumption of innocence?"
+ ],
+ "sources": {
+  "lede": "Class 2 and 3 notes; Unit 1 packet pp. 41, 43-57",
+  "covers.0": "Class 2 notes; Unit 1 packet pp. 41-43",
+  "covers.1": "Class 2 notes; Unit 1 packet pp. 41-43",
+  "covers.2": "Class 3 notes; Unit 1 packet pp. 51-55; Unit 1 packet pp. 58-68, 72",
+  "questions.0": "Class 3 notes; Unit 1 packet pp. 51, 53",
+  "questions.1": "Class 3 notes; Unit 1 packet pp. 54-55",
+  "questions.2": "Class 3 notes; Unit 1 packet pp. 51-57"
+ }
+}

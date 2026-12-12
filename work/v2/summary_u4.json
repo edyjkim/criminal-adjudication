@@ -1,0 +1,82 @@
+{
+ "jencks": {
+  "summary": "Jencks was prosecuted for falsely swearing that he was not a Communist, and the judge refused to order the government to produce its two paid informant witnesses' FBI reports. The Court held that the defense may inspect a witness's earlier reports about the events in his testimony without first showing that they conflict with it. The professor stressed the angry public reaction, which led Congress to pass the Jencks Act.",
+  "source": "Unit 4 A&B packet pp. 341-343; Class 14 notes (Jencks; Jencks Act)"
+ },
+ "brady": {
+  "summary": "The prosecution withheld a statement in which Brady's companion, Boblit, admitted doing the actual killing in their robbery-murder. The Court held that suppressing evidence favorable to the accused violates due process when the evidence is material to guilt or punishment, whatever the prosecutor's good or bad faith. The professor said the words \"upon request\" are dicta (remarks not needed to decide the case), so the defense need not ask.",
+  "source": "Unit 4 A&B packet pp. 346-347; Class 14 notes (Brady); Class 15 notes (no defense request required); Class 26 notes (Brady/Bagley: is a request required?)"
+ },
+ "giglio": {
+  "summary": "The only witness linking Giglio to the forgery testified that no one had told him he would not be prosecuted, but an earlier prosecutor had promised exactly that. The Court held that this promise was impeachment evidence (evidence that undercuts a witness's credibility), and that one prosecutor's promise is charged to the whole office, so a new trial was required. The professor treats such evidence as a subset of <i>Brady</i> material.",
+  "source": "Unit 4 A&B packet pp. 348-350; Class 15 notes (Giglio and false testimony)"
+ },
+ "bagley": {
+  "summary": "Bagley asked for any deals with witnesses, but the government withheld contracts offering its two main witnesses payment. The Court held that evidence is material only if there is a reasonable probability, one sufficient to undermine confidence in the outcome, that disclosure would have changed the result. The professor stressed the difficulty this creates: before trial, the prosecutor must predict whether the evidence would change the verdict.",
+  "source": "Unit 4 A&B packet pp. 351-356; Class 14 notes (Bagley; weaknesses of Brady and Bagley); Class 15 notes"
+ },
+ "kyles": {
+  "summary": "The packet's excerpt restates the materiality test from <i>Bagley</i>. The defendant need not show that the withheld evidence would more likely than not have produced an acquittal, and withheld items are judged together, not one by one. The Court also held that the prosecutor must learn of favorable evidence known to others acting for the government, including the police, and is responsible for failing to disclose it.",
+  "source": "Unit 4 A&B packet pp. 357-359; Class 15 notes (Kyles: duty to learn of evidence known to the police)"
+ },
+ "youngblood": {
+  "summary": "Police failed to refrigerate a boy's clothing, so semen stains could not be tested in ways that might have cleared Youngblood, who was convicted of sexually assaulting him. The Court held that failing to preserve potentially useful evidence violates due process only if the defendant shows police bad faith; negligence is not enough. The professor linked this demanding test to the remedy: a new trial cannot restore lost evidence.",
+  "source": "Unit 4 A&B packet pp. 372-374; Class 15 notes (Youngblood; why bad faith); Class 26 notes (sample essay 2)"
+ },
+ "klopfer": {
+  "summary": "Klopfer, a Duke professor, was charged with trespass for refusing to leave a restaurant. After the jury could not agree, the prosecutor shelved the charge but kept the power to revive it at any time. The Court held that the Sixth Amendment right to a speedy trial applies to the states, so a state cannot postpone a prosecution indefinitely without a reason over the defendant's objection.",
+  "source": "Unit 4 A&B packet pp. 396-398, 412; Class 15 notes (Klopfer)"
+ },
+ "barker": {
+  "summary": "Kentucky postponed Barker's murder trial 16 times over five years while it tried his accomplice six times to secure his testimony. The Court rejected a fixed deadline and instead balanced four factors: the length of the delay, the reason for it, whether the defendant asserted the right, and prejudice (harm) to him. Barker lost because he suffered little prejudice and did not want a speedy trial.",
+  "source": "Unit 4 A&B packet pp. 399-403; Class 15 notes (Barker; why Barker lost; criticism of balancing)"
+ },
+ "baldwin": {
+  "summary": "Baldwin was tried without a jury in New York City for \"jostling,\" a misdemeanor (a lesser crime) punishable by up to one year, and received the maximum sentence. The Court held that a jury is required for any offense punishable by more than six months in prison. The professor stressed that the test looks to the maximum sentence the law authorizes, not the sentence actually imposed.",
+  "source": "Unit 4 C&D&E packet pp. 426-427; Class 16 notes (Baldwin); Class 26 notes (authorized vs. actual imprisonment)"
+ },
+ "blanton-lewis-note": {
+  "summary": "The note reports that in <i>Lewis v. United States</i> the defendant faced several petty offenses (offenses punishable by six months or less) in one prosecution, with a combined possible sentence over six months. The Court held that he had no right to a jury, because joining the charges does not change the legislature's judgment of how serious each offense is. A sample exam question in Class 26 tested this rule.",
+  "source": "Unit 4 C&D&E packet p. 428; Class 16 notes (Lewis); Class 26 notes (sample true/false 2)"
+ },
+ "ramos": {
+  "summary": "A Louisiana jury convicted Ramos by a vote of 10 to 2, and he was sentenced to life without parole. The Court held that the Sixth Amendment requires a unanimous verdict to convict of a serious offense in state trials as well as federal ones. The Court stressed the racist origins of Louisiana's and Oregon's rules, while the dissent stressed the states' reliance on the earlier precedent.",
+  "source": "Unit 4 C&D&E packet pp. 429-433; Class 16 notes (Ramos); Class 25 notes (non-unanimous juries); Class 26 notes (sample true/false 8)"
+ },
+ "singer": {
+  "summary": "Singer, charged with mail fraud, offered to waive (give up) a jury to shorten his trial, but the government refused to consent. The Court upheld the federal rule requiring the court's approval and the government's consent, because a defendant's only constitutional right is to an impartial jury trial. The professor contrasted New York, which needs no prosecutor's approval.",
+  "source": "Unit 4 C&D&E packet pp. 443-444; Class 16 notes (Patton; Singer; Rule 23(a))"
+ },
+ "swain": {
+  "summary": "The prosecutor used peremptory challenges (strikes made without a stated reason) to remove all six Black people available for Swain's jury in Alabama. The Court held that purposeful discrimination required proof that the prosecutor struck Black jurors case after case, not just in one trial. The professor called this burden virtually impossible to meet.",
+  "source": "Unit 4 C&D&E packet pp. 463-466; Class 18 notes (Swain; weakness of Swain)"
+ },
+ "batson": {
+  "summary": "The prosecutor used peremptory challenges (strikes made without a stated reason) to remove all four Black people on the panel at Batson's burglary trial. Overruling <i>Swain</i>'s demand for a pattern across cases, the Court let a defendant prove discrimination from his own trial in three steps. The defendant raises an inference, the prosecutor gives a race-neutral reason, and the judge decides whether discrimination was proved.",
+  "source": "Unit 4 C&D&E packet pp. 467-471, 549, 552; Class 18 notes (Batson: holding and three-step framework)"
+ },
+ "mcmillan-at-note": {
+  "summary": "The note reports that Almendarez-Torres illegally reentered the United States after a deportation that followed an aggravated-felony conviction, which raised his maximum sentence from two years to 20. By 5 to 4, the Court held that the prior conviction was a sentencing factor for the judge, not an element of the crime that the indictment (the formal written charge) had to allege. The dissent foreshadowed <i>Apprendi</i>.",
+  "source": "Unit 4 C&D&E packet pp. 504-505; Class 19 notes (prior-conviction exception)"
+ },
+ "apprendi": {
+  "summary": "Apprendi pleaded guilty to a firearm offense punishable by 5 to 10 years, but a judge found by a preponderance of the evidence (more likely than not) that he acted to intimidate because of race, and imposed 12 years. The Court held that, other than a prior conviction, any fact that raises the penalty beyond the statutory maximum must be found by a jury beyond a reasonable doubt.",
+  "source": "Unit 4 C&D&E packet pp. 508-514; Class 19 notes (Apprendi)"
+ },
+ "ring-note": {
+  "summary": "The note describes Arizona's death-penalty law: after a jury convicted Ring of murder during an armed robbery, a judge alone found the aggravating factors (facts making the crime worse) needed for a death sentence. The Court held that this violated the Sixth Amendment, because the jury's verdict alone allowed at most life imprisonment. The professor said <i>Ring</i> changed the test: what could the defendant receive on the jury's verdict alone?",
+  "source": "Unit 4 C&D&E packet pp. 516-519; Class 19 notes (Ring: the test changes)"
+ },
+ "blakely": {
+  "summary": "The facts Blakely admitted in pleading guilty to kidnapping his estranged wife allowed at most 53 months under Washington's guidelines, but the judge found \"deliberate cruelty\" and imposed 90 months. The Court held that the relevant maximum is the most a judge may impose on the facts found by the jury or admitted by the defendant. The professor called this the real earthquake for mandatory sentencing guidelines.",
+  "source": "Unit 4 C&D&E packet pp. 520-522; Class 19 notes (Blakely); Class 20 notes"
+ },
+ "ice-su-note": {
+  "summary": "The note reports that Oregon let a judge impose consecutive sentences (served one after another) only after finding certain facts, such as harm to a different victim. In <i>Oregon v. Ice</i> the Court held that a jury need not find those facts, citing historical practice and respect for state sovereignty. A sample exam question in Class 26 tested this limit on <i>Apprendi</i>.",
+  "source": "Unit 4 C&D&E packet p. 528; Class 19 notes (Oregon v. Ice); Class 26 notes (sample true/false 4)"
+ },
+ "alleyne": {
+  "summary": "The jury found Alleyne used or carried a gun in a robbery, which required at least five years, but the judge found that he brandished it and applied a seven-year mandatory minimum (lowest allowed sentence). The Court held that any fact that raises a mandatory minimum must be found by a jury beyond a reasonable doubt. Facts that only guide a judge's choice within the authorized range need no jury.",
+  "source": "Unit 4 C&D&E packet pp. 529-532, 557; Class 19 notes (Alleyne); Class 20 notes (Fatico hearings and p. 557)"
+ }
+}

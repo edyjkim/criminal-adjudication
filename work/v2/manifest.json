@@ -1,0 +1,5144 @@
+{
+ "units": [
+  {
+   "id": "intro",
+   "num": "Introduction",
+   "title": "Incorporation",
+   "sections": [
+    {
+     "heading": "Introduction",
+     "items": [
+      {
+       "key": "first-revolution",
+       "unit": "intro",
+       "kind": "Commentary",
+       "title": "A Note on the \"First Criminal Procedure Revolution\"",
+       "meta": "Professor's note",
+       "src": "Packet p. 4",
+       "skim": false,
+       "section": "Introduction"
+      },
+      {
+       "key": "powell",
+       "unit": "intro",
+       "kind": "Case",
+       "title": "<i>Powell v. Alabama</i>",
+       "meta": "U.S. · 1932",
+       "src": "Packet pp. 5–9 · Class 1",
+       "skim": false,
+       "section": "Introduction"
+      },
+      {
+       "key": "palko",
+       "unit": "intro",
+       "kind": "Case",
+       "title": "<i>Palko v. Connecticut</i>",
+       "meta": "U.S. · 1937",
+       "src": "Packet pp. 10–12 · Class 1",
+       "skim": false,
+       "section": "Introduction"
+      },
+      {
+       "key": "timbs",
+       "unit": "intro",
+       "kind": "Case",
+       "title": "<i>Timbs v. Indiana</i>",
+       "meta": "U.S. · 2019",
+       "src": "Packet pp. 13–19",
+       "skim": false,
+       "section": "Introduction"
+      },
+      {
+       "key": "vladeck-slaughterhouse",
+       "unit": "intro",
+       "kind": "Commentary",
+       "title": "Vladeck, <i>The Slaughterhouse Cases</i>",
+       "meta": "Essay · 2023",
+       "src": "Packet pp. 20–25",
+       "skim": false,
+       "section": "Introduction"
+      }
+     ],
+     "cards": [
+      {
+       "key": "powell",
+       "name": "Powell v. Alabama",
+       "item": "powell"
+      },
+      {
+       "key": "palko",
+       "name": "Palko v. Connecticut",
+       "item": "palko"
+      },
+      {
+       "key": "timbs",
+       "name": "Timbs v. Indiana",
+       "item": "timbs"
+      },
+      {
+       "key": "slaughterhouse-cases",
+       "name": "Slaughterhouse Cases",
+       "item": null,
+       "via": "vladeck-slaughterhouse"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-1",
+     "unit": "intro",
+     "kind": "Lecture",
+     "title": "Class 1: Incorporation",
+     "meta": "Sept 9, 2026",
+     "src": "Class notes 260909",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [],
+   "held": [
+    {
+     "key": "const-provisions",
+     "unit": "intro",
+     "kind": "Rule or document",
+     "title": "Constitutional provisions",
+     "meta": "U.S. Const.",
+     "src": "Packet p. 2"
+    },
+    {
+     "key": "incorp-approaches",
+     "unit": "intro",
+     "kind": "Commentary",
+     "title": "Three approaches to incorporation",
+     "meta": "Professor's outline",
+     "src": "Packet pp. 26–28 · Class 1"
+    },
+    {
+     "key": "intro-charts",
+     "unit": "intro",
+     "kind": "Commentary",
+     "title": "Court composition, crime rates and politics",
+     "meta": "Charts and tables",
+     "src": "Packet pp. 3, 29–33 · Class 1"
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "num": "Unit 1",
+   "title": "Bail and preventive detention",
+   "sections": [
+    {
+     "heading": "A. Initial appearance",
+     "items": [
+      {
+       "key": "mclaughlin",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>County of Riverside v. McLaughlin</i>",
+       "meta": "U.S. · 1991",
+       "src": "Packet pp. 36–40 · Class 2",
+       "skim": false,
+       "section": "A. Initial appearance"
+      }
+     ],
+     "cards": [
+      {
+       "key": "mclaughlin",
+       "name": "County of Riverside v. McLaughlin",
+       "item": "mclaughlin"
+      }
+     ]
+    },
+    {
+     "heading": "B. Traditional considerations",
+     "items": [
+      {
+       "key": "stack",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>Stack v. Boyle</i>",
+       "meta": "U.S. · 1951",
+       "src": "Packet pp. 41–42 · Class 2",
+       "skim": false,
+       "section": "B. Traditional considerations"
+      },
+      {
+       "key": "bandy",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>Bandy v. United States</i>",
+       "meta": "U.S. (Douglas, J., in chambers) · 1960",
+       "src": "Packet p. 43 · Class 2",
+       "skim": false,
+       "section": "B. Traditional considerations"
+      },
+      {
+       "key": "odonnell",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>ODonnell v. Harris County</i>",
+       "meta": "5th Cir. · 2018",
+       "src": "Packet pp. 44–46 · Class 2",
+       "skim": false,
+       "section": "B. Traditional considerations"
+      },
+      {
+       "key": "boustani",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>United States v. Boustani</i>",
+       "meta": "2d Cir. · 2019",
+       "src": "Packet pp. 47–50 · Class 2",
+       "skim": false,
+       "section": "B. Traditional considerations"
+      }
+     ],
+     "cards": [
+      {
+       "key": "stack",
+       "name": "Stack v. Boyle",
+       "item": "stack"
+      },
+      {
+       "key": "bandy",
+       "name": "Bandy v. United States",
+       "item": "bandy"
+      },
+      {
+       "key": "odonnell",
+       "name": "ODonnell v. Harris County",
+       "item": "odonnell"
+      },
+      {
+       "key": "boustani",
+       "name": "United States v. Boustani",
+       "item": "boustani"
+      }
+     ]
+    },
+    {
+     "heading": "C. Preventive detention",
+     "items": [
+      {
+       "key": "salerno",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>United States v. Salerno</i>",
+       "meta": "U.S. · 1987",
+       "src": "Packet pp. 51–57 · Class 3",
+       "skim": false,
+       "section": "C. Preventive detention"
+      },
+      {
+       "key": "watkins",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>United States v. Watkins</i>",
+       "meta": "2d Cir. · 2019",
+       "src": "Packet pp. 58–67",
+       "skim": false,
+       "section": "C. Preventive detention"
+      },
+      {
+       "key": "daniels",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>United States v. Daniels</i>",
+       "meta": "7th Cir. · 1985",
+       "src": "Packet p. 68",
+       "skim": false,
+       "section": "C. Preventive detention"
+      },
+      {
+       "key": "furgal",
+       "unit": "u1",
+       "kind": "Case",
+       "title": "<i>State v. Furgal</i>",
+       "meta": "N.H. · 2010",
+       "src": "Packet pp. 69–71",
+       "skim": false,
+       "section": "C. Preventive detention"
+      },
+      {
+       "key": "hendricks-note",
+       "unit": "u1",
+       "kind": "Commentary",
+       "title": "A Note on <i>Kansas v. Hendricks</i>",
+       "meta": "U.S. · 1997",
+       "src": "Packet p. 72",
+       "skim": false,
+       "section": "C. Preventive detention"
+      }
+     ],
+     "cards": [
+      {
+       "key": "salerno",
+       "name": "United States v. Salerno",
+       "item": "salerno"
+      },
+      {
+       "key": "watkins",
+       "name": "United States v. Watkins",
+       "item": "watkins"
+      },
+      {
+       "key": "daniels",
+       "name": "United States v. Daniels",
+       "item": "daniels"
+      },
+      {
+       "key": "furgal",
+       "name": "State v. Furgal",
+       "item": "furgal"
+      },
+      {
+       "key": "kansas-v-hendricks",
+       "name": "Kansas v. Hendricks",
+       "item": null,
+       "via": "hendricks-note"
+      }
+     ]
+    },
+    {
+     "heading": "D. Right to counsel at a bail hearing",
+     "items": [
+      {
+       "key": "counsel-bail-notes",
+       "unit": "u1",
+       "kind": "Commentary",
+       "title": "Notes on Right to Counsel at a Bail Hearing",
+       "meta": "Professor's notes and Colbert article",
+       "src": "Packet pp. 73–76",
+       "skim": false,
+       "section": "D. Right to counsel at a bail hearing"
+      },
+      {
+       "key": "frcp-3-5",
+       "unit": "u1",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 3 and 5",
+       "meta": "Federal rules",
+       "src": "Supplement · Class 3",
+       "skim": false,
+       "section": "D. Right to counsel at a bail hearing"
+      }
+     ],
+     "cards": []
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-2",
+     "unit": "u1",
+     "kind": "Lecture",
+     "title": "Class 2: Initial appearance and bail",
+     "meta": "Sept 14, 2026",
+     "src": "Class notes 260914",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-3",
+     "unit": "u1",
+     "kind": "Lecture",
+     "title": "Class 3: Preventive detention",
+     "meta": "Sept 16, 2026",
+     "src": "Class notes 260916",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u1-problems",
+     "unit": "u1",
+     "kind": "Problem set",
+     "title": "Pre-trial release problems",
+     "meta": "3 problems",
+     "src": "Packet p. 95",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "bra-3142",
+     "unit": "u1",
+     "kind": "Rule or document",
+     "title": "18 U.S.C. § 3142 (Bail Reform Act of 1984)",
+     "meta": "Federal statute",
+     "src": "Packet pp. 77–83 · Class 3"
+    },
+    {
+     "key": "usc-3148",
+     "unit": "u1",
+     "kind": "Rule or document",
+     "title": "18 U.S.C. § 3148 (violating release conditions)",
+     "meta": "Federal statute · emailed Sept 8",
+     "src": "Extra materials (class email, Sept 8)"
+    },
+    {
+     "key": "pabon-complaint",
+     "unit": "u1",
+     "kind": "Rule or document",
+     "title": "Complaint in <i>United States v. Pabon-Cruz</i>",
+     "meta": "S.D.N.Y. · 2001",
+     "src": "Packet pp. 89–94 · Class 3"
+    },
+    {
+     "key": "detention-tables",
+     "unit": "u1",
+     "kind": "Rule or document",
+     "title": "Pretrial detention statistics (Table H-14)",
+     "meta": "U.S. Courts data",
+     "src": "Packet pp. 86–88 · Class 3"
+    },
+    {
+     "key": "berkowitz-article",
+     "unit": "u1",
+     "kind": "Commentary",
+     "title": "\"Court Group Asked That Berkowitz, Having Job, Be Let Go Without Bail\"",
+     "meta": "N.Y. Times · 1977",
+     "src": "Packet pp. 84–85"
+    },
+    {
+     "key": "nh-bail-article",
+     "unit": "u1",
+     "kind": "Commentary",
+     "title": "DeWitt, \"Ayotte touts increased incarceration one year after stricter bail law signed\"",
+     "meta": "New Hampshire Bulletin · Apr. 2026",
+     "src": "Extra materials"
+    },
+    {
+     "key": "ca-bail-article",
+     "unit": "u1",
+     "kind": "Commentary",
+     "title": "Lartey, \"Did the California Supreme Court Just Remake the State's Bail System?\"",
+     "meta": "The Marshall Project · May 2026",
+     "src": "Extra materials"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "num": "Unit 2",
+   "title": "The charging decision",
+   "sections": [
+    {
+     "heading": "A.1 Prosecutorial discretion: general principles",
+     "items": [
+      {
+       "key": "jackson-prosecutor",
+       "unit": "u2",
+       "kind": "Commentary",
+       "title": "Robert H. Jackson, \"The Federal Prosecutor\"",
+       "meta": "Speech · 1940",
+       "src": "Packet pp. 98–99",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "batchelder",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Batchelder</i>",
+       "meta": "U.S. · 1979",
+       "src": "Packet pp. 100–101 · Class 4",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "attica",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Inmates of Attica v. Rockefeller</i>",
+       "meta": "2d Cir. · 1973",
+       "src": "Packet pp. 102–103 · Class 4",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "pataki",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Johnson v. Pataki</i>",
+       "meta": "N.Y. · 1997",
+       "src": "Packet pp. 104–106 · Class 5",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "in-re-us",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>In re United States</i>",
+       "meta": "7th Cir. · 2003",
+       "src": "Packet pp. 107–108 · Classes 4 and 8",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "frampton",
+       "unit": "u2",
+       "kind": "Commentary",
+       "title": "Frampton, \"Why Do Rule 48(a) Dismissals Require 'Leave of Court'?\"",
+       "meta": "73 Stan. L. Rev. Online 28 (2020)",
+       "src": "Packet pp. 109–110 · Class 4",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      },
+      {
+       "key": "cvra-3771",
+       "unit": "u2",
+       "kind": "Rule or document",
+       "title": "18 U.S.C. § 3771 (Crime Victims' Rights Act)",
+       "meta": "Federal statute",
+       "src": "Packet p. 139",
+       "skim": false,
+       "section": "A.1 Prosecutorial discretion: general principles"
+      }
+     ],
+     "cards": [
+      {
+       "key": "batchelder",
+       "name": "United States v. Batchelder",
+       "item": "batchelder"
+      },
+      {
+       "key": "attica",
+       "name": "Inmates of Attica v. Rockefeller",
+       "item": "attica"
+      },
+      {
+       "key": "pataki",
+       "name": "Johnson v. Pataki",
+       "item": "pataki"
+      },
+      {
+       "key": "in-re-us",
+       "name": "In re United States",
+       "item": "in-re-us"
+      }
+     ]
+    },
+    {
+     "heading": "A.2 Selective prosecution",
+     "items": [
+      {
+       "key": "oyler",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Oyler v. Boles</i>",
+       "meta": "U.S. · 1962",
+       "src": "Packet pp. 111–112 · Class 5",
+       "skim": false,
+       "section": "A.2 Selective prosecution"
+      },
+      {
+       "key": "armstrong",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Armstrong</i>",
+       "meta": "U.S. · 1996",
+       "src": "Packet pp. 113–116 · Class 5",
+       "skim": false,
+       "section": "A.2 Selective prosecution"
+      },
+      {
+       "key": "yick-wo",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Yick Wo v. Hopkins</i>",
+       "meta": "U.S. · 1886",
+       "src": "Packet p. 117 · Class 5",
+       "skim": false,
+       "section": "A.2 Selective prosecution"
+      }
+     ],
+     "cards": [
+      {
+       "key": "oyler",
+       "name": "Oyler v. Boles",
+       "item": "oyler"
+      },
+      {
+       "key": "armstrong",
+       "name": "United States v. Armstrong",
+       "item": "armstrong"
+      },
+      {
+       "key": "yick-wo",
+       "name": "Yick Wo v. Hopkins",
+       "item": "yick-wo"
+      }
+     ]
+    },
+    {
+     "heading": "B. Grand jury screening",
+     "items": [
+      {
+       "key": "hurtado-note",
+       "unit": "u2",
+       "kind": "Commentary",
+       "title": "A Note on <i>Hurtado</i> and <i>Lem Woon</i>",
+       "meta": "U.S. · 1884, 1913",
+       "src": "Packet p. 145 · Class 6",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "costello",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Costello v. United States</i>",
+       "meta": "U.S. · 1956",
+       "src": "Packet pp. 146–147 · Class 6",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "calandra-note",
+       "unit": "u2",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. Calandra</i>",
+       "meta": "U.S. · 1974",
+       "src": "Packet p. 148 · Class 6",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "williams",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Williams</i>",
+       "meta": "U.S. · 1992",
+       "src": "Packet pp. 149–153 · Class 6",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "nova-scotia",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Bank of Nova Scotia v. United States</i>",
+       "meta": "U.S. · 1988",
+       "src": "Packet pp. 154–157 · Class 7",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "mechanik",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Mechanik</i>",
+       "meta": "U.S. · 1986",
+       "src": "Packet pp. 158–159 · Class 7",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "harmon",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Harmon</i>",
+       "meta": "N.D. Cal. · 2014",
+       "src": "Packet pp. 160–161",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      },
+      {
+       "key": "grand-jury-rules",
+       "unit": "u2",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 5.1, 6 and 7(a)–(b)",
+       "meta": "Federal rules",
+       "src": "Supplement · Classes 6–7",
+       "skim": false,
+       "section": "B. Grand jury screening"
+      }
+     ],
+     "cards": [
+      {
+       "key": "hurtado-v-california",
+       "name": "Hurtado v. California",
+       "item": null,
+       "via": "hurtado-note"
+      },
+      {
+       "key": "lem-woon",
+       "name": "Lem Woon",
+       "item": null,
+       "via": "hurtado-note"
+      },
+      {
+       "key": "costello",
+       "name": "Costello v. United States",
+       "item": "costello"
+      },
+      {
+       "key": "united-states-v-calandra",
+       "name": "United States v. Calandra",
+       "item": null,
+       "via": "calandra-note"
+      },
+      {
+       "key": "williams",
+       "name": "United States v. Williams",
+       "item": "williams"
+      },
+      {
+       "key": "nova-scotia",
+       "name": "Bank of Nova Scotia v. United States",
+       "item": "nova-scotia"
+      },
+      {
+       "key": "mechanik",
+       "name": "United States v. Mechanik",
+       "item": "mechanik"
+      },
+      {
+       "key": "harmon",
+       "name": "United States v. Harmon",
+       "item": "harmon"
+      }
+     ]
+    },
+    {
+     "heading": "C. The charging instrument",
+     "items": [
+      {
+       "key": "russell",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Russell v. United States</i>",
+       "meta": "U.S. · 1962",
+       "src": "Packet pp. 178–180",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "resendiz",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Resendiz-Ponce</i>",
+       "meta": "U.S. · 2007",
+       "src": "Packet pp. 181–183",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "stirone",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Stirone v. United States</i>",
+       "meta": "U.S. · 1960",
+       "src": "Packet pp. 184–186 · Class 8",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "samuels",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Samuels</i>",
+       "meta": "2d Cir. · 2024",
+       "src": "Packet p. 187 · Class 8",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "miller",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Miller</i>",
+       "meta": "U.S. · 1985",
+       "src": "Packet pp. 188–189 · Class 8",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "bell",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Bell v. United States</i>",
+       "meta": "U.S. · 1955",
+       "src": "Packet p. 190 · Class 8",
+       "skim": false,
+       "section": "C. The charging instrument"
+      },
+      {
+       "key": "pleading-rules",
+       "unit": "u2",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 7(c)–(f) and 12(a)–(e)",
+       "meta": "Federal rules",
+       "src": "Supplement · Classes 7–8",
+       "skim": false,
+       "section": "C. The charging instrument"
+      }
+     ],
+     "cards": [
+      {
+       "key": "russell",
+       "name": "Russell v. United States",
+       "item": "russell"
+      },
+      {
+       "key": "resendiz",
+       "name": "United States v. Resendiz-Ponce",
+       "item": "resendiz"
+      },
+      {
+       "key": "stirone",
+       "name": "Stirone v. United States",
+       "item": "stirone"
+      },
+      {
+       "key": "samuels",
+       "name": "United States v. Samuels",
+       "item": "samuels"
+      },
+      {
+       "key": "miller",
+       "name": "United States v. Miller",
+       "item": "miller"
+      },
+      {
+       "key": "bell",
+       "name": "Bell v. United States",
+       "item": "bell"
+      }
+     ]
+    },
+    {
+     "heading": "D.1 Joinder: general principles",
+     "items": [
+      {
+       "key": "zafiro",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Zafiro v. United States</i>",
+       "meta": "U.S. · 1993",
+       "src": "Packet pp. 195–198 · Class 9",
+       "skim": false,
+       "section": "D.1 Joinder: general principles"
+      },
+      {
+       "key": "joinder-rules",
+       "unit": "u2",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 8, 13 and 14",
+       "meta": "Federal rules",
+       "src": "Supplement · Classes 8–9",
+       "skim": false,
+       "section": "D.1 Joinder: general principles"
+      }
+     ],
+     "cards": [
+      {
+       "key": "zafiro",
+       "name": "Zafiro v. United States",
+       "item": "zafiro"
+      }
+     ]
+    },
+    {
+     "heading": "D.2 Bruton issues",
+     "items": [
+      {
+       "key": "bruton",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Bruton v. United States</i>",
+       "meta": "U.S. · 1968",
+       "src": "Packet pp. 199–201 · Class 9",
+       "skim": false,
+       "section": "D.2 Bruton issues"
+      },
+      {
+       "key": "gray",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Gray v. Maryland</i>",
+       "meta": "U.S. · 1998",
+       "src": "Packet pp. 202–204 · Class 9",
+       "skim": false,
+       "section": "D.2 Bruton issues"
+      },
+      {
+       "key": "samia",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Samia v. United States</i>",
+       "meta": "U.S. · 2023",
+       "src": "Packet pp. 205–212 · Class 10",
+       "skim": false,
+       "section": "D.2 Bruton issues"
+      },
+      {
+       "key": "ricardo-b",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>People v. Ricardo B.</i>",
+       "meta": "N.Y. · 1989",
+       "src": "Packet pp. 213–214",
+       "skim": false,
+       "section": "D.2 Bruton issues"
+      }
+     ],
+     "cards": [
+      {
+       "key": "bruton",
+       "name": "Bruton v. United States",
+       "item": "bruton"
+      },
+      {
+       "key": "gray",
+       "name": "Gray v. Maryland",
+       "item": "gray"
+      },
+      {
+       "key": "samia",
+       "name": "Samia v. United States",
+       "item": "samia"
+      },
+      {
+       "key": "ricardo-b",
+       "name": "People v. Ricardo B.",
+       "item": "ricardo-b"
+      }
+     ]
+    },
+    {
+     "heading": "E. Venue and vicinage",
+     "items": [
+      {
+       "key": "smith",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Smith v. United States</i>",
+       "meta": "U.S. · 2023",
+       "src": "Packet pp. 221–222; Unit 7 pp. 210–216 · Class 23",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "cabrales",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Cabrales</i>",
+       "meta": "U.S. · 1998",
+       "src": "Packet pp. 223–224 · Class 10",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "rodriguez-moreno",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Rodriguez-Moreno</i>",
+       "meta": "U.S. · 1999",
+       "src": "Packet pp. 225–227",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "abouammo",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>Abouammo v. United States</i>",
+       "meta": "U.S. · 2026",
+       "src": "Packet pp. 228–234",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "ramirez-amaya",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Ramirez-Amaya</i>",
+       "meta": "2d Cir. · 1987",
+       "src": "Packet pp. 235–236",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "hart-williams",
+       "unit": "u2",
+       "kind": "Case",
+       "title": "<i>United States v. Hart-Williams</i>",
+       "meta": "E.D.N.Y. · 1997",
+       "src": "Packet pp. 237–239",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      },
+      {
+       "key": "venue-law",
+       "unit": "u2",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 18 and 21",
+       "meta": "Federal rules and statutes",
+       "src": "Supplement · Packet pp. 240–241 · Class 10",
+       "skim": false,
+       "section": "E. Venue and vicinage"
+      }
+     ],
+     "cards": [
+      {
+       "key": "smith",
+       "name": "Smith v. United States",
+       "item": "smith"
+      },
+      {
+       "key": "cabrales",
+       "name": "United States v. Cabrales",
+       "item": "cabrales"
+      },
+      {
+       "key": "rodriguez-moreno",
+       "name": "United States v. Rodriguez-Moreno",
+       "item": "rodriguez-moreno"
+      },
+      {
+       "key": "abouammo",
+       "name": "Abouammo v. United States",
+       "item": "abouammo"
+      },
+      {
+       "key": "ramirez-amaya",
+       "name": "United States v. Ramirez-Amaya",
+       "item": "ramirez-amaya"
+      },
+      {
+       "key": "hart-williams",
+       "name": "United States v. Hart-Williams",
+       "item": "hart-williams"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-4",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 4: Prosecutorial discretion",
+     "meta": "Sept 21, 2026",
+     "src": "Class notes 260921",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-5",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 5: Limits on discretion; selective prosecution",
+     "meta": "Sept 23, 2026",
+     "src": "Class notes 260923",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-6",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 6: The grand jury",
+     "meta": "Sept 28, 2026",
+     "src": "Class notes 260928",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-7",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 7: Is the grand jury an effective screen?",
+     "meta": "Sept 30, 2026",
+     "src": "Class notes 260930",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-8",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 8: The charging instrument; joinder begins",
+     "meta": "Oct 5, 2026",
+     "src": "Class notes 261005",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-9",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 9: Joinder, severance and Bruton",
+     "meta": "Oct 7, 2026",
+     "src": "Class notes 261007",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-10",
+     "unit": "u2",
+     "kind": "Lecture",
+     "title": "Class 10: Bruton recap; venue",
+     "meta": "Oct 12, 2026",
+     "src": "Class notes 261012",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u2-discretion-problems",
+     "unit": "u2",
+     "kind": "Problem set",
+     "title": "Prosecutorial discretion problems",
+     "meta": "9 + 2 + 1 + 1 problems",
+     "src": "Packet pp. 140–142 · Class 4",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u2-gj-problems",
+     "unit": "u2",
+     "kind": "Problem set",
+     "title": "Grand jury screening problems",
+     "meta": "3 problems",
+     "src": "Packet p. 176 · Class 6",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u2-pleading-problems",
+     "unit": "u2",
+     "kind": "Problem set",
+     "title": "Pleading problems",
+     "meta": "9 problems",
+     "src": "Packet pp. 192–193 · Class 8",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u2-joinder-problems",
+     "unit": "u2",
+     "kind": "Problem set",
+     "title": "Joinder and Bruton problems",
+     "meta": "7 + 6 problems",
+     "src": "Packet pp. 216–218 · Classes 8–9",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u2-venue-problems",
+     "unit": "u2",
+     "kind": "Problem set",
+     "title": "Venue problems",
+     "meta": "5 problems",
+     "src": "Packet p. 257 · Class 10",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "rule-48a",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 48(a)",
+     "meta": "Federal rule",
+     "src": "Supplement · Classes 4 and 8"
+    },
+    {
+     "key": "aba-standards",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "ABA Standards, Standard 3-4.4 (discretion in charging)",
+     "meta": "Professional standards",
+     "src": "Packet pp. 119–120"
+    },
+    {
+     "key": "doj-memos",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "DOJ charging memos (Garland 2022; Bondi 2025)",
+     "meta": "Department of Justice policy",
+     "src": "Packet pp. 121–130 · Class 5"
+    },
+    {
+     "key": "bragg-memo",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "Bragg, \"Day One\" memo",
+     "meta": "Manhattan DA · 2022",
+     "src": "Packet p. 131 · Class 5"
+    },
+    {
+     "key": "hyde-amendment",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "Hyde Amendment (18 U.S.C. § 3006A note)",
+     "meta": "Federal statute",
+     "src": "Packet p. 134"
+    },
+    {
+     "key": "pabon-indictment",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "Indictment in <i>United States v. Pabon-Cruz</i>",
+     "meta": "S.D.N.Y.",
+     "src": "Packet pp. 135–137 · Class 4"
+    },
+    {
+     "key": "ny-cpl-gj",
+     "unit": "u2",
+     "kind": "Rule or document",
+     "title": "Federal and New York grand jury compared",
+     "meta": "Chart and statutes",
+     "src": "Packet pp. 167, 175 · Class 7"
+    },
+    {
+     "key": "bibas-notes",
+     "unit": "u2",
+     "kind": "Commentary",
+     "title": "Notes from Bibas, <i>The Need for Prosecutorial Discretion</i>",
+     "meta": "Commentary",
+     "src": "Packet p. 132"
+    },
+    {
+     "key": "gj-reform-materials",
+     "unit": "u2",
+     "kind": "Commentary",
+     "title": "Grand jury reform materials",
+     "meta": "Proposals, data and excerpts",
+     "src": "Packet pp. 162–174 · Classes 6–7"
+    },
+    {
+     "key": "venue-papers",
+     "unit": "u2",
+     "kind": "Commentary",
+     "title": "Defense venue and bill of particulars papers (E.D.N.Y. 2005)",
+     "meta": "Indictment, letter and motions",
+     "src": "Packet pp. 242–256 · Class 10"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "num": "Unit 3",
+   "title": "Right to counsel",
+   "sections": [
+    {
+     "heading": "A. The right to appointed counsel",
+     "items": [
+      {
+       "key": "betts",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Betts v. Brady</i>",
+       "meta": "U.S. · 1942",
+       "src": "Packet pp. 263–265 · Class 12",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "gideon",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Gideon v. Wainwright</i>",
+       "meta": "U.S. · 1963",
+       "src": "Packet pp. 266–267 · Class 12",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "douglas",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Douglas v. California</i>",
+       "meta": "U.S. · 1963",
+       "src": "Packet pp. 268–269",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "scott",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Scott v. Illinois</i>",
+       "meta": "U.S. · 1979",
+       "src": "Packet pp. 270–271 · Class 13",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "nichols-shelton",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Nichols</i> and <i>Shelton</i>",
+       "meta": "U.S. · 1994, 2002",
+       "src": "Packet p. 272 · Class 13",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "ross",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Ross v. Moffitt</i>",
+       "meta": "U.S. · 1974",
+       "src": "Packet pp. 273–274",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "halbert-note",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Halbert v. Michigan</i>",
+       "meta": "U.S. · 2005",
+       "src": "Packet p. 275",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "gagnon-note",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Gagnon v. Scarpelli</i>",
+       "meta": "U.S. · 1973",
+       "src": "Packet pp. 276–278",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "ake-note",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ake v. Oklahoma</i>",
+       "meta": "U.S. · 1985",
+       "src": "Packet p. 279",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "fuller-note",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Fuller v. Oregon</i>",
+       "meta": "U.S. · 1974",
+       "src": "Packet p. 280",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      },
+      {
+       "key": "rule-44",
+       "unit": "u3",
+       "kind": "Rule or document",
+       "title": "Federal Rule of Criminal Procedure 44(a)–(b)",
+       "meta": "Federal rule",
+       "src": "Supplement",
+       "skim": false,
+       "section": "A. The right to appointed counsel"
+      }
+     ],
+     "cards": [
+      {
+       "key": "betts",
+       "name": "Betts v. Brady",
+       "item": "betts"
+      },
+      {
+       "key": "gideon",
+       "name": "Gideon v. Wainwright",
+       "item": "gideon"
+      },
+      {
+       "key": "douglas",
+       "name": "Douglas v. California",
+       "item": "douglas"
+      },
+      {
+       "key": "scott",
+       "name": "Scott v. Illinois",
+       "item": "scott"
+      },
+      {
+       "key": "nichols-v-united-states",
+       "name": "Nichols v. United States",
+       "item": null,
+       "via": "nichols-shelton"
+      },
+      {
+       "key": "alabama-v-shelton",
+       "name": "Alabama v. Shelton",
+       "item": null,
+       "via": "nichols-shelton"
+      },
+      {
+       "key": "ross",
+       "name": "Ross v. Moffitt",
+       "item": "ross"
+      },
+      {
+       "key": "halbert-v-michigan",
+       "name": "Halbert v. Michigan",
+       "item": null,
+       "via": "halbert-note"
+      },
+      {
+       "key": "gagnon-v-scarpelli",
+       "name": "Gagnon v. Scarpelli",
+       "item": null,
+       "via": "gagnon-note"
+      },
+      {
+       "key": "ake-v-oklahoma",
+       "name": "Ake v. Oklahoma",
+       "item": null,
+       "via": "ake-note"
+      },
+      {
+       "key": "fuller-v-oregon",
+       "name": "Fuller v. Oregon",
+       "item": null,
+       "via": "fuller-note"
+      }
+     ]
+    },
+    {
+     "heading": "B. The right to self-representation",
+     "items": [
+      {
+       "key": "faretta",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Faretta v. California</i>",
+       "meta": "U.S. · 1975",
+       "src": "Packet pp. 282–283 · Class 13",
+       "skim": false,
+       "section": "B. The right to self-representation"
+      },
+      {
+       "key": "post-faretta",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "Notes on Post-<i>Faretta</i> Cases",
+       "meta": "U.S. · 1984–2008",
+       "src": "Packet pp. 284–287, 329–330",
+       "skim": false,
+       "section": "B. The right to self-representation"
+      }
+     ],
+     "cards": [
+      {
+       "key": "faretta",
+       "name": "Faretta v. California",
+       "item": "faretta"
+      }
+     ]
+    },
+    {
+     "heading": "C. The right to effective assistance of counsel",
+     "items": [
+      {
+       "key": "strickland",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Strickland v. Washington</i>",
+       "meta": "U.S. · 1984",
+       "src": "Packet pp. 289–295",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      },
+      {
+       "key": "cronic-sullivan",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Cronic</i> and <i>Sullivan</i>",
+       "meta": "U.S. · 1984, 1980",
+       "src": "Packet p. 296",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      },
+      {
+       "key": "hinton",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Hinton v. Alabama</i>",
+       "meta": "U.S. · 2014",
+       "src": "Packet pp. 297–300",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      },
+      {
+       "key": "muniz",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Muniz v. Smith</i>",
+       "meta": "6th Cir. · 2011",
+       "src": "Packet pp. 301–302",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      },
+      {
+       "key": "garza",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Garza v. Idaho</i> (Thomas, J., dissenting)",
+       "meta": "U.S. · 2019",
+       "src": "Packet pp. 303–304",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      },
+      {
+       "key": "hurrell-harring",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>Hurrell-Harring v. State of New York</i>",
+       "meta": "N.Y. · 2010",
+       "src": "Packet pp. 305–307 · Class 13",
+       "skim": false,
+       "section": "C. The right to effective assistance of counsel"
+      }
+     ],
+     "cards": [
+      {
+       "key": "strickland",
+       "name": "Strickland v. Washington",
+       "item": "strickland"
+      },
+      {
+       "key": "united-states-v-cronic",
+       "name": "United States v. Cronic",
+       "item": null,
+       "via": "cronic-sullivan"
+      },
+      {
+       "key": "cuyler-v-sullivan",
+       "name": "Cuyler v. Sullivan",
+       "item": null,
+       "via": "cronic-sullivan"
+      },
+      {
+       "key": "hinton",
+       "name": "Hinton v. Alabama",
+       "item": "hinton"
+      },
+      {
+       "key": "muniz",
+       "name": "Muniz v. Smith",
+       "item": "muniz"
+      },
+      {
+       "key": "garza",
+       "name": "Garza v. Idaho (Thomas, J., dissenting)",
+       "item": "garza"
+      },
+      {
+       "key": "hurrell-harring",
+       "name": "Hurrell-Harring v. State of New York",
+       "item": "hurrell-harring"
+      }
+     ]
+    },
+    {
+     "heading": "D. Client control",
+     "items": [
+      {
+       "key": "gonzalez-note",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Gonzalez v. United States</i>",
+       "meta": "U.S. · 2008",
+       "src": "Packet pp. 309–310",
+       "skim": false,
+       "section": "D. Client control"
+      },
+      {
+       "key": "mccoy",
+       "unit": "u3",
+       "kind": "Case",
+       "title": "<i>McCoy v. Louisiana</i>",
+       "meta": "U.S. · 2018",
+       "src": "Packet pp. 311–313, 334",
+       "skim": false,
+       "section": "D. Client control"
+      }
+     ],
+     "cards": [
+      {
+       "key": "gonzalez-v-united-states",
+       "name": "Gonzalez v. United States",
+       "item": null,
+       "via": "gonzalez-note"
+      },
+      {
+       "key": "mccoy",
+       "name": "McCoy v. Louisiana",
+       "item": "mccoy"
+      }
+     ]
+    },
+    {
+     "heading": "E. Other",
+     "items": [
+      {
+       "key": "geders-perry",
+       "unit": "u3",
+       "kind": "Commentary",
+       "title": "A Note on <i>Geders</i>, <i>Perry</i> and <i>Villarreal</i>",
+       "meta": "U.S. · 1976, 1989, 2026",
+       "src": "Packet p. 314",
+       "skim": false,
+       "section": "E. Other"
+      }
+     ],
+     "cards": [
+      {
+       "key": "geders-v-united-states",
+       "name": "Geders v. United States",
+       "item": null,
+       "via": "geders-perry"
+      },
+      {
+       "key": "perry-v-leeke",
+       "name": "Perry v. Leeke",
+       "item": null,
+       "via": "geders-perry"
+      },
+      {
+       "key": "villarreal-v-texas",
+       "name": "Villarreal v. Texas",
+       "item": null,
+       "via": "geders-perry"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-11",
+     "unit": "u3",
+     "kind": "Lecture",
+     "title": "Class 11: Guest speaker (public defender)",
+     "meta": "Oct 14, 2026",
+     "src": "Class notes 261014",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-12",
+     "unit": "u3",
+     "kind": "Lecture",
+     "title": "Class 12: The right to appointed counsel",
+     "meta": "Oct 19, 2026",
+     "src": "Class notes 261019",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-13",
+     "unit": "u3",
+     "kind": "Lecture",
+     "title": "Class 13: Limits of appointed counsel; self-representation",
+     "meta": "Oct 21, 2026",
+     "src": "Class notes 261021",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u3-problems",
+     "unit": "u3",
+     "kind": "Problem set",
+     "title": "Right to counsel problems",
+     "meta": "4 parts",
+     "src": "Packet pp. 335–336",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "benchbook-pro-se",
+     "unit": "u3",
+     "kind": "Rule or document",
+     "title": "Benchbook § 1.02: Assignment of counsel or pro se representation",
+     "meta": "Federal Judicial Center",
+     "src": "Packet pp. 326–327 · Class 13"
+    },
+    {
+     "key": "decision-chart",
+     "unit": "u3",
+     "kind": "Rule or document",
+     "title": "Fundamental versus strategic decisions (chart)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 333 · Class 13"
+    },
+    {
+     "key": "gideon-papers",
+     "unit": "u3",
+     "kind": "Commentary",
+     "title": "Gideon's petition, conference notes and Anthony Lewis's epitaph",
+     "meta": "Primary sources",
+     "src": "Packet pp. 315–324 · Class 12"
+    },
+    {
+     "key": "counsel-data",
+     "unit": "u3",
+     "kind": "Commentary",
+     "title": "Counsel data and approaches to misdemeanor counsel",
+     "meta": "Charts and BJS report",
+     "src": "Packet pp. 325, 331–332 · Class 13"
+    },
+    {
+     "key": "oconnor-letter",
+     "unit": "u3",
+     "kind": "Commentary",
+     "title": "Justice O'Connor's chambers letter on <i>Strickland</i>",
+     "meta": "Mar. 13, 1984",
+     "src": "Packet p. 328"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "num": "Unit 4",
+   "title": "Trial rights",
+   "sections": [
+    {
+     "heading": "A.1 Statutory discovery for the defense",
+     "items": [
+      {
+       "key": "brennan-discovery-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on Justice Brennan and Discovery",
+       "meta": "Professor's note",
+       "src": "Packet pp. 339–340 · Class 14",
+       "skim": false,
+       "section": "A.1 Statutory discovery for the defense"
+      },
+      {
+       "key": "jencks",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Jencks v. United States</i>",
+       "meta": "U.S. · 1957",
+       "src": "Packet pp. 341–343 · Class 14",
+       "skim": false,
+       "section": "A.1 Statutory discovery for the defense"
+      },
+      {
+       "key": "ny-discovery-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on New York's Discovery Reform",
+       "meta": "Professor's note",
+       "src": "Packet p. 344 · Class 14",
+       "skim": false,
+       "section": "A.1 Statutory discovery for the defense"
+      },
+      {
+       "key": "rule-16",
+       "unit": "u4",
+       "kind": "Rule or document",
+       "title": "Federal Rule of Criminal Procedure 16 (discovery and inspection)",
+       "meta": "Federal rule",
+       "src": "Supplement · Classes 14, 15, 26",
+       "skim": false,
+       "section": "A.1 Statutory discovery for the defense"
+      },
+      {
+       "key": "rule-26-2",
+       "unit": "u4",
+       "kind": "Rule or document",
+       "title": "Federal Rule of Criminal Procedure 26.2 (producing witness statements)",
+       "meta": "Federal rule",
+       "src": "Supplement · Classes 15, 26",
+       "skim": false,
+       "section": "A.1 Statutory discovery for the defense"
+      }
+     ],
+     "cards": [
+      {
+       "key": "jencks",
+       "name": "Jencks v. United States",
+       "item": "jencks"
+      }
+     ]
+    },
+    {
+     "heading": "A.2 Brady and missing evidence",
+     "items": [
+      {
+       "key": "glossip-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Glossip</i>",
+       "meta": "U.S. · 2025",
+       "src": "Packet p. 345",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "brady",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Brady v. Maryland</i>",
+       "meta": "U.S. · 1963",
+       "src": "Packet pp. 346–347 · Classes 14, 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "giglio",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Giglio v. United States</i>",
+       "meta": "U.S. · 1972",
+       "src": "Packet pp. 348–350 · Class 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "bagley",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Bagley</i>",
+       "meta": "U.S. · 1985",
+       "src": "Packet pp. 351–356 · Classes 14, 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "kyles",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Kyles v. Whitley</i> (excerpt)",
+       "meta": "U.S. · 1995",
+       "src": "Packet pp. 357–359 · Class 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "wood-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Wood v. Bartholomew</i>",
+       "meta": "U.S. · 1995",
+       "src": "Packet p. 360 · Class 14",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "jordan",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>In re Jordan</i>",
+       "meta": "La. · 2005",
+       "src": "Packet pp. 361–364 · Class 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "carter-burch",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Carter v. Burch</i>",
+       "meta": "4th Cir. · 1994",
+       "src": "Packet pp. 365–368",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "olsen",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Olsen</i> (Kozinski, C.J., dissenting)",
+       "meta": "9th Cir. · 2013",
+       "src": "Packet pp. 369–371",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "youngblood",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Arizona v. Youngblood</i>",
+       "meta": "U.S. · 1988",
+       "src": "Packet pp. 372–374 · Classes 15, 26",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "fisher-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Fisher</i>",
+       "meta": "U.S. · 2004",
+       "src": "Packet p. 375 · Class 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      },
+      {
+       "key": "morales",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>State v. Morales</i>",
+       "meta": "Conn. · 1995",
+       "src": "Packet pp. 376–379 · Class 15",
+       "skim": false,
+       "section": "A.2 Brady and missing evidence"
+      }
+     ],
+     "cards": [
+      {
+       "key": "glossip-v-oklahoma",
+       "name": "Glossip v. Oklahoma",
+       "item": null,
+       "via": "glossip-note"
+      },
+      {
+       "key": "brady",
+       "name": "Brady v. Maryland",
+       "item": "brady"
+      },
+      {
+       "key": "giglio",
+       "name": "Giglio v. United States",
+       "item": "giglio"
+      },
+      {
+       "key": "bagley",
+       "name": "United States v. Bagley",
+       "item": "bagley"
+      },
+      {
+       "key": "kyles",
+       "name": "Kyles v. Whitley (excerpt)",
+       "item": "kyles"
+      },
+      {
+       "key": "wood-v-bartholomew",
+       "name": "Wood v. Bartholomew",
+       "item": null,
+       "via": "wood-note"
+      },
+      {
+       "key": "jordan",
+       "name": "In re Jordan",
+       "item": "jordan"
+      },
+      {
+       "key": "carter-burch",
+       "name": "Carter v. Burch",
+       "item": "carter-burch"
+      },
+      {
+       "key": "olsen",
+       "name": "United States v. Olsen (Kozinski, C.J., dissenting)",
+       "item": "olsen"
+      },
+      {
+       "key": "youngblood",
+       "name": "Arizona v. Youngblood",
+       "item": "youngblood"
+      },
+      {
+       "key": "illinois-v-fisher",
+       "name": "Illinois v. Fisher",
+       "item": null,
+       "via": "fisher-note"
+      },
+      {
+       "key": "morales",
+       "name": "State v. Morales",
+       "item": "morales"
+      }
+     ]
+    },
+    {
+     "heading": "A.3 Discovery for the prosecution",
+     "items": [
+      {
+       "key": "taylor-illinois",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Taylor v. Illinois</i>",
+       "meta": "U.S. · 1988",
+       "src": "Packet pp. 380–383",
+       "skim": false,
+       "section": "A.3 Discovery for the prosecution"
+      },
+      {
+       "key": "rules-12-1-3",
+       "unit": "u4",
+       "kind": "Rule or document",
+       "title": "Federal Rules of Criminal Procedure 12.1, 12.2 and 12.3 (notice of defenses)",
+       "meta": "Federal rules",
+       "src": "Supplement · Class 15",
+       "skim": false,
+       "section": "A.3 Discovery for the prosecution"
+      }
+     ],
+     "cards": [
+      {
+       "key": "taylor-illinois",
+       "name": "Taylor v. Illinois",
+       "item": "taylor-illinois"
+      }
+     ]
+    },
+    {
+     "heading": "B. The right to a speedy disposition",
+     "items": [
+      {
+       "key": "klopfer",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Klopfer v. North Carolina</i>",
+       "meta": "U.S. · 1967",
+       "src": "Packet pp. 396–398, 412 · Class 15",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "barker",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Barker v. Wingo</i>",
+       "meta": "U.S. · 1972",
+       "src": "Packet pp. 399–403 · Classes 15, 16",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "doggett-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Doggett v. United States</i>",
+       "meta": "U.S. · 1992",
+       "src": "Packet p. 404 · Class 15",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "ferreira",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Ferreira</i> (Kethledge, J., dissenting)",
+       "meta": "6th Cir. · 2011",
+       "src": "Packet pp. 405–406",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "macdonald-loud-hawk-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. MacDonald</i> and <i>United States v. Loud Hawk</i>",
+       "meta": "U.S. · 1982, 1986",
+       "src": "Packet p. 407",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "strunk",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Strunk v. United States</i>",
+       "meta": "U.S. · 1973",
+       "src": "Packet p. 408 · Classes 15, 17",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "lovasco",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Lovasco</i>",
+       "meta": "U.S. · 1977",
+       "src": "Packet pp. 409–411 · Class 16",
+       "skim": false,
+       "section": "B. The right to a speedy disposition"
+      },
+      {
+       "key": "speedy-trial-act",
+       "unit": "u4",
+       "kind": "Rule or document",
+       "title": "Speedy Trial Act (18 U.S.C. §§ 3161–3162) and a sample exclusion order",
+       "meta": "Federal statute · 1975",
+       "src": "Packet pp. 413–417 (skim) · Class 16",
+       "skim": true,
+       "section": "B. The right to a speedy disposition"
+      }
+     ],
+     "cards": [
+      {
+       "key": "klopfer",
+       "name": "Klopfer v. North Carolina",
+       "item": "klopfer"
+      },
+      {
+       "key": "barker",
+       "name": "Barker v. Wingo",
+       "item": "barker"
+      },
+      {
+       "key": "doggett-v-united-states",
+       "name": "Doggett v. United States",
+       "item": null,
+       "via": "doggett-note"
+      },
+      {
+       "key": "ferreira",
+       "name": "United States v. Ferreira (Kethledge, J., dissenting)",
+       "item": "ferreira"
+      },
+      {
+       "key": "united-states-v-macdonald",
+       "name": "United States v. MacDonald",
+       "item": null,
+       "via": "macdonald-loud-hawk-note"
+      },
+      {
+       "key": "united-states-v-loud-hawk",
+       "name": "United States v. Loud Hawk",
+       "item": null,
+       "via": "macdonald-loud-hawk-note"
+      },
+      {
+       "key": "strunk",
+       "name": "Strunk v. United States",
+       "item": "strunk"
+      },
+      {
+       "key": "lovasco",
+       "name": "United States v. Lovasco",
+       "item": "lovasco"
+      }
+     ]
+    },
+    {
+     "heading": "C.1 Right to jury trial",
+     "items": [
+      {
+       "key": "duncan",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Duncan v. Louisiana</i>",
+       "meta": "U.S. · 1968",
+       "src": "Packet pp. 421–425, 545 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "baldwin",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Baldwin v. New York</i>",
+       "meta": "U.S. · 1970",
+       "src": "Packet pp. 426–427 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "blanton-lewis-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Blanton</i> and <i>Lewis</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 428 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "ramos",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Ramos v. Louisiana</i>",
+       "meta": "U.S. · 2020",
+       "src": "Packet pp. 429–433 · Classes 16 and 25",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "williams-fla",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Williams v. Florida</i>",
+       "meta": "U.S. · 1970",
+       "src": "Packet pp. 434–437 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "ballew-burch-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ballew</i> and <i>Burch</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 438 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "khorrami",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Khorrami v. Arizona</i> (Gorsuch, J., dissenting from denial of certiorari)",
+       "meta": "U.S. · 2022",
+       "src": "Packet pp. 439–441 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "patton-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Patton</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 442 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "singer",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Singer v. United States</i>",
+       "meta": "U.S. · 1965",
+       "src": "Packet pp. 443–444 · Class 16",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "sparf",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Sparf v. United States</i>",
+       "meta": "U.S. · 1895",
+       "src": "Packet pp. 445–447 · Class 17",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "dougherty",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Dougherty</i>",
+       "meta": "D.C. Cir. · 1972",
+       "src": "Packet pp. 448–449 · Class 17",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "shannon-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Shannon</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 450 · Class 17",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      },
+      {
+       "key": "valdivias",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Valdivias</i>",
+       "meta": "D. Kan. · recent (date not shown)",
+       "src": "Packet pp. 451–455",
+       "skim": false,
+       "section": "C.1 Right to jury trial"
+      }
+     ],
+     "cards": [
+      {
+       "key": "duncan",
+       "name": "Duncan v. Louisiana",
+       "item": "duncan"
+      },
+      {
+       "key": "baldwin",
+       "name": "Baldwin v. New York",
+       "item": "baldwin"
+      },
+      {
+       "key": "blanton-v-city-of-north-las-vegas",
+       "name": "Blanton v. City of North Las Vegas",
+       "item": null,
+       "via": "blanton-lewis-note"
+      },
+      {
+       "key": "lewis-v-united-states",
+       "name": "Lewis v. United States",
+       "item": null,
+       "via": "blanton-lewis-note"
+      },
+      {
+       "key": "ramos",
+       "name": "Ramos v. Louisiana",
+       "item": "ramos"
+      },
+      {
+       "key": "williams-fla",
+       "name": "Williams v. Florida",
+       "item": "williams-fla"
+      },
+      {
+       "key": "ballew-v-georgia",
+       "name": "Ballew v. Georgia",
+       "item": null,
+       "via": "ballew-burch-note"
+      },
+      {
+       "key": "burch-v-louisiana",
+       "name": "Burch v. Louisiana",
+       "item": null,
+       "via": "ballew-burch-note"
+      },
+      {
+       "key": "khorrami",
+       "name": "Khorrami v. Arizona (Gorsuch, J., dissenting from denial of certiorari)",
+       "item": "khorrami"
+      },
+      {
+       "key": "patton-v-united-states",
+       "name": "Patton v. United States",
+       "item": null,
+       "via": "patton-note"
+      },
+      {
+       "key": "singer",
+       "name": "Singer v. United States",
+       "item": "singer"
+      },
+      {
+       "key": "sparf",
+       "name": "Sparf v. United States",
+       "item": "sparf"
+      },
+      {
+       "key": "dougherty",
+       "name": "United States v. Dougherty",
+       "item": "dougherty"
+      },
+      {
+       "key": "shannon-v-united-states",
+       "name": "Shannon v. United States",
+       "item": null,
+       "via": "shannon-note"
+      },
+      {
+       "key": "valdivias",
+       "name": "United States v. Valdivias",
+       "item": "valdivias"
+      }
+     ]
+    },
+    {
+     "heading": "C.2 Jury selection: the venire",
+     "items": [
+      {
+       "key": "venire-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on Challenges to the Venire",
+       "meta": "Professor's note",
+       "src": "Packet pp. 456–457 · Class 17",
+       "skim": false,
+       "section": "C.2 Jury selection: the venire"
+      },
+      {
+       "key": "taylor-la",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Taylor v. Louisiana</i>",
+       "meta": "U.S. · 1975",
+       "src": "Packet pp. 458–460 · Class 17",
+       "skim": false,
+       "section": "C.2 Jury selection: the venire"
+      },
+      {
+       "key": "berghuis",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Berghuis v. Smith</i> (Thomas, J., concurring)",
+       "meta": "U.S. · 2010",
+       "src": "Packet p. 461",
+       "skim": false,
+       "section": "C.2 Jury selection: the venire"
+      }
+     ],
+     "cards": [
+      {
+       "key": "taylor-la",
+       "name": "Taylor v. Louisiana",
+       "item": "taylor-la"
+      },
+      {
+       "key": "berghuis",
+       "name": "Berghuis v. Smith (Thomas, J., concurring)",
+       "item": "berghuis"
+      }
+     ]
+    },
+    {
+     "heading": "C.3 Voir dire",
+     "items": [
+      {
+       "key": "ham-ristaino-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ham</i> and <i>Ristaino</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 462",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "swain",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Swain v. Alabama</i>",
+       "meta": "U.S. · 1965",
+       "src": "Packet pp. 463–466 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "batson",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Batson v. Kentucky</i>",
+       "meta": "U.S. · 1986",
+       "src": "Packet pp. 467–471, 549, 552 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "alvarado-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Alvarado</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 472",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "powers-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Powers</i>",
+       "meta": "Professor's note",
+       "src": "Packet pp. 473, 549 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "mccollum",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Georgia v. McCollum</i>",
+       "meta": "U.S. · 1992",
+       "src": "Packet pp. 474–477 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "purkett",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Purkett v. Elem</i>",
+       "meta": "U.S. · 1995",
+       "src": "Packet pp. 478–479 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "miller-el-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on Miller-El, Snyder, Foster and Flowers",
+       "meta": "Professor's note",
+       "src": "Packet pp. 480–483 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "us-hinton",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Hinton</i>",
+       "meta": "7th Cir. · 1996",
+       "src": "Packet pp. 484–485",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "davis-mn",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Davis v. Minnesota</i>",
+       "meta": "U.S. · 1994",
+       "src": "Packet pp. 486–487",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      },
+      {
+       "key": "wa-gr37",
+       "unit": "u4",
+       "kind": "Rule or document",
+       "title": "Washington General Rule 37: Jury Selection",
+       "meta": "Wash. court rule · 2018",
+       "src": "Packet pp. 488–491 · Class 18",
+       "skim": false,
+       "section": "C.3 Voir dire"
+      }
+     ],
+     "cards": [
+      {
+       "key": "ham-v-south-carolina",
+       "name": "Ham v. South Carolina",
+       "item": null,
+       "via": "ham-ristaino-note"
+      },
+      {
+       "key": "ristaino-v-ross",
+       "name": "Ristaino v. Ross",
+       "item": null,
+       "via": "ham-ristaino-note"
+      },
+      {
+       "key": "swain",
+       "name": "Swain v. Alabama",
+       "item": "swain"
+      },
+      {
+       "key": "batson",
+       "name": "Batson v. Kentucky",
+       "item": "batson"
+      },
+      {
+       "key": "alvarado-v-united-states",
+       "name": "Alvarado v. United States",
+       "item": null,
+       "via": "alvarado-note"
+      },
+      {
+       "key": "powers-v-ohio",
+       "name": "Powers v. Ohio",
+       "item": null,
+       "via": "powers-note"
+      },
+      {
+       "key": "mccollum",
+       "name": "Georgia v. McCollum",
+       "item": "mccollum"
+      },
+      {
+       "key": "purkett",
+       "name": "Purkett v. Elem",
+       "item": "purkett"
+      },
+      {
+       "key": "miller-el",
+       "name": "Miller-El",
+       "item": null,
+       "via": "miller-el-note"
+      },
+      {
+       "key": "snyder-v-louisiana",
+       "name": "Snyder v. Louisiana",
+       "item": null,
+       "via": "miller-el-note"
+      },
+      {
+       "key": "foster-v-chatman",
+       "name": "Foster v. Chatman",
+       "item": null,
+       "via": "miller-el-note"
+      },
+      {
+       "key": "flowers-v-mississippi",
+       "name": "Flowers v. Mississippi",
+       "item": null,
+       "via": "miller-el-note"
+      },
+      {
+       "key": "us-hinton",
+       "name": "United States v. Hinton",
+       "item": "us-hinton"
+      },
+      {
+       "key": "davis-mn",
+       "name": "Davis v. Minnesota",
+       "item": "davis-mn"
+      }
+     ]
+    },
+    {
+     "heading": "C.4a Reasonable doubt",
+     "items": [
+      {
+       "key": "winship",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>In re Winship</i>",
+       "meta": "U.S. · 1970",
+       "src": "Packet pp. 492–494 · Class 19",
+       "skim": false,
+       "section": "C.4a Reasonable doubt"
+      },
+      {
+       "key": "hall",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Hall</i> (Posner, J., concurring)",
+       "meta": "7th Cir. · 1988",
+       "src": "Packet pp. 495–496",
+       "skim": false,
+       "section": "C.4a Reasonable doubt"
+      },
+      {
+       "key": "cage-victor-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Cage</i> and <i>Victor</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 497",
+       "skim": false,
+       "section": "C.4a Reasonable doubt"
+      },
+      {
+       "key": "davenport",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Davenport v. United States</i> (statement of Sotomayor, J.)",
+       "meta": "U.S. · 2025",
+       "src": "Packet pp. 498–500",
+       "skim": false,
+       "section": "C.4a Reasonable doubt"
+      }
+     ],
+     "cards": [
+      {
+       "key": "winship",
+       "name": "In re Winship",
+       "item": "winship"
+      },
+      {
+       "key": "hall",
+       "name": "United States v. Hall (Posner, J., concurring)",
+       "item": "hall"
+      },
+      {
+       "key": "cage-v-louisiana",
+       "name": "Cage v. Louisiana",
+       "item": null,
+       "via": "cage-victor-note"
+      },
+      {
+       "key": "victor-v-nebraska",
+       "name": "Victor v. Nebraska",
+       "item": null,
+       "via": "cage-victor-note"
+      },
+      {
+       "key": "davenport",
+       "name": "Davenport v. United States (statement of Sotomayor, J.)",
+       "item": "davenport"
+      }
+     ]
+    },
+    {
+     "heading": "C.4b Unanimity and inconsistent verdicts",
+     "items": [
+      {
+       "key": "us-powell",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>United States v. Powell</i>",
+       "meta": "U.S. · 1984",
+       "src": "Packet pp. 501–502",
+       "skim": false,
+       "section": "C.4b Unanimity and inconsistent verdicts"
+      },
+      {
+       "key": "schad-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Schad v. Arizona</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 503 · Class 19",
+       "skim": false,
+       "section": "C.4b Unanimity and inconsistent verdicts"
+      }
+     ],
+     "cards": [
+      {
+       "key": "us-powell",
+       "name": "United States v. Powell",
+       "item": "us-powell"
+      },
+      {
+       "key": "schad-v-arizona",
+       "name": "Schad v. Arizona",
+       "item": null,
+       "via": "schad-note"
+      }
+     ]
+    },
+    {
+     "heading": "C.5 The Apprendi revolution",
+     "items": [
+      {
+       "key": "mcmillan-at-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>McMillan</i> and <i>Almendarez-Torres</i>",
+       "meta": "Professor's note",
+       "src": "Packet pp. 504–505 · Class 19",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "guideline-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on Guideline Sentencing",
+       "meta": "Professor's note",
+       "src": "Packet pp. 506–507 · Class 19",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "apprendi",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Apprendi v. New Jersey</i>",
+       "meta": "U.S. · 2000",
+       "src": "Packet pp. 508–514 · Class 19",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "ring-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ring v. Arizona</i>",
+       "meta": "Professor's note",
+       "src": "Packet pp. 516–519 · Class 19",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "blakely",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Blakely v. Washington</i>",
+       "meta": "U.S. · 2004",
+       "src": "Packet pp. 520–522 · Classes 19 and 20",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "booker-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. Booker</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 523 · Classes 19 and 20",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "cunningham-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Cunningham v. California</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 524 · Class 20",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "rangel",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Rangel-Reyes v. United States</i> (Thomas, J., dissenting from denial of certiorari)",
+       "meta": "U.S. · 2006",
+       "src": "Packet pp. 525–527 · Class 19",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "ice-su-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ice</i> and <i>Southern Union</i>",
+       "meta": "Professor's note",
+       "src": "Packet p. 528 · Classes 19 and 26",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "alleyne",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Alleyne v. United States</i>",
+       "meta": "U.S. · 2013",
+       "src": "Packet pp. 529–532, 557 · Classes 19 and 20",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "erlinger",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Erlinger v. United States</i>",
+       "meta": "U.S. · 2024",
+       "src": "Packet pp. 533–542 · Class 20",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      },
+      {
+       "key": "rimlawi",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Rimlawi v. United States</i> (Gorsuch, J., dissenting from denial of certiorari)",
+       "meta": "U.S. · 2025",
+       "src": "Packet pp. 543–544",
+       "skim": false,
+       "section": "C.5 The Apprendi revolution"
+      }
+     ],
+     "cards": [
+      {
+       "key": "mcmillan-v-pennsylvania",
+       "name": "McMillan v. Pennsylvania",
+       "item": null,
+       "via": "mcmillan-at-note"
+      },
+      {
+       "key": "almendarez-torres-v-united-states",
+       "name": "Almendarez-Torres v. United States",
+       "item": null,
+       "via": "mcmillan-at-note"
+      },
+      {
+       "key": "apprendi",
+       "name": "Apprendi v. New Jersey",
+       "item": "apprendi"
+      },
+      {
+       "key": "ring-v-arizona",
+       "name": "Ring v. Arizona",
+       "item": null,
+       "via": "ring-note"
+      },
+      {
+       "key": "blakely",
+       "name": "Blakely v. Washington",
+       "item": "blakely"
+      },
+      {
+       "key": "united-states-v-booker",
+       "name": "United States v. Booker",
+       "item": null,
+       "via": "booker-note"
+      },
+      {
+       "key": "cunningham-v-california",
+       "name": "Cunningham v. California",
+       "item": null,
+       "via": "cunningham-note"
+      },
+      {
+       "key": "rangel",
+       "name": "Rangel-Reyes v. United States (Thomas, J., dissenting from denial of certiorari)",
+       "item": "rangel"
+      },
+      {
+       "key": "oregon-v-ice",
+       "name": "Oregon v. Ice",
+       "item": null,
+       "via": "ice-su-note"
+      },
+      {
+       "key": "southern-union-co-v-united-states",
+       "name": "Southern Union Co. v. United States",
+       "item": null,
+       "via": "ice-su-note"
+      },
+      {
+       "key": "alleyne",
+       "name": "Alleyne v. United States",
+       "item": "alleyne"
+      },
+      {
+       "key": "erlinger",
+       "name": "Erlinger v. United States",
+       "item": "erlinger"
+      },
+      {
+       "key": "rimlawi",
+       "name": "Rimlawi v. United States (Gorsuch, J., dissenting from denial of certiorari)",
+       "item": "rimlawi"
+      }
+     ]
+    },
+    {
+     "heading": "D. Right to remain silent",
+     "items": [
+      {
+       "key": "griffin",
+       "unit": "u4",
+       "kind": "Case",
+       "title": "<i>Griffin v. California</i>",
+       "meta": "U.S. · 1965",
+       "src": "Packet pp. 566–568 · Class 20",
+       "skim": false,
+       "section": "D. Right to remain silent"
+      },
+      {
+       "key": "post-griffin-note",
+       "unit": "u4",
+       "kind": "Commentary",
+       "title": "A Note on Post-<i>Griffin</i> Cases",
+       "meta": "Professor's note",
+       "src": "Packet pp. 569–570 · Class 20",
+       "skim": false,
+       "section": "D. Right to remain silent"
+      }
+     ],
+     "cards": [
+      {
+       "key": "griffin",
+       "name": "Griffin v. California",
+       "item": "griffin"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-14",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 14: Discovery",
+     "meta": "Oct 26, 2026",
+     "src": "Class notes 261026",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-15",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 15: Disclosure, lost evidence, defense discovery and speedy trial",
+     "meta": "Oct 28, 2026",
+     "src": "Class notes 261028",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-16-speedy",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 16 (first part): Speedy Trial Act and pre-accusation delay",
+     "meta": "Nov 2, 2026",
+     "src": "Class notes 261102 · Class 17 (Strunk correction)",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-16-jury",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 16: Trial by jury",
+     "meta": "Nov 2, 2026",
+     "src": "Class notes 261102",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-17",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 17: Jury nullification and the venire",
+     "meta": "Nov 4, 2026",
+     "src": "Class notes 261104",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-18",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 18: Peremptory challenges and <i>Batson</i>",
+     "meta": "Nov 9, 2026",
+     "src": "Class notes 261109",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-19-jury",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 19: Reasonable doubt, unanimity and the <i>Apprendi</i> revolution",
+     "meta": "Nov 11, 2026",
+     "src": "Class notes 261111",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-20-silence",
+     "unit": "u4",
+     "kind": "Lecture",
+     "title": "Class 20: Finishing <i>Apprendi</i>; the right to remain silent",
+     "meta": "Nov 16, 2026",
+     "src": "Class notes 261116",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u4-discovery-problems",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Discovery questions",
+     "meta": "3 parts",
+     "src": "Packet pp. 392–393 · Classes 14, 15",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-speedy-problems",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Speedy dispositions problems",
+     "meta": "3 problems",
+     "src": "Packet pp. 395, 418 · Classes 15, 16",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-problems-a",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Problems A: Jury trial right",
+     "meta": "2 problems",
+     "src": "Packet p. 559",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-problems-b",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Problems B: Nullification",
+     "meta": "4 problems",
+     "src": "Packet p. 559 · Class 17",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-problems-c",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Problems C: Voir dire issues",
+     "meta": "8 problems",
+     "src": "Packet pp. 559–561 · Classes 18 and 20",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-problems-d",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Problems D: Unanimity",
+     "meta": "7 problems",
+     "src": "Packet pp. 561–562 · Class 19",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "u4-problems-e",
+     "unit": "u4",
+     "kind": "Problem set",
+     "title": "Problems E: <i>Apprendi</i>",
+     "meta": "5 problems",
+     "src": "Packet pp. 562–563 · Classes 19 and 20",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "jencks-act",
+     "unit": "u4",
+     "kind": "Rule or document",
+     "title": "The Jencks Act (18 U.S.C. § 3500)",
+     "meta": "Federal statute · 1957",
+     "src": "Class 14 notes · packet p. 384"
+    },
+    {
+     "key": "rule-15-1941",
+     "unit": "u4",
+     "kind": "Rule or document",
+     "title": "Depositions: proposed 1941 Rule 26 and current Rule 15",
+     "meta": "Federal rules",
+     "src": "Packet p. 386 · Class 14"
+    },
+    {
+     "key": "rule-5f",
+     "unit": "u4",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 5(f) (reminder of prosecutorial obligation)",
+     "meta": "Federal rule",
+     "src": "Packet p. 387 · Class 15"
+    },
+    {
+     "key": "jury-law-constitutions",
+     "unit": "u4",
+     "kind": "Rule or document",
+     "title": "State constitutions making the jury judge of the law (Maryland 1867; Indiana)",
+     "meta": "State constitutional provisions",
+     "src": "Packet p. 548 · Class 17"
+    },
+    {
+     "key": "red-monday-cartoon",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Herblock cartoon on the Jencks Act (\"Prayer Rug\")",
+     "meta": "Washington Post · July 10, 1957",
+     "src": "Packet p. 384 · Class 14"
+    },
+    {
+     "key": "rosario-transcript",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Trial transcript: same-day turnover of Rosario material",
+     "meta": "Court transcript",
+     "src": "Packet p. 385 · Class 14"
+    },
+    {
+     "key": "brady-argument-article",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "\"Do Supreme Court Justices Understand How Prosecutors Decide Whether to Disclose Exculpatory Evidence?\" (excerpt)",
+     "meta": "Article · oral argument excerpts",
+     "src": "Packet p. 388 · Class 14"
+    },
+    {
+     "key": "youngblood-dna-article",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Whitaker, \"DNA Frees Inmate Years After Justices Rejected Plea,\" and comparison chart",
+     "meta": "New York Times · Aug. 11, 2000",
+     "src": "Packet pp. 389–390 · Class 15"
+    },
+    {
+     "key": "brennan-state-constitutions",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Brennan, \"State Constitutions and the Protection of Individual Rights\" (excerpt)",
+     "meta": "90 Harv. L. Rev. 489 (1977)",
+     "src": "Packet p. 391 · Class 15"
+    },
+    {
+     "key": "klopfer-argument",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "<i>Klopfer v. North Carolina</i> oral argument (excerpt)",
+     "meta": "Oral argument · 1966",
+     "src": "Packet p. 412 · Class 15"
+    },
+    {
+     "key": "von-meshack-note",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "A Note on the Federal Sentencing Guidelines in the Immediate Aftermath of <i>Apprendi</i>",
+     "meta": "Professor's note",
+     "src": "Packet p. 515 · Class 19"
+    },
+    {
+     "key": "duncan-chronology",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "<i>Duncan</i> Chronology and the Madison Draft",
+     "meta": "Supplement",
+     "src": "Packet p. 545 · Class 16"
+    },
+    {
+     "key": "jury-size-table",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Probability table: jury size and representation",
+     "meta": "Supplement chart",
+     "src": "Packet p. 546 · Class 16"
+    },
+    {
+     "key": "oregon-juror-email",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "A former student's email about serving on a non-unanimous Oregon jury",
+     "meta": "Supplement",
+     "src": "Packet p. 547 · Class 16"
+    },
+    {
+     "key": "batson-chart-waiver-map",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Charts: the expansion of <i>Batson</i>, and state rules on jury waiver",
+     "meta": "Supplement charts",
+     "src": "Packet p. 549 · Classes 16 and 18"
+    },
+    {
+     "key": "brennan-batson-conference",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Justice Brennan's remarks at the <i>Batson</i> conference (Dec. 13, 1985)",
+     "meta": "Supplement (conference notes)",
+     "src": "Packet p. 552 · Class 18"
+    },
+    {
+     "key": "dallas-reasons-list",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "\"Reasons to exclude a juror\" upheld as race-neutral (Dallas Morning News)",
+     "meta": "Supplement · Dallas Morning News, 2005",
+     "src": "Packet pp. 553–554 · Class 18"
+    },
+    {
+     "key": "chamberlain-dissent",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "<i>Chamberlain v. Fisher</i> (Clement, J., dissenting)",
+     "meta": "5th Cir. · excerpt",
+     "src": "Packet p. 555 · Class 18"
+    },
+    {
+     "key": "la-cause-figure",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "Figure: racial disparities in prosecutors' challenges for cause (Louisiana)",
+     "meta": "Supplement chart",
+     "src": "Packet p. 556"
+    },
+    {
+     "key": "apprendi-land-list",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "\"Apprendi-land\": list of cases and the <i>Alleyne</i> footnote",
+     "meta": "Supplement",
+     "src": "Packet p. 557 · Class 20"
+    },
+    {
+     "key": "pinkney-instruction",
+     "unit": "u4",
+     "kind": "Commentary",
+     "title": "A reasonable-doubt illustration from <i>United States v. Pinkney</i>, and Kansas's pattern instruction",
+     "meta": "D.C. Cir. · 1976 (excerpt)",
+     "src": "Packet p. 558"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "num": "Unit 5",
+   "title": "Sentencing",
+   "sections": [
+    {
+     "heading": "A. Basic principles",
+     "items": [
+      {
+       "key": "williams-ny",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>Williams v. New York</i>",
+       "meta": "U.S. · 1949",
+       "src": "Packet pp. 4–6 · Class 20",
+       "skim": false,
+       "section": "A. Basic principles"
+      },
+      {
+       "key": "rule-32",
+       "unit": "u5",
+       "kind": "Rule or document",
+       "title": "Federal Rule of Criminal Procedure 32 (Sentencing and judgment)",
+       "meta": "Federal rule · supplement",
+       "src": "Supplement",
+       "skim": false,
+       "section": "A. Basic principles"
+      }
+     ],
+     "cards": [
+      {
+       "key": "williams-ny",
+       "name": "Williams v. New York",
+       "item": "williams-ny"
+      }
+     ]
+    },
+    {
+     "heading": "B. Guideline sentencing",
+     "items": [
+      {
+       "key": "mistretta-note",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on <i>Mistretta</i>",
+       "meta": "U.S. · 1989",
+       "src": "Packet p. 8 · Class 21",
+       "skim": false,
+       "section": "B. Guideline sentencing"
+      },
+      {
+       "key": "booker-remedy-note",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on the <i>Booker</i> Remedial Opinion",
+       "meta": "U.S. · 2005",
+       "src": "Packet pp. 9–10 · Classes 19, 21",
+       "skim": false,
+       "section": "B. Guideline sentencing"
+      },
+      {
+       "key": "adelson",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>United States v. Adelson</i>",
+       "meta": "S.D.N.Y. · 2006",
+       "src": "Packet pp. 11–16 · Class 21",
+       "skim": false,
+       "section": "B. Guideline sentencing"
+      },
+      {
+       "key": "guideline-provisions",
+       "unit": "u5",
+       "kind": "Rule or document",
+       "title": "Guideline provisions (skim)",
+       "meta": "U.S. Sentencing Commission",
+       "src": "Packet pp. 17–35, 37–38 · Classes 20–21",
+       "skim": true,
+       "section": "B. Guideline sentencing"
+      },
+      {
+       "key": "relevant-conduct-note",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on Relevant Conduct",
+       "meta": "Professor's note",
+       "src": "Packet p. 36 · Class 26",
+       "skim": false,
+       "section": "B. Guideline sentencing"
+      }
+     ],
+     "cards": [
+      {
+       "key": "mistretta-v-united-states",
+       "name": "Mistretta v. United States",
+       "item": null,
+       "via": "mistretta-note"
+      },
+      {
+       "key": "u5-united-states-v-booker",
+       "name": "United States v. Booker",
+       "item": null,
+       "via": "booker-remedy-note"
+      },
+      {
+       "key": "adelson",
+       "name": "United States v. Adelson",
+       "item": "adelson"
+      }
+     ]
+    },
+    {
+     "heading": "C. First Step Act",
+     "items": [
+      {
+       "key": "fsa-intro",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "Nellis and Komar, \"The First Step Act: Ending Mass Incarceration in Federal Prisons\"",
+       "meta": "The Sentencing Project · Aug. 2023",
+       "src": "Packet pp. 40–41 · Class 21",
+       "skim": false,
+       "section": "C. First Step Act"
+      },
+      {
+       "key": "compassionate-provisions",
+       "unit": "u5",
+       "kind": "Rule or document",
+       "title": "Compassionate release: provisions",
+       "meta": "Statutes and policy statement",
+       "src": "Packet pp. 42–44",
+       "skim": false,
+       "section": "C. First Step Act"
+      },
+      {
+       "key": "beck",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>United States v. Beck</i>",
+       "meta": "M.D.N.C. · 2019",
+       "src": "Packet pp. 45–51",
+       "skim": false,
+       "section": "C. First Step Act"
+      },
+      {
+       "key": "rutherford-fernandez",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on <i>Rutherford</i> and <i>Fernandez</i>",
+       "meta": "U.S. · 2026",
+       "src": "Packet pp. 52–53",
+       "skim": false,
+       "section": "C. First Step Act"
+      }
+     ],
+     "cards": [
+      {
+       "key": "beck",
+       "name": "United States v. Beck",
+       "item": "beck"
+      },
+      {
+       "key": "rutherford-v-united-states",
+       "name": "Rutherford v. United States",
+       "item": null,
+       "via": "rutherford-fernandez"
+      },
+      {
+       "key": "fernandez-v-united-states",
+       "name": "Fernandez v. United States",
+       "item": null,
+       "via": "rutherford-fernandez"
+      }
+     ]
+    },
+    {
+     "heading": "D. Victims' rights",
+     "items": [
+      {
+       "key": "antrobus",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>United States v. Antrobus</i>",
+       "meta": "10th Cir. · 2008",
+       "src": "Packet pp. 55–56",
+       "skim": false,
+       "section": "D. Victims' rights"
+      }
+     ],
+     "cards": [
+      {
+       "key": "antrobus",
+       "name": "United States v. Antrobus",
+       "item": "antrobus"
+      }
+     ]
+    },
+    {
+     "heading": "E. Cruel and unusual punishment",
+     "items": [
+      {
+       "key": "weems-note",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on <i>Weems v. United States</i>",
+       "meta": "U.S. · 1910",
+       "src": "Packet p. 58",
+       "skim": false,
+       "section": "E. Cruel and unusual punishment"
+      },
+      {
+       "key": "harmelin",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>Harmelin v. Michigan</i>",
+       "meta": "U.S. · 1991",
+       "src": "Packet pp. 59–68 · Class 21",
+       "skim": false,
+       "section": "E. Cruel and unusual punishment"
+      },
+      {
+       "key": "fain",
+       "unit": "u5",
+       "kind": "Case",
+       "title": "<i>State v. Fain</i>",
+       "meta": "Wash. · 1980",
+       "src": "Packet pp. 69–74",
+       "skim": false,
+       "section": "E. Cruel and unusual punishment"
+      },
+      {
+       "key": "punitive-damages-note",
+       "unit": "u5",
+       "kind": "Commentary",
+       "title": "A Note on Punitive Damages",
+       "meta": "Professor's note",
+       "src": "Packet p. 75",
+       "skim": false,
+       "section": "E. Cruel and unusual punishment"
+      }
+     ],
+     "cards": [
+      {
+       "key": "weems-v-united-states",
+       "name": "Weems v. United States",
+       "item": null,
+       "via": "weems-note"
+      },
+      {
+       "key": "harmelin",
+       "name": "Harmelin v. Michigan",
+       "item": "harmelin"
+      },
+      {
+       "key": "fain",
+       "name": "State v. Fain",
+       "item": "fain"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-19",
+     "unit": "u5",
+     "kind": "Lecture",
+     "title": "Class 19: <i>Apprendi</i> to <i>Booker</i>",
+     "meta": "Nov 11, 2026",
+     "src": "Class notes 261111",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-20",
+     "unit": "u5",
+     "kind": "Lecture",
+     "title": "Class 20: Sentencing history and Guidelines calculations",
+     "meta": "Nov 16, 2026",
+     "src": "Class notes 261116",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-21",
+     "unit": "u5",
+     "kind": "Lecture",
+     "title": "Class 21: Guidelines in practice, First Step Act, and the Eighth Amendment",
+     "meta": "Nov 18, 2026",
+     "src": "Class notes 261118",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-26",
+     "unit": "u5",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (sentencing portion)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u5-problems",
+     "unit": "u5",
+     "kind": "Problem set",
+     "title": "Sentencing problems",
+     "meta": "4 parts",
+     "src": "Packet pp. 95–97 · Class 20",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "usc-3553",
+     "unit": "u5",
+     "kind": "Rule or document",
+     "title": "18 U.S.C. § 3553(a): factors in imposing a sentence",
+     "meta": "Federal statute",
+     "src": "Packet p. 91"
+    },
+    {
+     "key": "guidelines-history",
+     "unit": "u5",
+     "kind": "Rule or document",
+     "title": "History of the Federal Sentencing Guidelines; 28 U.S.C. § 994",
+     "meta": "Professor's chronology and statute",
+     "src": "Packet pp. 84–85"
+    },
+    {
+     "key": "williams-clipping",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "\"Dewey Commutes Negro's Death Sentence to Life\"",
+     "meta": "Newspaper clipping · 1949",
+     "src": "Packet p. 6"
+    },
+    {
+     "key": "juror-letter",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Letter from Juror #6 to Judge Roberts",
+     "meta": "May 16, 2008",
+     "src": "Packet pp. 82–83"
+    },
+    {
+     "key": "guideline-severity",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Representative defendants: Guidelines ranges, 1987–2003",
+     "meta": "Chart",
+     "src": "Packet pp. 86–87 · Class 21"
+    },
+    {
+     "key": "table-30",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Sentences relative to the Guidelines range, by circuit and district (FY 2023)",
+     "meta": "U.S. Sentencing Commission data",
+     "src": "Packet pp. 88–90 · Class 21"
+    },
+    {
+     "key": "incarceration-data",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Incarceration data: prison population, supervision, race, women, life sentences, OECD rates",
+     "meta": "Charts",
+     "src": "Packet pp. 76–81 · Class 21"
+    },
+    {
+     "key": "eighth-amendment-chart",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Eighth Amendment proportionality principle (non-capital cases)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 92 · Class 21"
+    },
+    {
+     "key": "rummel-argument",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "Oral argument in <i>Rummel v. Estelle</i> (excerpt)",
+     "meta": "Transcript",
+     "src": "Packet p. 93 · Class 21"
+    },
+    {
+     "key": "holmes-sentence",
+     "unit": "u5",
+     "kind": "Commentary",
+     "title": "\"Elizabeth Holmes' Sentence\"",
+     "meta": "Extra materials · essay",
+     "src": "Extra materials · Class 26"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "num": "Unit 6",
+   "title": "Plea bargaining",
+   "sections": [
+    {
+     "heading": "A. Background",
+     "items": [
+      {
+       "key": "boykin",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>Boykin v. Alabama</i>",
+       "meta": "U.S. · 1969",
+       "src": "Packet §A, pp. 101–102",
+       "skim": false,
+       "section": "A. Background"
+      },
+      {
+       "key": "alford",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>North Carolina v. Alford</i>",
+       "meta": "U.S. · 1970",
+       "src": "Packet §A, pp. 103–104 · Class 21",
+       "skim": false,
+       "section": "A. Background"
+      },
+      {
+       "key": "cross",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>In re Cross</i>",
+       "meta": "Wash. · 2013",
+       "src": "Packet §A, pp. 105–106",
+       "skim": false,
+       "section": "A. Background"
+      },
+      {
+       "key": "werker",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>United States v. Werker</i>",
+       "meta": "2d Cir. · 1976",
+       "src": "Packet §A, pp. 107–109",
+       "skim": false,
+       "section": "A. Background"
+      },
+      {
+       "key": "rule11",
+       "unit": "u6",
+       "kind": "Rule or document",
+       "title": "Fed. R. Crim. P. 11",
+       "meta": "Pleas",
+       "src": "Supplement to §A · Classes 21 and 24",
+       "skim": false,
+       "section": "A. Background"
+      }
+     ],
+     "cards": [
+      {
+       "key": "boykin",
+       "name": "Boykin v. Alabama",
+       "item": "boykin"
+      },
+      {
+       "key": "alford",
+       "name": "North Carolina v. Alford",
+       "item": "alford"
+      },
+      {
+       "key": "cross",
+       "name": "In re Cross",
+       "item": "cross"
+      },
+      {
+       "key": "werker",
+       "name": "United States v. Werker",
+       "item": "werker"
+      }
+     ]
+    },
+    {
+     "heading": "B. Constitutional considerations",
+     "items": [
+      {
+       "key": "early-cases",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on Early Cases",
+       "meta": "Professor's note",
+       "src": "Packet §B, p. 111",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "jackson-brady",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>Jackson</i> and <i>Brady</i>",
+       "meta": "U.S. · 1968, 1970",
+       "src": "Packet §B, pp. 112–115 · Class 22",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "pearce",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>North Carolina v. Pearce</i>",
+       "meta": "U.S. · 1969",
+       "src": "Packet §B, pp. 116–118 · Class 22",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "perry",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>Blackledge v. Perry</i>",
+       "meta": "U.S. · 1974",
+       "src": "Packet §B, p. 119 · Class 22",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "bordenkircher",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>Bordenkircher v. Hayes</i>",
+       "meta": "U.S. · 1978",
+       "src": "Packet §B, pp. 120–122 · Class 22",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "wasman-mccullough",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>Wasman</i> and <i>McCullough</i>",
+       "meta": "U.S. · 1984, 1986",
+       "src": "Packet §B, p. 123",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      },
+      {
+       "key": "goodwin",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. Goodwin</i>",
+       "meta": "U.S. · 1982",
+       "src": "Packet §B, p. 124",
+       "skim": false,
+       "section": "B. Constitutional considerations"
+      }
+     ],
+     "cards": [
+      {
+       "key": "united-states-v-jackson",
+       "name": "United States v. Jackson",
+       "item": null,
+       "via": "jackson-brady"
+      },
+      {
+       "key": "brady-v-united-states",
+       "name": "Brady v. United States",
+       "item": null,
+       "via": "jackson-brady"
+      },
+      {
+       "key": "pearce",
+       "name": "North Carolina v. Pearce",
+       "item": "pearce"
+      },
+      {
+       "key": "blackledge-v-perry",
+       "name": "Blackledge v. Perry",
+       "item": null,
+       "via": "perry"
+      },
+      {
+       "key": "bordenkircher",
+       "name": "Bordenkircher v. Hayes",
+       "item": "bordenkircher"
+      },
+      {
+       "key": "wasman-v-united-states",
+       "name": "Wasman v. United States",
+       "item": null,
+       "via": "wasman-mccullough"
+      },
+      {
+       "key": "texas-v-mccullough",
+       "name": "Texas v. McCullough",
+       "item": null,
+       "via": "wasman-mccullough"
+      },
+      {
+       "key": "united-states-v-goodwin",
+       "name": "United States v. Goodwin",
+       "item": null,
+       "via": "goodwin"
+      }
+     ]
+    },
+    {
+     "heading": "C. Broken promises",
+     "items": [
+      {
+       "key": "santobello",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>Santobello v. New York</i>",
+       "meta": "U.S. · 1971",
+       "src": "Packet §C, pp. 126–127 · Class 24",
+       "skim": false,
+       "section": "C. Broken promises"
+      },
+      {
+       "key": "benchimol",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. Benchimol</i>",
+       "meta": "U.S. · 1985",
+       "src": "Packet §C, p. 128 · Class 24",
+       "skim": false,
+       "section": "C. Broken promises"
+      }
+     ],
+     "cards": [
+      {
+       "key": "santobello",
+       "name": "Santobello v. New York",
+       "item": "santobello"
+      },
+      {
+       "key": "united-states-v-benchimol",
+       "name": "United States v. Benchimol",
+       "item": null,
+       "via": "benchimol"
+      }
+     ]
+    },
+    {
+     "heading": "D. Plea bargaining and Brady",
+     "items": [
+      {
+       "key": "ruiz",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>United States v. Ruiz</i>",
+       "meta": "U.S. · 2002",
+       "src": "Packet §D, pp. 130–131 · Class 24",
+       "skim": false,
+       "section": "D. Plea bargaining and Brady"
+      },
+      {
+       "key": "alvarez",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>Alvarez v. City of Brownsville</i>",
+       "meta": "5th Cir. (en banc) · 2018 · excerpt: Higginson, J., concurring",
+       "src": "Packet §D, p. 132",
+       "skim": false,
+       "section": "D. Plea bargaining and Brady"
+      }
+     ],
+     "cards": [
+      {
+       "key": "ruiz",
+       "name": "United States v. Ruiz",
+       "item": "ruiz"
+      },
+      {
+       "key": "alvarez",
+       "name": "Alvarez v. City of Brownsville",
+       "item": "alvarez"
+      }
+     ]
+    },
+    {
+     "heading": "E. Plea bargaining and ineffective assistance",
+     "items": [
+      {
+       "key": "padilla",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>Padilla v. Kentucky</i>",
+       "meta": "U.S. · 2010",
+       "src": "Packet §E, pp. 134–135 · Class 24",
+       "skim": false,
+       "section": "E. Plea bargaining and ineffective assistance"
+      },
+      {
+       "key": "frye",
+       "unit": "u6",
+       "kind": "Case",
+       "title": "<i>Missouri v. Frye</i>",
+       "meta": "U.S. · 2012",
+       "src": "Packet §E, pp. 136–138 · Class 24",
+       "skim": false,
+       "section": "E. Plea bargaining and ineffective assistance"
+      },
+      {
+       "key": "lafler",
+       "unit": "u6",
+       "kind": "Commentary",
+       "title": "A Note on <i>Lafler v. Cooper</i>",
+       "meta": "U.S. · 2012",
+       "src": "Packet §E, p. 139",
+       "skim": false,
+       "section": "E. Plea bargaining and ineffective assistance"
+      }
+     ],
+     "cards": [
+      {
+       "key": "padilla-v-kentucky",
+       "name": "Padilla v. Kentucky",
+       "item": null,
+       "via": "padilla"
+      },
+      {
+       "key": "frye",
+       "name": "Missouri v. Frye",
+       "item": "frye"
+      },
+      {
+       "key": "lafler-v-cooper",
+       "name": "Lafler v. Cooper",
+       "item": null,
+       "via": "lafler"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-21-rule-11-and-alford-pleas",
+     "unit": "u6",
+     "kind": "Lecture",
+     "title": "Class 21: Rule 11 and <i>Alford</i> pleas",
+     "meta": "Nov 18, 2026 · second half",
+     "src": "Class notes 261118",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-22-is-plea-bargaining-constitutional",
+     "unit": "u6",
+     "kind": "Lecture",
+     "title": "Class 22: Is plea bargaining constitutional?",
+     "meta": "Nov 23, 2026",
+     "src": "Class notes 261123",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-24-the-judge-s-role-broken-promises-disclosure-counsel",
+     "unit": "u6",
+     "kind": "Lecture",
+     "title": "Class 24: The judge's role, broken promises, disclosure, counsel",
+     "meta": "Nov 30, 2026",
+     "src": "Class notes 261130",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "a-introduction",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "A. Introduction",
+     "meta": "5 problems · pp. 178–179",
+     "src": "Packet pp. 178–179",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "b-permissible-inducements",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "B. Permissible inducements",
+     "meta": "5 scenarios · pp. 179–180",
+     "src": "Packet pp. 179–180",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "c-judicial-role",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "C. Judicial role",
+     "meta": "1 problem · p. 180",
+     "src": "Packet p. 180",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "d-broken-promises",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "D. Broken promises",
+     "meta": "4 problems · p. 180",
+     "src": "Packet p. 180",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "e-plea-bargaining-and-brady",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "E. Plea bargaining and <i>Brady</i>",
+     "meta": "4 problems · p. 181",
+     "src": "Packet p. 181",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "f-north-carolina-v-pearce",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "F. <i>North Carolina v. Pearce</i>",
+     "meta": "3 problems · pp. 181–182",
+     "src": "Packet pp. 181–182",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "g-plea-bargaining-and-ineffective-assistance",
+     "unit": "u6",
+     "kind": "Problem set",
+     "title": "G. Plea bargaining and ineffective assistance",
+     "meta": "4 problems · pp. 182–183",
+     "src": "Packet pp. 182–183",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "usam-alford",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "U.S. Attorneys' Manual on <i>Alford</i> pleas",
+     "meta": "DOJ policy",
+     "src": "Packet p. 140"
+    },
+    {
+     "key": "ariz-17-4",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "Ariz. R. Crim. P. 17.4",
+     "meta": "State plea rule · 2023",
+     "src": "Packet p. 142"
+    },
+    {
+     "key": "rahman",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "Plea agreement, <i>United States v. Rahman</i>",
+     "meta": "E.D.N.Y. · 2022 · not in the table of contents",
+     "src": "Packet pp. 159–168"
+    },
+    {
+     "key": "brady-waivers",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "Plea-agreement waivers of disclosure",
+     "meta": "E.D.N.Y. and S.D.N.Y. forms",
+     "src": "Packet p. 169"
+    },
+    {
+     "key": "epstein-npa",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "Epstein non-prosecution agreement",
+     "meta": "S.D. Fla. · 2007",
+     "src": "Packet pp. 170–176 · Class 24"
+    },
+    {
+     "key": "immigration-warnings",
+     "unit": "u6",
+     "kind": "Rule or document",
+     "title": "State laws requiring immigration warnings",
+     "meta": "Cited in <i>Padilla</i>",
+     "src": "Packet p. 177"
+    },
+    {
+     "key": "powell-file",
+     "unit": "u6",
+     "kind": "Commentary",
+     "title": "Background to <i>Jackson</i>, <i>Pearce</i> and <i>Bordenkircher</i>",
+     "meta": "Briefs, news, trial transcript and Justice Powell's case file",
+     "src": "Packet pp. 141–151 · Class 22"
+    },
+    {
+     "key": "plea-rates",
+     "unit": "u6",
+     "kind": "Commentary",
+     "title": "Federal plea and trial rates, FY 2022",
+     "meta": "Statistics · Table 11",
+     "src": "Packet pp. 152–154 · Class 22"
+    },
+    {
+     "key": "baldwin-study",
+     "unit": "u6",
+     "kind": "Commentary",
+     "title": "Study of New York pleas after <i>Baldwin v. New York</i>",
+     "meta": "Empirical study",
+     "src": "Packet pp. 155–156 · Class 22"
+    },
+    {
+     "key": "drug-sentencing",
+     "unit": "u6",
+     "kind": "Commentary",
+     "title": "A Note on Federal Drug Sentencing",
+     "meta": "Professor's note",
+     "src": "Packet p. 157"
+    },
+    {
+     "key": "engelmayer-letter",
+     "unit": "u6",
+     "kind": "Commentary",
+     "title": "Letter to Judge Engelmayer on superseding indictments",
+     "meta": "S.D.N.Y. · 2018",
+     "src": "Packet p. 158 (poor scan)"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "num": "Unit 7",
+   "title": "Double jeopardy",
+   "sections": [
+    {
+     "heading": "A. Reprosecution after a mistrial",
+     "items": [
+      {
+       "key": "somerville",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Illinois v. Somerville</i>",
+       "meta": "U.S. · 1973",
+       "src": "Packet pp. 188–190 · Class 23",
+       "skim": false,
+       "section": "A. Reprosecution after a mistrial"
+      },
+      {
+       "key": "washington",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Arizona v. Washington</i>",
+       "meta": "U.S. · 1978",
+       "src": "Packet pp. 191–193 · Class 23",
+       "skim": false,
+       "section": "A. Reprosecution after a mistrial"
+      },
+      {
+       "key": "allen",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Allen v. United States</i>",
+       "meta": "U.S. · 1896",
+       "src": "Packet p. 194 · Class 23",
+       "skim": false,
+       "section": "A. Reprosecution after a mistrial"
+      },
+      {
+       "key": "kennedy",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Oregon v. Kennedy</i>",
+       "meta": "U.S. · 1982",
+       "src": "Packet pp. 195–197 · Classes 23, 26",
+       "skim": false,
+       "section": "A. Reprosecution after a mistrial"
+      },
+      {
+       "key": "crist-note",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on <i>Crist v. Bretz</i>",
+       "meta": "U.S. · 1978",
+       "src": "Packet p. 187 · Class 23",
+       "skim": false,
+       "section": "A. Reprosecution after a mistrial"
+      }
+     ],
+     "cards": [
+      {
+       "key": "somerville",
+       "name": "Illinois v. Somerville",
+       "item": "somerville"
+      },
+      {
+       "key": "washington",
+       "name": "Arizona v. Washington",
+       "item": "washington"
+      },
+      {
+       "key": "allen",
+       "name": "Allen v. United States",
+       "item": "allen"
+      },
+      {
+       "key": "kennedy",
+       "name": "Oregon v. Kennedy",
+       "item": "kennedy"
+      },
+      {
+       "key": "crist-v-bretz",
+       "name": "Crist v. Bretz",
+       "item": null,
+       "via": "crist-note"
+      }
+     ]
+    },
+    {
+     "heading": "B. Reprosecution after an acquittal",
+     "items": [
+      {
+       "key": "fong-foo",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Fong Foo v. United States</i>",
+       "meta": "U.S. · 1962",
+       "src": "Packet pp. 199–201 · Class 23",
+       "skim": false,
+       "section": "B. Reprosecution after an acquittal"
+      },
+      {
+       "key": "mcelrath-note",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on <i>McElrath</i>",
+       "meta": "U.S. · 2024",
+       "src": "Packet p. 202",
+       "skim": false,
+       "section": "B. Reprosecution after an acquittal"
+      },
+      {
+       "key": "wilson-note",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on <i>United States v. Wilson</i>",
+       "meta": "U.S. · 1975",
+       "src": "Packet p. 203 · Classes 23, 25",
+       "skim": false,
+       "section": "B. Reprosecution after an acquittal"
+      },
+      {
+       "key": "us-v-scott",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>United States v. Scott</i>",
+       "meta": "U.S. · 1978",
+       "src": "Packet pp. 204–206",
+       "skim": false,
+       "section": "B. Reprosecution after an acquittal"
+      }
+     ],
+     "cards": [
+      {
+       "key": "fong-foo",
+       "name": "Fong Foo v. United States",
+       "item": "fong-foo"
+      },
+      {
+       "key": "mcelrath-v-georgia",
+       "name": "McElrath v. Georgia",
+       "item": null,
+       "via": "mcelrath-note"
+      },
+      {
+       "key": "united-states-v-wilson",
+       "name": "United States v. Wilson",
+       "item": null,
+       "via": "wilson-note"
+      },
+      {
+       "key": "us-v-scott",
+       "name": "United States v. Scott",
+       "item": "us-v-scott"
+      }
+     ]
+    },
+    {
+     "heading": "C. Reprosecution after a reversal of a conviction",
+     "items": [
+      {
+       "key": "ball-burks-lockhart",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on <i>Ball</i>, <i>Burks</i> and <i>Lockhart</i>",
+       "meta": "U.S. · 1896, 1978, 1988",
+       "src": "Packet pp. 208–209 · Class 23",
+       "skim": false,
+       "section": "C. Reprosecution after a reversal of a conviction"
+      },
+      {
+       "key": "smith-2023-dj",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Smith v. United States</i> (2023)",
+       "meta": "U.S. · 2023",
+       "src": "Packet pp. 210–216 · Classes 23, 26",
+       "skim": false,
+       "section": "C. Reprosecution after a reversal of a conviction"
+      }
+     ],
+     "cards": [
+      {
+       "key": "united-states-v-ball",
+       "name": "United States v. Ball",
+       "item": null,
+       "via": "ball-burks-lockhart"
+      },
+      {
+       "key": "burks-v-united-states",
+       "name": "Burks v. United States",
+       "item": null,
+       "via": "ball-burks-lockhart"
+      },
+      {
+       "key": "lockhart-v-nelson",
+       "name": "Lockhart v. Nelson",
+       "item": null,
+       "via": "ball-burks-lockhart"
+      },
+      {
+       "key": "smith-2023-dj",
+       "name": "Smith v. United States (2023)",
+       "item": "smith-2023-dj"
+      }
+     ]
+    },
+    {
+     "heading": "D. Multiple punishment",
+     "items": [
+      {
+       "key": "missouri-hunter",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Missouri v. Hunter</i>",
+       "meta": "U.S. · 1983",
+       "src": "Packet pp. 218–220",
+       "skim": false,
+       "section": "D. Multiple punishment"
+      },
+      {
+       "key": "barrett-note",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on <i>Barrett v. United States</i>",
+       "meta": "U.S. · 2026",
+       "src": "Packet p. 221",
+       "skim": false,
+       "section": "D. Multiple punishment"
+      }
+     ],
+     "cards": [
+      {
+       "key": "missouri-hunter",
+       "name": "Missouri v. Hunter",
+       "item": "missouri-hunter"
+      },
+      {
+       "key": "barrett-v-united-states",
+       "name": "Barrett v. United States",
+       "item": null,
+       "via": "barrett-note"
+      }
+     ]
+    },
+    {
+     "heading": "E. Double jeopardy and joinder",
+     "items": [
+      {
+       "key": "harris-oklahoma",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Harris v. Oklahoma</i>",
+       "meta": "U.S. · 1977",
+       "src": "Packet p. 223",
+       "skim": false,
+       "section": "E. Double jeopardy and joinder"
+      },
+      {
+       "key": "ashe",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Ashe v. Swenson</i>",
+       "meta": "U.S. · 1970",
+       "src": "Packet pp. 224–226",
+       "skim": false,
+       "section": "E. Double jeopardy and joinder"
+      },
+      {
+       "key": "harris-washington",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Harris v. Washington</i>",
+       "meta": "U.S. · 1971",
+       "src": "Packet pp. 227–228",
+       "skim": false,
+       "section": "E. Double jeopardy and joinder"
+      },
+      {
+       "key": "currier",
+       "unit": "u7",
+       "kind": "Case",
+       "title": "<i>Currier v. Virginia</i> (Gorsuch, J., plurality excerpt)",
+       "meta": "U.S. · 2018",
+       "src": "Packet pp. 229–230",
+       "skim": false,
+       "section": "E. Double jeopardy and joinder"
+      }
+     ],
+     "cards": [
+      {
+       "key": "harris-oklahoma",
+       "name": "Harris v. Oklahoma",
+       "item": "harris-oklahoma"
+      },
+      {
+       "key": "ashe",
+       "name": "Ashe v. Swenson",
+       "item": "ashe"
+      },
+      {
+       "key": "harris-washington",
+       "name": "Harris v. Washington",
+       "item": "harris-washington"
+      },
+      {
+       "key": "currier",
+       "name": "Currier v. Virginia (Gorsuch, J., plurality excerpt)",
+       "item": "currier"
+      }
+     ]
+    },
+    {
+     "heading": "F. Reprosecution by a different sovereign",
+     "items": [
+      {
+       "key": "dual-sovereignty-note",
+       "unit": "u7",
+       "kind": "Commentary",
+       "title": "A Note on the Dual Sovereignty Doctrine",
+       "meta": "Professor's note",
+       "src": "Packet p. 232",
+       "skim": false,
+       "section": "F. Reprosecution by a different sovereign"
+      }
+     ],
+     "cards": []
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-23",
+     "unit": "u7",
+     "kind": "Lecture",
+     "title": "Class 23: Double jeopardy (recorded)",
+     "meta": "Nov 27, 2026",
+     "src": "Class notes 261127",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-26-u7",
+     "unit": "u7",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (double jeopardy points)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u7-problems",
+     "unit": "u7",
+     "kind": "Problem set",
+     "title": "Double jeopardy problems",
+     "meta": "5 parts",
+     "src": "Packet pp. 242–245 · Class 23",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "third-circuit-deadlock",
+     "unit": "u7",
+     "kind": "Rule or document",
+     "title": "Third Circuit model deadlock instruction",
+     "meta": "Model jury instruction",
+     "src": "Packet pp. 234–235 · Class 23"
+    },
+    {
+     "key": "usc-3731",
+     "unit": "u7",
+     "kind": "Rule or document",
+     "title": "18 U.S.C. § 3731 (appeal by the United States)",
+     "meta": "Federal statute",
+     "src": "Packet p. 236 · Class 23"
+    },
+    {
+     "key": "kennedy-state-note",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "A Note on State Law (<i>State v. Kennedy</i> on remand)",
+     "meta": "Or. · 1983",
+     "src": "Packet p. 197 · Class 23"
+    },
+    {
+     "key": "dj-case-chart",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "Double jeopardy cases (chart)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 233 · Class 23"
+    },
+    {
+     "key": "russian-juries",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "Paul, \"Twelve not-so-angry Russians\"",
+     "meta": "Magazine article",
+     "src": "Packet pp. 237–238"
+    },
+    {
+     "key": "england-retrial",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "\"Try, Try Again\": England's double jeopardy reform",
+     "meta": "Magazine article",
+     "src": "Packet p. 239 · Class 23"
+    },
+    {
+     "key": "hung-jury-rates",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "Federal hung jury rates, 1980–1997 (chart)",
+     "meta": "Chart",
+     "src": "Packet p. 240"
+    },
+    {
+     "key": "successive-prosecution-chart",
+     "unit": "u7",
+     "kind": "Commentary",
+     "title": "Successive prosecution: what is the \"same offense\" (chart)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 241"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "num": "Unit 8",
+   "title": "Appeals",
+   "sections": [
+    {
+     "heading": "Appeals",
+     "items": [
+      {
+       "key": "appeals-history-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on the History of Criminal Appeals",
+       "meta": "Professor's note",
+       "src": "Packet p. 248 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "right-to-appeal-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on the \"Right to Appeal\"",
+       "meta": "Professor's note",
+       "src": "Packet p. 249 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "interlocutory-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on Interlocutory Appeals",
+       "meta": "Professor's note",
+       "src": "Packet p. 250 · Classes 25, 26",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "midland",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Midland Asphalt Corp. v. United States</i>",
+       "meta": "U.S. · 1989",
+       "src": "Packet pp. 250–251 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "olano",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>United States v. Olano</i>",
+       "meta": "U.S. · 1993",
+       "src": "Packet pp. 253–257 · Classes 25, 26",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "kotteakos-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on <i>Kotteakos v. United States</i>",
+       "meta": "U.S. · 1946",
+       "src": "Packet p. 258 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "chapman",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Chapman v. California</i>",
+       "meta": "U.S. · 1967",
+       "src": "Packet pp. 259–260 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "harrington",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Harrington v. California</i>",
+       "meta": "U.S. · 1969",
+       "src": "Packet pp. 261–263",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "sullivan-louisiana",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Sullivan v. Louisiana</i>",
+       "meta": "U.S. · 1993",
+       "src": "Packet pp. 264–265 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "neder",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Neder v. United States</i>",
+       "meta": "U.S. · 1999",
+       "src": "Packet pp. 266–268 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "weaver",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Weaver v. Massachusetts</i> (excerpt)",
+       "meta": "U.S. · 2017",
+       "src": "Packet p. 269 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "public-trial-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on the Public Trial Right",
+       "meta": "Professor's note",
+       "src": "Packet p. 270 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "dominguez-benitez",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>United States v. Dominguez Benitez</i> (Scalia, J., concurring)",
+       "meta": "U.S. · 2004",
+       "src": "Packet p. 271",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "griffith",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Griffith v. Kentucky</i>",
+       "meta": "U.S. · 1987",
+       "src": "Packet pp. 272–275 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "hunter-2026",
+       "unit": "u8",
+       "kind": "Case",
+       "title": "<i>Hunter v. United States</i>",
+       "meta": "U.S. · 2026",
+       "src": "Packet pp. 276–287 · Classes 25, 26",
+       "skim": false,
+       "section": "Appeals"
+      },
+      {
+       "key": "class-note",
+       "unit": "u8",
+       "kind": "Commentary",
+       "title": "A Note on <i>Class</i> and the <i>Blackledge</i>-<i>Menna</i> Doctrine",
+       "meta": "U.S. · 2018",
+       "src": "Packet p. 288 · Class 25",
+       "skim": false,
+       "section": "Appeals"
+      }
+     ],
+     "cards": [
+      {
+       "key": "midland",
+       "name": "Midland Asphalt Corp. v. United States",
+       "item": "midland"
+      },
+      {
+       "key": "olano",
+       "name": "United States v. Olano",
+       "item": "olano"
+      },
+      {
+       "key": "kotteakos-v-united-states",
+       "name": "Kotteakos v. United States",
+       "item": null,
+       "via": "kotteakos-note"
+      },
+      {
+       "key": "chapman",
+       "name": "Chapman v. California",
+       "item": "chapman"
+      },
+      {
+       "key": "harrington",
+       "name": "Harrington v. California",
+       "item": "harrington"
+      },
+      {
+       "key": "sullivan-louisiana",
+       "name": "Sullivan v. Louisiana",
+       "item": "sullivan-louisiana"
+      },
+      {
+       "key": "neder",
+       "name": "Neder v. United States",
+       "item": "neder"
+      },
+      {
+       "key": "weaver",
+       "name": "Weaver v. Massachusetts (excerpt)",
+       "item": "weaver"
+      },
+      {
+       "key": "dominguez-benitez",
+       "name": "United States v. Dominguez Benitez (Scalia, J., concurring)",
+       "item": "dominguez-benitez"
+      },
+      {
+       "key": "griffith",
+       "name": "Griffith v. Kentucky",
+       "item": "griffith"
+      },
+      {
+       "key": "hunter-2026",
+       "name": "Hunter v. United States",
+       "item": "hunter-2026"
+      },
+      {
+       "key": "class-v-united-states",
+       "name": "Class v. United States",
+       "item": null,
+       "via": "class-note"
+      }
+     ]
+    }
+   ],
+   "lectures": [
+    {
+     "key": "class-25-u8",
+     "unit": "u8",
+     "kind": "Lecture",
+     "title": "Class 25: Appeals",
+     "meta": "Dec 2, 2026",
+     "src": "Class notes 261202",
+     "section": null,
+     "skim": false
+    },
+    {
+     "key": "class-26-u8",
+     "unit": "u8",
+     "kind": "Lecture",
+     "title": "Class 26: Review session (appeals points)",
+     "meta": "Dec 7, 2026",
+     "src": "Class notes 261207",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u8-problems",
+     "unit": "u8",
+     "kind": "Problem set",
+     "title": "Appellate review problems",
+     "meta": "5 parts",
+     "src": "Packet pp. 290–292 · Class 25",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "rule-52",
+     "unit": "u8",
+     "kind": "Rule or document",
+     "title": "Federal Rule of Criminal Procedure 52",
+     "meta": "Federal rule",
+     "src": "Packet p. 253 (quoted in <i>Olano</i>) · Class 25"
+    },
+    {
+     "key": "retroactivity-note",
+     "unit": "u8",
+     "kind": "Commentary",
+     "title": "A Note on Retroactivity",
+     "meta": "Professor's note",
+     "src": "Packet p. 252 · Class 25"
+    },
+    {
+     "key": "calhoun-excerpt",
+     "unit": "u8",
+     "kind": "Commentary",
+     "title": "Calhoun, \"Waiver of the Right to Appeal\" (transcript excerpt)",
+     "meta": "23 Hastings Const. L.Q. 127 (1995)",
+     "src": "Packet p. 289"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "num": "Unit 9",
+   "title": "Habeas",
+   "sections": [],
+   "lectures": [
+    {
+     "key": "u9-class-25",
+     "unit": "u9",
+     "kind": "Lecture",
+     "title": "Class 25: Retroactivity (habeas not covered)",
+     "meta": "Dec 2, 2026",
+     "src": "Class notes 261130, 261202",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "problems": [
+    {
+     "key": "u9-problems",
+     "unit": "u9",
+     "kind": "Problem set",
+     "title": "Habeas corpus problems",
+     "meta": "22 problems",
+     "src": "Packet pp. 339–343",
+     "section": null,
+     "skim": false
+    }
+   ],
+   "held": [
+    {
+     "key": "stone-powell",
+     "unit": "u9",
+     "kind": "Case",
+     "title": "<i>Stone v. Powell</i>",
+     "meta": "U.S. · 1976",
+     "src": "Packet pp. 302–304"
+    },
+    {
+     "key": "herrera",
+     "unit": "u9",
+     "kind": "Case",
+     "title": "<i>Herrera v. Collins</i>",
+     "meta": "U.S. · 1993",
+     "src": "Packet pp. 306–307"
+    },
+    {
+     "key": "sykes",
+     "unit": "u9",
+     "kind": "Case",
+     "title": "<i>Wainwright v. Sykes</i>",
+     "meta": "U.S. · 1977",
+     "src": "Packet pp. 314–318"
+    },
+    {
+     "key": "renico",
+     "unit": "u9",
+     "kind": "Case",
+     "title": "<i>Renico v. Lett</i>",
+     "meta": "U.S. · 2010",
+     "src": "Packet pp. 328–330"
+    },
+    {
+     "key": "u9-aedpa-text",
+     "unit": "u9",
+     "kind": "Rule or document",
+     "title": "The federal habeas statute: 28 U.S.C. §§ 2244 and 2254 (AEDPA)",
+     "meta": "Federal statute",
+     "src": "Packet pp. 295, 300–301, 310, 323, 331–333"
+    },
+    {
+     "key": "u9-state-postconviction",
+     "unit": "u9",
+     "kind": "Rule or document",
+     "title": "State post-conviction statutes: N.Y. CPL § 440.10 and Fla. Stat. § 924.051",
+     "meta": "State statutes",
+     "src": "Packet p. 338"
+    },
+    {
+     "key": "u9-early-history",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Habeas early history (and Judge Reinhardt's epigraph)",
+     "meta": "Professor's note",
+     "src": "Packet pp. 294–295"
+    },
+    {
+     "key": "u9-road",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "The road to federal habeas",
+     "meta": "Professor's chart",
+     "src": "Packet p. 296"
+    },
+    {
+     "key": "u9-rationales",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Rationales of habeas",
+     "meta": "Professor's note",
+     "src": "Packet p. 297"
+    },
+    {
+     "key": "u9-warren-court",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Federal habeas and the Warren Court",
+     "meta": "Professor's note",
+     "src": "Packet pp. 298–299"
+    },
+    {
+     "key": "u9-preliminaries",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Some preliminaries: custody, counsel, timeliness, venue and remedy",
+     "meta": "Professor's note",
+     "src": "Packet pp. 300–301"
+    },
+    {
+     "key": "u9-kimmelman-withrow",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on <i>Kimmelman</i> and <i>Withrow</i>",
+     "meta": "U.S. · 1986, 1993",
+     "src": "Packet p. 305"
+    },
+    {
+     "key": "u9-retroactivity",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on Retroactivity and Habeas Review",
+     "meta": "Professor's note",
+     "src": "Packet pp. 308–309 · Class 25"
+    },
+    {
+     "key": "u9-exhaustion",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on Exhaustion",
+     "meta": "Professor's note",
+     "src": "Packet pp. 310–311"
+    },
+    {
+     "key": "u9-procedural-default",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Procedural default: elements, Brennan's lecture and Rehnquist's memo",
+     "meta": "Professor's note",
+     "src": "Packet pp. 312–314"
+    },
+    {
+     "key": "u9-cause-prejudice",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on \"Cause\" and \"Prejudice\"",
+     "meta": "Professor's note",
+     "src": "Packet pp. 319–322"
+    },
+    {
+     "key": "u9-deference",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on § 2254(d) and Deference",
+     "meta": "Professor's note",
+     "src": "Packet pp. 323–327"
+    },
+    {
+     "key": "u9-factual-findings",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on factual findings",
+     "meta": "Professor's note",
+     "src": "Packet pp. 330–331"
+    },
+    {
+     "key": "u9-harmless-error",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on harmless error",
+     "meta": "Professor's note",
+     "src": "Packet pp. 331–332"
+    },
+    {
+     "key": "u9-successive",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on successive petitions",
+     "meta": "Professor's note",
+     "src": "Packet pp. 332–333"
+    },
+    {
+     "key": "u9-negative-equity",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "\"Negative habeas equity\"",
+     "meta": "Professor's note",
+     "src": "Packet pp. 333–334"
+    },
+    {
+     "key": "u9-loper-bright",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "A Note on <i>Loper Bright</i> and habeas deference",
+     "meta": "Professor's note",
+     "src": "Packet p. 334"
+    },
+    {
+     "key": "u9-coa-statistics",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Appeals from denial of habeas, and some statistics",
+     "meta": "Professor's note",
+     "src": "Packet pp. 335–336"
+    },
+    {
+     "key": "u9-hurdles",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Procedural hurdles and merits review (checklist)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 337"
+    },
+    {
+     "key": "u9-chart",
+     "unit": "u9",
+     "kind": "Commentary",
+     "title": "Warren Court versus counter-revolution (chart)",
+     "meta": "Professor's chart",
+     "src": "Packet p. 338"
+    }
+   ]
+  }
+ ]
+}

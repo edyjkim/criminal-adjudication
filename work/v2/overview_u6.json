@@ -1,0 +1,42 @@
+{
+ "id": "u6",
+ "lede": "About 97 percent of criminal cases end in a guilty plea, in which the defendant gives up a trial for a concession such as a lower charge or sentence. The class kept asking whether offering leniency for a plea penalizes the right to trial, and the professor's answer was that <i>Bordenkircher v. Hayes</i> effectively shielded plea bargaining from challenge.",
+ "covers": [
+  {
+   "head": "A valid plea",
+   "text": "<i>North Carolina v. Alford</i> allows a judge to accept a guilty plea from a defendant who denies guilt, if the plea is voluntary and intelligent and the record shows strong evidence of guilt. Rule 11 requires the judge to question the defendant in open court about the rights given up, the charge, the possible punishment and the facts."
+  },
+  {
+   "head": "Pressure to plead",
+   "text": "<i>United States v. Jackson</i> struck down a death penalty provision that deterred defendants from demanding a jury trial. In <i>Bordenkircher</i>, the prosecutor threatened a charge carrying life if Hayes went to trial, and the Court found no due process violation because Hayes was free to reject the offer."
+  },
+  {
+   "head": "Vindictiveness",
+   "text": "<i>North Carolina v. Pearce</i> forbids a harsher sentence after a retrial to punish a defendant for winning an appeal."
+  },
+  {
+   "head": "Broken promises",
+   "text": "Under <i>Santobello v. New York</i>, a prosecutor's promise that induced a plea must be kept, even if it was broken by mistake."
+  },
+  {
+   "head": "Disclosure and counsel",
+   "text": "<i>United States v. Ruiz</i> held that impeachment evidence need not be disclosed before a plea. Counsel must advise on clear deportation consequences (<i>Padilla v. Kentucky</i>) and must pass on formal plea offers (<i>Missouri v. Frye</i>)."
+  }
+ ],
+ "questions": [
+  "Does the Constitution require the prosecution to disclose impeachment information about its witnesses before a defendant pleads guilty?",
+  "Is a prosecutor's broken plea promise excused if the sentencing judge says the prosecutor's recommendation did not influence the sentence?",
+  "Is it ineffective assistance of counsel to let a formal plea offer expire without telling the client about it?"
+ ],
+ "sources": {
+  "lede": "Class 21 notes; Class 22 notes; Unit 6 packet pp. 112, 120-121, 136",
+  "covers.0": "Class 21 notes; Class 24 notes; Unit 6 packet pp. 101-104, 107-109",
+  "covers.1": "Class 22 notes; Unit 6 packet pp. 112-114; Unit 6 packet pp. 120-122",
+  "covers.2": "Class 22 notes; Unit 6 packet pp. 116-119, 123",
+  "covers.3": "Class 24 notes; Unit 6 packet pp. 126-128",
+  "covers.4": "Class 24 notes; Class 26 notes; Unit 6 packet pp. 130-132; Unit 6 packet pp. 134-139",
+  "questions.0": "Class 26 notes (sample true/false 3); Unit 6 packet pp. 130-131",
+  "questions.1": "Class 24 notes; Unit 6 packet pp. 126-127",
+  "questions.2": "Class 24 notes; Unit 6 packet p. 137"
+ }
+}

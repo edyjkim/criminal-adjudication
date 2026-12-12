@@ -1,0 +1,38 @@
+{
+ "betts": {
+  "summary": "Too poor to hire a lawyer, Betts asked a Maryland court to appoint one for his robbery trial, was refused, and was convicted and sentenced to eight years. The Court held that due process requires states to appoint counsel only when \"special circumstances\" would make a trial without one fundamentally unfair, and found none for a man of ordinary intelligence facing a simple alibi issue. <i>Gideon v. Wainwright</i> overruled it in 1963.",
+  "source": "Unit 3 packet pp. 263-265; Class 12 notes"
+ },
+ "gideon": {
+  "summary": "Florida refused to appoint a lawyer for Gideon, charged with a felony (a serious crime) for breaking into a poolroom, and he was convicted after defending himself. Overruling <i>Betts v. Brady</i>, the Court held that a state must provide a lawyer to a felony defendant too poor to hire one, because without counsel he cannot be assured a fair trial. Justice Black, who had dissented in <i>Betts</i>, wrote the opinion.",
+  "source": "Unit 3 packet pp. 263-267; Class 12 notes"
+ },
+ "douglas": {
+  "summary": "California's appeals court refused counsel to two indigent defendants (too poor to hire a lawyer) after deciding from the record alone that a lawyer would not help. The Court held that this discriminated against the poor, and that a state must provide counsel for the first appeal as of right, the one appeal every convicted defendant may take. Decided the same day as <i>Gideon v. Wainwright</i>, it rested on equal protection, not the Sixth Amendment.",
+  "source": "Unit 3 packet pp. 268-269; Class 12 notes"
+ },
+ "scott": {
+  "summary": "Scott, tried without a lawyer for shoplifting, which carried up to a year in jail, received only a $50 fine. The Court held that an indigent defendant (one too poor to hire a lawyer) charged with a misdemeanor (a lesser crime) gets appointed counsel only if actually sentenced to jail, not merely because jail is authorized. The professor called this rule backward-looking: counsel must be appointed before trial, but the test turns on the later sentence.",
+  "source": "Unit 3 packet pp. 270-271; Class 12 notes; Class 26 notes"
+ },
+ "faretta": {
+  "summary": "Weeks before trial, Faretta clearly asked to represent himself, but the California judge forced a public defender on him. The Court held that a defendant may conduct his own defense if he knowingly and intelligently gives up counsel, and that he should be warned of the dangers of doing so. His lack of technical legal knowledge did not matter to whether his choice was knowing.",
+  "source": "Unit 3 packet pp. 282-283; Class 13 notes; Class 26 notes (sample true/false 7)"
+ },
+ "strickland": {
+  "summary": "Washington pleaded guilty to three murders, and his lawyer, feeling hopeless, sought no character witnesses or psychiatric evidence before the death-penalty sentencing. The Court held that a defendant claiming ineffective assistance must prove both deficient performance (below an objective standard of reasonableness) and prejudice (a reasonable probability of a different result), and found neither here. A reasonable probability is less than \"more likely than not,\" as the review session's sample true-or-false question stressed.",
+  "source": "Unit 3 packet pp. 289-294; Class 13 notes; Class 26 notes (sample true/false 6)"
+ },
+ "hinton": {
+  "summary": "Hinton's death-penalty murder trial turned on bullet-matching evidence, and his lawyer kept an expert he knew was inadequate because he wrongly believed state law capped expert funding at $1,000. The Court held that this ignorance of a basic point of law was deficient performance under <i>Strickland v. Washington</i>, and sent the case back to decide prejudice. The professor stressed the narrow ground: the Court did not hold that hiring a weak expert is itself deficient.",
+  "source": "Unit 3 packet pp. 297-300; Class 13 notes"
+ },
+ "muniz": {
+  "summary": "A juror swore that Muniz's lawyer fell asleep during part of the prosecutor's questioning of Muniz on the stand. The Sixth Circuit found the sleeping deficient but denied relief, because the evidence against Muniz was overwhelming and there was no reasonable probability of a different result. The professor used it to illustrate Justice Marshall's criticism of <i>Strickland v. Washington</i>: even plainly poor lawyering brings no relief without prejudice.",
+  "source": "Unit 3 packet pp. 301-302; Class 13 notes"
+ },
+ "mccoy": {
+  "summary": "In a death-penalty murder trial, McCoy insisted he was innocent, but his lawyer told the jury McCoy was guilty, hoping to avoid a death sentence. The Court held that the defendant, not counsel, decides the objective of the defense, so counsel may not admit guilt over the defendant's express objection. The class listed the other decisions that belong to the defendant: whether to plead guilty, waive a jury, testify and appeal.",
+  "source": "Unit 3 packet pp. 311-313, 333; Class 13 notes"
+ }
+}

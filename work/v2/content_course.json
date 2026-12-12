@@ -1,0 +1,81 @@
+{
+  "_note": "Course-level Overview and Key themes. Sources: the syllabus tables of contents and the class notes (themes: Class 26 review session, with Classes 4, 9, 15 and 25). Section prose rules apply: name only main cases.",
+  "overview": {
+    "lead": "Criminal adjudication is the law that governs a criminal case from arrest to final judgment: how a person is held, charged, defended, tried, sentenced and convicted, and how a conviction is reviewed. Most of it comes from the Bill of Rights, read through the Supreme Court’s cases, and from the Federal Rules of Criminal Procedure, which govern federal prosecutions. The units follow a case in that order.",
+    "units": [
+      [
+        "intro",
+        "Which Bill of Rights guarantees bind the states through the Fourteenth Amendment’s Due Process Clause, a process called incorporation."
+      ],
+      [
+        "u1",
+        "Whether an arrested person goes free before trial: the purpose of bail, its limits, and detention of a defendant found dangerous."
+      ],
+      [
+        "u2",
+        "How a case is charged: the prosecutor’s discretion, the grand jury that screens charges, the indictment, the joining of charges and defendants, and the place of trial."
+      ],
+      [
+        "u3",
+        "The right to a lawyer: when the state must pay for one, the right to go without one, what makes a lawyer’s help ineffective, and which decisions belong to the client."
+      ],
+      [
+        "u4",
+        "The rights at trial: discovery of evidence, a speedy trial, a jury and how it is chosen, proof beyond a reasonable doubt, the facts a jury must find, and the right to remain silent."
+      ],
+      [
+        "u5",
+        "How a sentence is set: the information a judge may use, the federal Sentencing Guidelines, and the Eighth Amendment’s limit on harsh sentences."
+      ],
+      [
+        "u6",
+        "How most cases end, by a guilty plea: what makes a plea valid, the limits on the government’s bargaining, broken promises, and a lawyer’s duties in plea talks."
+      ],
+      [
+        "u7",
+        "When the Double Jeopardy Clause bars a second trial or a second punishment for the same offense."
+      ],
+      [
+        "u8",
+        "Review of a conviction on appeal: the errors a court will correct, the errors it will forgive as harmless, and waivers of the right to appeal."
+      ],
+      [
+        "u9",
+        "Habeas corpus, the later challenge to a conviction in a separate proceeding, and whether new rules reach old cases."
+      ]
+    ],
+    "source": "Syllabus tables of contents (Units 1–4 and 5–9); Class 1 notes"
+  },
+  "themes": [
+    {
+      "title": "The remedy shapes the right",
+      "text": "When the only remedy for a violation is drastic, courts tend to define the right narrowly. Selective prosecution is the clearest case: the remedy is dismissal of the charges, and <a class=\"goto\" href=\"#c-armstrong\"><i>United States v. Armstrong</i></a> makes the claim very hard to prove, and even hard to get discovery for. The only remedy for a denial of a speedy trial is dismissal with prejudice, which ends the case for good; a shorter sentence is not enough. That severity may make courts reluctant to find a violation, and <a class=\"goto\" href=\"#c-barker\"><i>Barker v. Wingo</i></a> sets no fixed deadline, only a four-factor balancing test. Harmless error works the same way from the other side. <a class=\"goto\" href=\"#c-chapman\"><i>Chapman v. California</i></a> let courts affirm despite a constitutional error that did not affect the verdict, which made new rights cheaper to recognize.",
+      "source": "Class 15, 25 and 26 notes; Unit 4 packet (Barker)"
+    },
+    {
+      "title": "The prosecutor’s intent often decides the question",
+      "text": "Many rules on prosecutors turn on why the prosecutor acted, not on what happened objectively. A selective-prosecution claim requires a discriminatory purpose (<a class=\"goto\" href=\"#c-armstrong\"><i>Armstrong</i></a>). A peremptory strike, which removes a juror without giving a reason, is unconstitutional if it was based on race (<a class=\"goto\" href=\"#c-batson\"><i>Batson v. Kentucky</i></a>). Losing evidence violates due process only if the police acted in bad faith (<a class=\"goto\" href=\"#c-youngblood\"><i>Arizona v. Youngblood</i></a>). And a retrial after a mistrial the defendant requested is barred only if the prosecutor meant to goad the defendant into asking for it (<a class=\"goto\" href=\"#c-kennedy\"><i>Oregon v. Kennedy</i></a>).",
+      "source": "Class 26 notes"
+    },
+    {
+      "title": "Revolution and counter-revolution",
+      "text": "The Warren Court of the 1960s greatly expanded defendants’ rights, and later Courts often narrowed them without overruling them. <a class=\"goto\" href=\"#c-gideon\"><i>Gideon v. Wainwright</i></a> overruled <a class=\"goto\" href=\"#c-betts\"><i>Betts v. Brady</i></a> and required states to appoint counsel in felony cases. <a class=\"goto\" href=\"#c-bruton\"><i>Bruton v. United States</i></a> held that a limiting instruction cannot cure the use of a non-testifying co-defendant’s confession that names the defendant. <a class=\"goto\" href=\"#c-samia\"><i>Samia v. United States</i></a> later held that a confession redacted so that it does not obviously point to the defendant, given with a limiting instruction, is enough. The Warren Court also limited its own revolution: it adopted harmless error in <a class=\"goto\" href=\"#c-chapman\"><i>Chapman</i></a> and denied many new rules retroactive effect, so that new rights would not free large numbers of prisoners.",
+      "source": "Class 9, 25 and 26 notes"
+    },
+    {
+      "title": "Trust in juries and limiting instructions",
+      "text": "A limiting instruction tells the jury to use a piece of evidence only for one purpose, or against only one defendant. Much of the law of joint trials rests on the assumption that jurors follow such instructions. <a class=\"goto\" href=\"#c-zafiro\"><i>Zafiro v. United States</i></a> allows defendants with conflicting defenses to be tried together unless the joint trial causes serious prejudice, relying on instructions to keep the evidence separate. <a class=\"goto\" href=\"#c-samia\"><i>Samia</i></a> extends that trust to redacted confessions. <a class=\"goto\" href=\"#c-bruton\"><i>Bruton</i></a> and <a class=\"goto\" href=\"#c-gray\"><i>Gray v. Maryland</i></a> mark the limit: an instruction does not cure a confession that names the defendant or obviously points to the defendant through blanks or the word “deleted.”",
+      "source": "Class 10 and 26 notes"
+    },
+    {
+      "title": "Deference to the prosecutor where no clear rule exists",
+      "text": "Courts stay out of prosecutorial choices that resist clear legal standards. No federal court will order a prosecutor to bring charges, because there is no workable standard for judging a decision not to prosecute. <a class=\"goto\" href=\"#c-batchelder\"><i>United States v. Batchelder</i></a> lets a prosecutor choose between two statutes that cover the same conduct but carry different penalties. <a class=\"goto\" href=\"#c-bordenkircher\"><i>Bordenkircher v. Hayes</i></a> lets a prosecutor threaten a more serious charge to induce a guilty plea and carry out the threat when the defendant refuses. The limits that remain turn mostly on the prosecutor’s purpose, such as charging based on race.",
+      "source": "Class 4, 22 and 26 notes"
+    },
+    {
+      "title": "Same clause, different lines",
+      "text": "The Sixth Amendment gives the jury right and the counsel right in the same clause, yet the Court measures them differently. The jury right turns on the punishment the law authorizes for each offense: an offense punishable by six months or less is petty, and the maximums of several petty offenses are not added together (<a class=\"goto\" href=\"#c-lewis-v-united-states\"><i>Lewis v. United States</i></a>). The right to appointed counsel in a misdemeanor case turns instead on the punishment actually imposed: a defendant without counsel may be fined but not jailed (<a class=\"goto\" href=\"#c-scott\"><i>Scott v. Illinois</i></a>). The jury rule looks forward to what the law allows; the counsel rule looks back from the sentence actually given.",
+      "source": "Class 13, 16 and 26 notes"
+    }
+  ]
+}

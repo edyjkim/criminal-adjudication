@@ -1,0 +1,676 @@
+{
+ "part": "p2-u2-abc",
+ "output": "work/v2/parts/p2-u2-abc.json",
+ "units": [
+  {
+   "unit": "u2",
+   "unit_title": "The charging decision",
+   "class_notes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "packets": [
+    "OCR text/Unit 2 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 2 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Abouammo v. United States",
+    "Bank of Nova Scotia v. United States",
+    "Bruton v. United States",
+    "Gray v. Maryland",
+    "Russell v. United States",
+    "Samia v. United States",
+    "Stirone v. United States",
+    "United States v. Armstrong",
+    "United States v. Batchelder",
+    "United States v. Cabrales",
+    "United States v. Calandra",
+    "United States v. Mechanik",
+    "United States v. Resendiz-Ponce",
+    "United States v. Rodriguez-Moreno",
+    "United States v. Williams",
+    "Zafiro v. United States"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "Prosecutorial discretion",
+     "type": "parent",
+     "children": [
+      "A.1",
+      "A.2"
+     ],
+     "needs": [
+      "summary",
+      "source"
+     ]
+    },
+    {
+     "code": "A.1",
+     "title": "Prosecutorial discretion: general principles",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "A.2",
+     "title": "Selective prosecution",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "Grand jury screening",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "jackson-prosecutor",
+     "kind": "Commentary",
+     "title": "Robert H. Jackson, \"The Federal Prosecutor\"",
+     "meta": "Speech · 1940",
+     "src": "Packet pp. 98–99",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "batchelder",
+     "kind": "Case",
+     "title": "United States v. Batchelder",
+     "meta": "U.S. · 1979",
+     "src": "Packet pp. 100–101 · Class 4",
+     "section": "A.1",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "attica",
+     "kind": "Case",
+     "title": "Inmates of Attica v. Rockefeller",
+     "meta": "2d Cir. · 1973",
+     "src": "Packet pp. 102–103 · Class 4",
+     "section": "A.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "pataki",
+     "kind": "Case",
+     "title": "Johnson v. Pataki",
+     "meta": "N.Y. · 1997",
+     "src": "Packet pp. 104–106 · Class 5",
+     "section": "A.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "in-re-us",
+     "kind": "Case",
+     "title": "In re United States",
+     "meta": "7th Cir. · 2003",
+     "src": "Packet pp. 107–108 · Classes 4 and 8",
+     "section": "A.1",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "frampton",
+     "kind": "Commentary",
+     "title": "Frampton, \"Why Do Rule 48(a) Dismissals Require 'Leave of Court'?\"",
+     "meta": "73 Stan. L. Rev. Online 28 (2020)",
+     "src": "Packet pp. 109–110 · Class 4",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "cvra-3771",
+     "kind": "Rule or document",
+     "title": "18 U.S.C. § 3771 (Crime Victims' Rights Act)",
+     "meta": "Federal statute",
+     "src": "Packet p. 139",
+     "section": "A.1",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "oyler",
+     "kind": "Case",
+     "title": "Oyler v. Boles",
+     "meta": "U.S. · 1962",
+     "src": "Packet pp. 111–112 · Class 5",
+     "section": "A.2",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "armstrong",
+     "kind": "Case",
+     "title": "United States v. Armstrong",
+     "meta": "U.S. · 1996",
+     "src": "Packet pp. 113–116 · Class 5",
+     "section": "A.2",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "yick-wo",
+     "kind": "Case",
+     "title": "Yick Wo v. Hopkins",
+     "meta": "U.S. · 1886",
+     "src": "Packet p. 117 · Class 5",
+     "section": "A.2",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "hurtado-note",
+     "kind": "Commentary",
+     "title": "A Note on Hurtado and Lem Woon",
+     "meta": "U.S. · 1884, 1913",
+     "src": "Packet p. 145 · Class 6",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "hurtado-v-california",
+      "lem-woon"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "costello",
+     "kind": "Case",
+     "title": "Costello v. United States",
+     "meta": "U.S. · 1956",
+     "src": "Packet pp. 146–147 · Class 6",
+     "section": "B",
+     "tier": "discussed",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "shorts"
+     ]
+    },
+    {
+     "key": "calandra-note",
+     "kind": "Commentary",
+     "title": "A Note on United States v. Calandra",
+     "meta": "U.S. · 1974",
+     "src": "Packet p. 148 · Class 6",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-calandra"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "williams",
+     "kind": "Case",
+     "title": "United States v. Williams",
+     "meta": "U.S. · 1992",
+     "src": "Packet pp. 149–153 · Class 6",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "nova-scotia",
+     "kind": "Case",
+     "title": "Bank of Nova Scotia v. United States",
+     "meta": "U.S. · 1988",
+     "src": "Packet pp. 154–157 · Class 7",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "mechanik",
+     "kind": "Case",
+     "title": "United States v. Mechanik",
+     "meta": "U.S. · 1986",
+     "src": "Packet pp. 158–159 · Class 7",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "harmon",
+     "kind": "Case",
+     "title": "United States v. Harmon",
+     "meta": "N.D. Cal. · 2014",
+     "src": "Packet pp. 160–161",
+     "section": "B",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "grand-jury-rules",
+     "kind": "Rule or document",
+     "title": "Federal Rules of Criminal Procedure 5.1, 6 and 7(a)–(b)",
+     "meta": "Federal rules",
+     "src": "Supplement · Classes 6–7",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "batchelder",
+     "name": "United States v. Batchelder",
+     "section": "A.1",
+     "tier": "main",
+     "why": "13 mentions in the class notes; most-discussed case in its section",
+     "own_item": "batchelder",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "attica",
+     "name": "Inmates of Attica v. Rockefeller",
+     "section": "A.1",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": "attica",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "pataki",
+     "name": "Johnson v. Pataki",
+     "section": "A.1",
+     "tier": "discussed",
+     "why": "1 mention in the class notes; state case, not on the exam",
+     "own_item": "pataki",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "in-re-us",
+     "name": "In re United States",
+     "section": "A.1",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "in-re-us",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "oyler",
+     "name": "Oyler v. Boles",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "3 mentions in the class notes",
+     "own_item": "oyler",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "armstrong",
+     "name": "United States v. Armstrong",
+     "section": "A.2",
+     "tier": "main",
+     "why": "named in the Class 26 review; most-discussed case in its section",
+     "own_item": "armstrong",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "yick-wo",
+     "name": "Yick Wo v. Hopkins",
+     "section": "A.2",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": "yick-wo",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "hurtado-v-california",
+     "name": "Hurtado v. California",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "hurtado-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "lem-woon",
+     "name": "Lem Woon",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "hurtado-note",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "costello",
+     "name": "Costello v. United States",
+     "section": "B",
+     "tier": "discussed",
+     "why": "7 mentions in the class notes",
+     "own_item": "costello",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "united-states-v-calandra",
+     "name": "United States v. Calandra",
+     "section": "B",
+     "tier": "main",
+     "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": null,
+     "named_in": "calandra-note",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "williams",
+     "name": "United States v. Williams",
+     "section": "B",
+     "tier": "main",
+     "why": "16 mentions in the class notes; most-discussed case in its section",
+     "own_item": "williams",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "nova-scotia",
+     "name": "Bank of Nova Scotia v. United States",
+     "section": "B",
+     "tier": "main",
+     "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "nova-scotia",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "mechanik",
+     "name": "United States v. Mechanik",
+     "section": "B",
+     "tier": "main",
+     "why": "13 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "mechanik",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "harmon",
+     "name": "United States v. Harmon",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "harmon",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-4",
+     "kind": "Lecture",
+     "title": "Class 4: Prosecutorial discretion",
+     "meta": "Sept 21, 2026",
+     "src": "Class notes 260921",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-5",
+     "kind": "Lecture",
+     "title": "Class 5: Limits on discretion; selective prosecution",
+     "meta": "Sept 23, 2026",
+     "src": "Class notes 260923",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-6",
+     "kind": "Lecture",
+     "title": "Class 6: The grand jury",
+     "meta": "Sept 28, 2026",
+     "src": "Class notes 260928",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-7",
+     "kind": "Lecture",
+     "title": "Class 7: Is the grand jury an effective screen?",
+     "meta": "Sept 30, 2026",
+     "src": "Class notes 260930",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-8",
+     "kind": "Lecture",
+     "title": "Class 8: The charging instrument; joinder begins",
+     "meta": "Oct 5, 2026",
+     "src": "Class notes 261005",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-9",
+     "kind": "Lecture",
+     "title": "Class 9: Joinder, severance and Bruton",
+     "meta": "Oct 7, 2026",
+     "src": "Class notes 261007",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-10",
+     "kind": "Lecture",
+     "title": "Class 10: Bruton recap; venue",
+     "meta": "Oct 12, 2026",
+     "src": "Class notes 261012",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u2-discretion-problems",
+     "kind": "Problem set",
+     "title": "Prosecutorial discretion problems",
+     "meta": "9 + 2 + 1 + 1 problems",
+     "src": "Packet pp. 140–142 · Class 4",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u2-gj-problems",
+     "kind": "Problem set",
+     "title": "Grand jury screening problems",
+     "meta": "3 problems",
+     "src": "Packet p. 176 · Class 6",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u2-pleading-problems",
+     "kind": "Problem set",
+     "title": "Pleading problems",
+     "meta": "9 problems",
+     "src": "Packet pp. 192–193 · Class 8",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u2-joinder-problems",
+     "kind": "Problem set",
+     "title": "Joinder and Bruton problems",
+     "meta": "7 + 6 problems",
+     "src": "Packet pp. 216–218 · Classes 8–9",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "u2-venue-problems",
+     "kind": "Problem set",
+     "title": "Venue problems",
+     "meta": "5 problems",
+     "src": "Packet p. 257 · Class 10",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

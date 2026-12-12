@@ -1,0 +1,718 @@
+{
+ "part": "p9-u6",
+ "output": "work/v2/parts/p9-u6.json",
+ "units": [
+  {
+   "unit": "u6",
+   "unit_title": "Plea bargaining",
+   "class_notes": [
+    21,
+    22,
+    24
+   ],
+   "packets": [
+    "OCR text/Unit 6 2026.pdf.txt"
+   ],
+   "pdfs": [
+    "Reading Materials/Unit 6 2026.pdf"
+   ],
+   "main_cases_of_unit": [
+    "Bordenkircher v. Hayes",
+    "Missouri v. Frye",
+    "North Carolina v. Alford",
+    "North Carolina v. Pearce",
+    "Padilla v. Kentucky",
+    "Santobello v. New York",
+    "United States v. Jackson",
+    "United States v. Ruiz"
+   ],
+   "sections": [
+    {
+     "code": "A",
+     "title": "Background",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "B",
+     "title": "Constitutional considerations",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "C",
+     "title": "Broken promises",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "D",
+     "title": "Plea bargaining and Brady",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    },
+    {
+     "code": "E",
+     "title": "Plea bargaining and ineffective assistance",
+     "type": "leaf-with-cases",
+     "needs": [
+      "summary",
+      "source",
+      "synthesis",
+      "synthesis_source"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "key": "boykin",
+     "kind": "Case",
+     "title": "Boykin v. Alabama",
+     "meta": "U.S. · 1969",
+     "src": "Packet §A, pp. 101–102",
+     "section": "A",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "alford",
+     "kind": "Case",
+     "title": "North Carolina v. Alford",
+     "meta": "U.S. · 1970",
+     "src": "Packet §A, pp. 103–104 · Class 21",
+     "section": "A",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "cross",
+     "kind": "Case",
+     "title": "In re Cross",
+     "meta": "Wash. · 2013",
+     "src": "Packet §A, pp. 105–106",
+     "section": "A",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "werker",
+     "kind": "Case",
+     "title": "United States v. Werker",
+     "meta": "2d Cir. · 1976",
+     "src": "Packet §A, pp. 107–109",
+     "section": "A",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "rule11",
+     "kind": "Rule or document",
+     "title": "Fed. R. Crim. P. 11",
+     "meta": "Pleas",
+     "src": "Supplement to §A · Classes 21 and 24",
+     "section": "A",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "early-cases",
+     "kind": "Commentary",
+     "title": "A Note on Early Cases",
+     "meta": "Professor's note",
+     "src": "Packet §B, p. 111",
+     "section": "B",
+     "tier": null,
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "jackson-brady",
+     "kind": "Commentary",
+     "title": "A Note on Jackson and Brady",
+     "meta": "U.S. · 1968, 1970",
+     "src": "Packet §B, pp. 112–115 · Class 22",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-jackson",
+      "brady-v-united-states"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "pearce",
+     "kind": "Case",
+     "title": "North Carolina v. Pearce",
+     "meta": "U.S. · 1969",
+     "src": "Packet §B, pp. 116–118 · Class 22",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "perry",
+     "kind": "Commentary",
+     "title": "A Note on Blackledge v. Perry",
+     "meta": "U.S. · 1974",
+     "src": "Packet §B, p. 119 · Class 22",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "blackledge-v-perry"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "bordenkircher",
+     "kind": "Case",
+     "title": "Bordenkircher v. Hayes",
+     "meta": "U.S. · 1978",
+     "src": "Packet §B, pp. 120–122 · Class 22",
+     "section": "B",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "wasman-mccullough",
+     "kind": "Commentary",
+     "title": "A Note on Wasman and McCullough",
+     "meta": "U.S. · 1984, 1986",
+     "src": "Packet §B, p. 123",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "wasman-v-united-states",
+      "texas-v-mccullough"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "goodwin",
+     "kind": "Commentary",
+     "title": "A Note on United States v. Goodwin",
+     "meta": "U.S. · 1982",
+     "src": "Packet §B, p. 124",
+     "section": "B",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-goodwin"
+     ],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "santobello",
+     "kind": "Case",
+     "title": "Santobello v. New York",
+     "meta": "U.S. · 1971",
+     "src": "Packet §C, pp. 126–127 · Class 24",
+     "section": "C",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "benchimol",
+     "kind": "Commentary",
+     "title": "A Note on United States v. Benchimol",
+     "meta": "U.S. · 1985",
+     "src": "Packet §C, p. 128 · Class 24",
+     "section": "C",
+     "tier": null,
+     "names_cards": [
+      "united-states-v-benchimol"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "ruiz",
+     "kind": "Case",
+     "title": "United States v. Ruiz",
+     "meta": "U.S. · 2002",
+     "src": "Packet §D, pp. 130–131 · Class 24",
+     "section": "D",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "alvarez",
+     "kind": "Case",
+     "title": "Alvarez v. City of Brownsville",
+     "meta": "5th Cir. (en banc) · 2018 · excerpt: Higginson, J., concurring",
+     "src": "Packet §D, p. 132",
+     "section": "D",
+     "tier": "none",
+     "names_cards": [],
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "padilla",
+     "kind": "Commentary",
+     "title": "A Note on Padilla v. Kentucky",
+     "meta": "U.S. · 2010",
+     "src": "Packet §E, pp. 134–135 · Class 24",
+     "section": "E",
+     "tier": null,
+     "names_cards": [
+      "padilla-v-kentucky"
+     ],
+     "needs": [
+      "concise",
+      "notes"
+     ]
+    },
+    {
+     "key": "frye",
+     "kind": "Case",
+     "title": "Missouri v. Frye",
+     "meta": "U.S. · 2012",
+     "src": "Packet §E, pp. 136–138 · Class 24",
+     "section": "E",
+     "tier": "main",
+     "names_cards": [],
+     "needs": [
+      "concise",
+      "briefs"
+     ]
+    },
+    {
+     "key": "lafler",
+     "kind": "Commentary",
+     "title": "A Note on Lafler v. Cooper",
+     "meta": "U.S. · 2012",
+     "src": "Packet §E, p. 139",
+     "section": "E",
+     "tier": null,
+     "names_cards": [
+      "lafler-v-cooper"
+     ],
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "key": "boykin",
+     "name": "Boykin v. Alabama",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "boykin",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "alford",
+     "name": "North Carolina v. Alford",
+     "section": "A",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "alford",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "cross",
+     "name": "In re Cross",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "cross",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "werker",
+     "name": "United States v. Werker",
+     "section": "A",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "werker",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-jackson",
+     "name": "United States v. Jackson",
+     "section": "B",
+     "tier": "main",
+     "why": "8 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": null,
+     "named_in": "jackson-brady",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "brady-v-united-states",
+     "name": "Brady v. United States",
+     "section": "B",
+     "tier": "discussed",
+     "why": "2 mentions in the class notes",
+     "own_item": null,
+     "named_in": "jackson-brady",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "pearce",
+     "name": "North Carolina v. Pearce",
+     "section": "B",
+     "tier": "main",
+     "why": "11 mentions in the class notes; at least half as many mentions as the most-discussed case in its section",
+     "own_item": "pearce",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "blackledge-v-perry",
+     "name": "Blackledge v. Perry",
+     "section": "B",
+     "tier": "discussed",
+     "why": "6 mentions in the class notes",
+     "own_item": null,
+     "named_in": "perry",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "bordenkircher",
+     "name": "Bordenkircher v. Hayes",
+     "section": "B",
+     "tier": "main",
+     "why": "13 mentions in the class notes; most-discussed case in its section",
+     "own_item": "bordenkircher",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "wasman-v-united-states",
+     "name": "Wasman v. United States",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "wasman-mccullough",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "texas-v-mccullough",
+     "name": "Texas v. McCullough",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "wasman-mccullough",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "united-states-v-goodwin",
+     "name": "United States v. Goodwin",
+     "section": "B",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "goodwin",
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "santobello",
+     "name": "Santobello v. New York",
+     "section": "C",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "santobello",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "united-states-v-benchimol",
+     "name": "United States v. Benchimol",
+     "section": "C",
+     "tier": "discussed",
+     "why": "1 mention in the class notes",
+     "own_item": null,
+     "named_in": "benchimol",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "ruiz",
+     "name": "United States v. Ruiz",
+     "section": "D",
+     "tier": "main",
+     "why": "named in the Class 26 review; most-discussed case in its section",
+     "own_item": "ruiz",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "alvarez",
+     "name": "Alvarez v. City of Brownsville",
+     "section": "D",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": "alvarez",
+     "named_in": null,
+     "needs": [
+      "concise"
+     ]
+    },
+    {
+     "key": "padilla-v-kentucky",
+     "name": "Padilla v. Kentucky",
+     "section": "E",
+     "tier": "main",
+     "why": "at least half as many mentions as the most-discussed case in its section",
+     "own_item": null,
+     "named_in": "padilla",
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "frye",
+     "name": "Missouri v. Frye",
+     "section": "E",
+     "tier": "main",
+     "why": "most-discussed case in its section",
+     "own_item": "frye",
+     "named_in": null,
+     "needs": [
+      "concise",
+      "roles"
+     ]
+    },
+    {
+     "key": "lafler-v-cooper",
+     "name": "Lafler v. Cooper",
+     "section": "E",
+     "tier": "none",
+     "why": "not mentioned in the class notes",
+     "own_item": null,
+     "named_in": "lafler",
+     "needs": [
+      "concise"
+     ]
+    }
+   ],
+   "class_notes_and_problems": [
+    {
+     "key": "class-21-rule-11-and-alford-pleas",
+     "kind": "Lecture",
+     "title": "Class 21: Rule 11 and <i>Alford</i> pleas",
+     "meta": "Nov 18, 2026 · second half",
+     "src": "Class notes 261118",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-22-is-plea-bargaining-constitutional",
+     "kind": "Lecture",
+     "title": "Class 22: Is plea bargaining constitutional?",
+     "meta": "Nov 23, 2026",
+     "src": "Class notes 261123",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "class-24-the-judge-s-role-broken-promises-disclosure-counsel",
+     "kind": "Lecture",
+     "title": "Class 24: The judge's role, broken promises, disclosure, counsel",
+     "meta": "Nov 30, 2026",
+     "src": "Class notes 261130",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "a-introduction",
+     "kind": "Problem set",
+     "title": "A. Introduction",
+     "meta": "5 problems · pp. 178–179",
+     "src": "Packet pp. 178–179",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "b-permissible-inducements",
+     "kind": "Problem set",
+     "title": "B. Permissible inducements",
+     "meta": "5 scenarios · pp. 179–180",
+     "src": "Packet pp. 179–180",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "c-judicial-role",
+     "kind": "Problem set",
+     "title": "C. Judicial role",
+     "meta": "1 problem · p. 180",
+     "src": "Packet p. 180",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "d-broken-promises",
+     "kind": "Problem set",
+     "title": "D. Broken promises",
+     "meta": "4 problems · p. 180",
+     "src": "Packet p. 180",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "e-plea-bargaining-and-brady",
+     "kind": "Problem set",
+     "title": "E. Plea bargaining and <i>Brady</i>",
+     "meta": "4 problems · p. 181",
+     "src": "Packet p. 181",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "f-north-carolina-v-pearce",
+     "kind": "Problem set",
+     "title": "F. <i>North Carolina v. Pearce</i>",
+     "meta": "3 problems · pp. 181–182",
+     "src": "Packet pp. 181–182",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    },
+    {
+     "key": "g-plea-bargaining-and-ineffective-assistance",
+     "kind": "Problem set",
+     "title": "G. Plea bargaining and ineffective assistance",
+     "meta": "4 problems · pp. 182–183",
+     "src": "Packet pp. 182–183",
+     "needs": [
+      "notes",
+      "concise"
+     ]
+    }
+   ]
+  }
+ ]
+}

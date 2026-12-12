@@ -1,0 +1,27 @@
+{
+ "id": "intro",
+ "lede": "The Introduction asks how the Bill of Rights, which at first limited only the federal government, came to bind the states. The answer is incorporation: the Supreme Court reads the Fourteenth Amendment's Due Process Clause to include most of the guarantees in the first eight amendments, though not the grand jury.",
+ "covers": [
+  {
+   "head": "Counsel in a capital case",
+   "text": "<i>Powell v. Alabama</i> (1932) held that in a capital case (one where death is a possible sentence), due process requires the court to appoint counsel, in time to prepare, for a defendant who cannot hire a lawyer or defend himself."
+  },
+  {
+   "head": "Ordered liberty",
+   "text": "<i>Palko v. Connecticut</i> (1937) rejected total incorporation, the view that every guarantee binds the states. It asked instead whether a state procedure is so shocking that due process forbids it, and held that a retrial after a state appeal was not. The Court later moved to selective incorporation, which applies almost every guarantee to the states in full."
+  }
+ ],
+ "questions": [
+  "True or false: in <i>Palko</i>, the Court held that the Fourteenth Amendment makes every guarantee in the first eight amendments binding on the states?",
+  "True or false: under <i>Powell</i>, due process is satisfied in a capital case as long as some lawyer is appointed before the trial begins, however late?",
+  "Which approach to incorporation (fundamental fairness, total incorporation or selective incorporation) best protects defendants while respecting the states' authority over their own criminal courts, and why?"
+ ],
+ "sources": {
+  "lede": "Class 1 notes; Introduction packet pp. 10-12, 14",
+  "covers.0": "Class 1 notes; Introduction packet pp. 5-9",
+  "covers.1": "Class 1 notes; Introduction packet pp. 10-12; Introduction packet pp. 15, 24",
+  "questions.0": "Class 1 notes; Introduction packet pp. 10-11",
+  "questions.1": "Class 1 notes; Introduction packet pp. 7-8",
+  "questions.2": "Class 1 notes; Introduction packet pp. 9-12, 24"
+ }
+}

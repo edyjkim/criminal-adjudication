@@ -1,0 +1,51 @@
+{
+ "id": "u5",
+ "lede": "Unit 5 asks how a judge chooses a sentence within the range the law allows, and who controls that choice. The course traced a swing from broad individual discretion in <i>Williams v. New York</i>, to binding Sentencing Guidelines (rules that set a narrow range from facts the judge finds), to advisory Guidelines after <i>United States v. Booker</i>. The class kept returning to the tension between uniform rules and individual judgment, and to the severity of Guidelines ranges in cases like <i>United States v. Adelson</i>. The Eighth Amendment adds little check, since <i>Harmelin v. Michigan</i> upheld mandatory life without parole for a first offender.",
+ "covers": [
+  {
+   "head": "Individualized sentencing",
+   "text": "In <i>Williams</i> (1949), the judge imposed death although the jury had recommended life, relying on a probation report (a background report a probation officer prepares for the judge) drawn from witnesses the defendant never confronted. The Court held that due process does not confine a sentencing judge to evidence given in open court, reflecting the view that punishment should fit the offender and not merely the crime. Justice Murphy dissented, stressing that the report was mostly hearsay (secondhand statements) that would have been inadmissible at trial. The professor placed <i>Williams</i> in the era of indeterminate sentences (a range such as one year to life, with a parole board deciding release), which ended federally when the Sentencing Reform Act of 1984 abolished parole."
+  },
+  {
+   "head": "How the Guidelines work",
+   "text": "Class 19 set out the problem: federal fraud carried any sentence from 0 to 20 years, so outcomes depended on the judge, and wide discretion tends to produce racial disparities. Under the Guidelines, the judge finds facts by a preponderance of the evidence (more likely than not), computes an offense level (the seriousness of the crime) and a criminal history category (the defendant's record), and reads the range where they meet on the sentencing table. Fraud ranges turn mainly on the amount of loss, which the professor criticized as a poor proxy for culpability. <i>Mistretta v. United States</i> (1989) upheld the Guidelines against a separation-of-powers challenge, over Justice Scalia's lone dissent calling the Sentencing Commission 'a sort of junior varsity Congress'."
+  },
+  {
+   "head": "Booker's remedy: advisory Guidelines",
+   "text": "After the Court held the mandatory Guidelines unconstitutional, Justice Breyer's remedial opinion in <i>Booker</i> struck the provisions that made them binding, and Justice Ginsburg switched sides to give it five votes. Judges must still calculate the range and weigh it with the factors listed in 18 U.S.C. § 3553(a), and appellate courts review sentences for reasonableness. A sentence outside the range that rests on those factors is called a variance. Because the range must be calculated first, it still anchors the final sentence."
+  },
+  {
+   "head": "Adelson and severity",
+   "text": "In <i>Adelson</i> (S.D.N.Y. 2006), the Guidelines called for life imprisonment for an executive who joined an accounting fraud late, driven mainly by a loss figure over $50 million. He was charged with that loss because the Guidelines hold a conspirator responsible for all reasonably foreseeable loss from the joint scheme, as the packet's note on relevant conduct explains. Judge Rakoff called the result patently absurd and imposed 42 months, relying on § 3553(a)'s command that a sentence be 'sufficient, but not greater than necessary'. The professor used the case to show how excessive ranges push judges to look for ways around them."
+  },
+  {
+   "head": "Compassionate release",
+   "text": "Compassionate release lets a court cut a prison term for 'extraordinary and compelling reasons', such as terminal illness or a family crisis. The First Step Act of 2018 let prisoners file the motion themselves after first asking the warden, because the Bureau of Prisons, which alone could file before, rarely did. <i>United States v. Beck</i> (M.D.N.C. 2019) granted release to a prisoner whose breast cancer spread while the Bureau delayed her treatment. In 2026, <i>Rutherford v. United States</i> and <i>Fernandez v. United States</i> held that neither a nonretroactive change in sentencing law (one that does not reach sentences already imposed) nor doubt about the conviction qualifies."
+  },
+  {
+   "head": "Eighth Amendment proportionality",
+   "text": "<i>Harmelin</i> (1991) upheld a mandatory sentence of life without parole for a first offender who possessed 672 grams of cocaine. Justice Scalia, joined on this point only by Chief Justice Rehnquist, would have held that the Eighth Amendment has no proportionality guarantee (no requirement that the punishment fit the crime) outside death-penalty cases. Justice Kennedy, joined by two other justices, kept a narrow principle that forbids only sentences 'grossly disproportionate' to the crime. The professor said the result shows how little protection proportionality review gives, and the overtime-parking hypothetical tested whether any limit remains."
+  }
+ ],
+ "questions": [
+  "True or false: after <i>Booker</i>, a federal judge who plans to sentence outside the Guidelines range need not calculate that range?",
+  "True or false: the Guidelines reduce the offense level of a defendant who accepts responsibility for the offense?",
+  "True or false: <i>Williams</i> held that due process bars a sentencing judge from relying on information from witnesses the defendant could not cross-examine?",
+  "True or false: a majority of the Court in <i>Harmelin</i> held that the Eighth Amendment contains no proportionality guarantee for prison sentences?",
+  "Justice Scalia sought clear rules and Justice Breyer favored pragmatic judgment; using the <i>Booker</i> remedial opinion and <i>Adelson</i>, which approach better serves federal sentencing?"
+ ],
+ "sources": {
+  "lede": "Class 19 notes (sentencing part); Class 20 notes (history, Guidelines); Class 21 notes (Adelson, Eighth Amendment); Unit 5 packet pp. 4-5, 9-16, 59-65",
+  "covers.0": "Class 20 notes (history of sentencing, Williams); Unit 5 packet pp. 4-5",
+  "covers.1": "Class 19 notes (federal fraud statute, Guidelines response); Class 20 notes (Guidelines calculations, amount as proxy); Unit 5 packet pp. 8, 20-34",
+  "covers.2": "Class 19 notes (Booker remedial majority, anchor effect); Class 21 notes (departures and variances, continuing influence); Unit 5 packet pp. 9-10",
+  "covers.3": "Class 21 notes (Adelson); Class 26 notes (relevant conduct); Unit 5 packet pp. 11-16, 36",
+  "covers.4": "Class 21 notes (compassionate release); Unit 5 packet pp. 40-53",
+  "covers.5": "Class 21 notes (Harmelin, Scalia v. Kennedy, parking hypothetical); Unit 5 packet pp. 59-68",
+  "questions.0": "Class 19 notes; Class 21 notes; Unit 5 packet p. 9",
+  "questions.1": "Class 20 notes; Class 26 notes (sentencing guidelines); Unit 5 packet p. 28",
+  "questions.2": "Class 20 notes; Unit 5 packet pp. 4-5",
+  "questions.3": "Class 21 notes; Unit 5 packet pp. 59, 63-64",
+  "questions.4": "Class 19 notes; Class 20 notes (Scalia's rules v. Breyer's pragmatism); Class 21 notes; Unit 5 packet pp. 9-16"
+ }
+}
