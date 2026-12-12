@@ -89,9 +89,9 @@ After step 2: report results (counts, worst errors fixed). Then mention, once, t
 unasked.
 
 ## Open items (not yet approved — mention, don't start)
-- **Visual hierarchy pass 3** (proposed; passes 1 and 2 are done and pushed): highlight the current unit in the sidebar
-  TOC while scrolling (IntersectionObserver), and make the drawer's 12-part brief field labels small headings with more
-  space between fields.
+- **Visual hierarchy pass 3: DONE (2026-12-12).** The sidebar rail marks the current section (`aria-current="location"`,
+  red bar; an IntersectionObserver on the top 30% of the viewport), and the drawer's brief field labels are small sans
+  headings with rules and more space between fields.
 - **Peripheral rule question** (asked once; the user passed over it — do not ask again unless they bring it up):
   Class 26 notes say the professor won't test "anything not discussed in class". Under the approved rule, 72
   assigned-but-undiscussed readings are still "central".

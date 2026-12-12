@@ -328,6 +328,20 @@ dialog.drawer.is-closing::backdrop { animation: fade-out 0.16s ease-in forwards;
   [role="tabpanel"].is-entering, dialog.drawer[open]::backdrop, dialog.drawer.is-closing, dialog.drawer.is-closing::backdrop,
   .drawer-body.is-forward, .drawer-body.is-back { animation: none; }
 }
+/* Hierarchy pass 3: current unit in the contents rail; drawer field labels as small headings. */
+nav.toc a { position: relative; transition: color 0.15s ease; }
+nav.toc a::before { content: ""; position: absolute; left: -0.75rem; top: 0.35rem; bottom: 0.35rem; width: 2px; border-radius: var(--radius); background: var(--accent); opacity: 0; transition: opacity 0.15s ease; }
+nav.toc a[aria-current="location"] { color: var(--fg); font-weight: 500; }
+nav.toc a[aria-current="location"] .n { color: var(--accent); }
+nav.toc a[aria-current="location"]::before { opacity: 1; }
+@media (max-width: 959px) { nav.toc a::before { display: none; } }
+.drawer-body .brief-list { gap: var(--s-lg); }
+.drawer-body .brief-list > div { gap: 0.3rem; }
+.drawer-body .brief-list > div + div { border-top: 1px solid var(--rule); padding-top: var(--s-lg); }
+.drawer-body .brief-list dt { font-family: var(--sans); font-size: var(--s-sm); font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--fg); }
+.drawer-body .brief-list dd { line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { nav.toc a, nav.toc a::before { transition: none; } }
+
 /* gk: outside-the-materials tag */
 .gk { display: inline-block; margin-left: 0.4rem; padding: 0 0.3rem; border: 1px solid var(--rule); border-radius: var(--radius); font-family: var(--mono); font-size: var(--s-xs); font-weight: 400; font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; cursor: help; vertical-align: 0.1em; line-height: 1.5; }
 .gk:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
@@ -9312,6 +9326,34 @@ document.addEventListener('click', function (e) {
   document.addEventListener("change", e => { if (e.target.classList && e.target.classList.contains("central-toggle")) apply(e.target.checked); });
   let saved = false; try { saved = localStorage.getItem(KEY) === "1"; } catch (e) {}
   apply(saved);
+})();
+</script>
+
+<script>
+/* Contents rail: mark the section that is under a line 30% down the viewport as the current one. */
+(function () {
+  var links = {};
+  document.querySelectorAll('nav.toc a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var sections = Object.keys(links).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  if (!sections.length || !('IntersectionObserver' in window)) return;
+  var current = null;
+  function mark(id) {
+    if (id === current) return;
+    if (current && links[current]) links[current].removeAttribute('aria-current');
+    current = id;
+    if (links[id]) links[id].setAttribute('aria-current', 'location');
+  }
+  // The current section is the last one whose top is above the line; above the first section, the first one.
+  function update() {
+    var line = window.innerHeight * 0.3, id = sections[0].id;
+    sections.forEach(function (s) { if (s.getBoundingClientRect().top <= line) id = s.id; });
+    mark(id);
+  }
+  // The observer watches the top 30% of the viewport. Sections are closer together than that, so any scroll that
+  // changes the current section changes which sections are in that band, and the observer fires.
+  var io = new IntersectionObserver(update, { rootMargin: '0px 0px -70% 0px' });
+  sections.forEach(function (s) { io.observe(s); });
+  update();
 })();
 </script>
 </body>
