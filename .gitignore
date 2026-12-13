@@ -3,6 +3,9 @@
 !/.gitignore
 !/index.html
 !/course-concepts.html
+!/v2/
+/v2/*
+!/v2/course-concepts.html
 !/README.md
 !/CLAUDE.md
 !/work/
