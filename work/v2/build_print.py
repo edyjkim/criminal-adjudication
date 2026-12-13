@@ -88,6 +88,28 @@ html.print-page a.goto { font-family: inherit; font-size: inherit; letter-spacin
 html.print-page a.goto::after { content: none; }
 
 @media print {
+  /* Clean paper look: no screen chrome. */
+  /* 1. No grey bar beside briefs and class notes; no vertical lines anywhere. */
+  .pbrief { border-left: 0; padding-left: 0; }
+  .osub { border-left: 0; padding-left: 0; }
+  .exam { border-left: 0; padding-left: 0; }
+  /* 2. Case cards print as plain text: no box, tint, timeline line or square marker. */
+  .chain > li { padding-left: 0; }
+  .chain > li::before, .chain > li::after { display: none !important; }
+  .ccard, .ccard.is-target { border: 0 !important; background: none !important; padding: 0 !important; animation: none !important; }
+  /* 3. One rule per section (the dark one); spacing does the rest. */
+  li.mitem, ol.oreads, p.plabel, a.goto, .dbrief + .dbrief { border-top: 0 !important; border-bottom: 0 !important; }
+  li.mitem { padding-bottom: 0; margin-bottom: var(--s-md); }
+  p.plabel { padding-top: 0; margin-top: var(--s-lg); }
+  /* 4. Labels as plain small caps, not outlined boxes; role labels keep their colour. */
+  .ctier, .role, .tier-tag { border: 0 !important; background: none !important; padding: 0 !important; border-radius: 0; }
+  .ctier::before, .role::before { content: "· "; color: var(--muted); }
+  .role-establishes { color: #2d5a3d !important; }
+  .role-extends { color: #23476e !important; }
+  .role-limits { color: #7a4f0f !important; }
+  .role-overrules { color: #8a1f1f !important; }
+  .mitem-head .ctier + .mitem-meta::before { content: "· "; }
+  .pbrief { padding-top: 0; }
   @page { size: letter; margin: 0.7in 0.75in 0.75in;
     @bottom-center { content: counter(page); font-family: "IBM Plex Mono", monospace; font-size: 8pt; color: #555; } }
   html, body { background: #fff !important; color: #000; }
@@ -142,6 +164,20 @@ JS = r"""
   $$('details.cfold').forEach(function (d) { d.remove(); });
   $$('li.mitem').forEach(function (li) { if (li.querySelector('.mitem-head .ctier-none')) li.remove(); });
   $$('ol.oreads, ol.chain').forEach(function (o) { if (!o.querySelector('li')) o.remove(); });
+
+  // A reading whose summary repeats its own card word for word keeps the summary only on the card.
+  $$('li.mitem').forEach(function (li) {
+    var c = document.getElementById('c-' + li.dataset.key), s = li.querySelector(':scope > .isum'), cs = c && c.querySelector('.isum');
+    if (s && cs && s.textContent.trim() === cs.textContent.trim()) s.remove();
+  });
+  // A class note's file code ("Class notes 260921") says nothing on paper; the date is in the title line.
+  $$('.mitem-src').forEach(function (e) {
+    var rest = e.textContent.trim().replace(/^Class notes \d{6}(?:,\s*\d{6})*\s*(?:·\s*)?/, '');
+    if (rest === e.textContent.trim()) return;
+    if (rest) { e.textContent = rest; return; }
+    var foot = e.closest('.mitem-foot'); e.remove();
+    if (foot && !foot.textContent.trim()) foot.remove();
+  });
 
   // Each section: key idea, overview and sources; then the synthesis and its cards; then the readings.
   $$('.osec-body').forEach(function (body) {
@@ -311,10 +347,13 @@ JS = r"""
     $$('main a[href^="#"]').forEach(function (a) {
       var t = document.getElementById(a.getAttribute('href').slice(1));
       if (!t || tabOf(t) === only) return;
-      var sp = document.createElement('span'); sp.className = a.className + ' pref-off';
-      sp.textContent = a.matches('.pref') ? (/brief/i.test(a.textContent) ? 'Full brief in the case packet' : 'Details in the case packet')
-        : a.closest('.pentry-src') ? 'Reading in the study guide' : a.textContent;
-      a.replaceWith(sp);
+      if (a.matches('.pref') || a.closest('.pentry-src')) {
+        // Drop the cross-reference and the separator before it ("Packet p. 4 · Back to the reading").
+        var prev = a.previousSibling;
+        if (prev && prev.nodeType === 3) prev.textContent = prev.textContent.replace(/\s*·\s*$/, '');
+        a.remove(); return;
+      }
+      var sp = document.createElement('span'); sp.textContent = a.textContent; a.replaceWith(sp);
     });
   }
   else {
