@@ -4,6 +4,12 @@ Owner: a Columbia Law student, "Criminal Adjudication", Fall 2026, Prof. Paul Sh
 page `course-concepts.html`, published by GitHub Pages at https://edyjkim.github.io/criminal-adjudication/
 (repo `edyjkim/criminal-adjudication`, branch `main`, Pages builds from the root; `index.html` redirects to the page).
 
+**Update (2026-12-12): v1 is retired.** The published guide is `v2/course-concepts.html` (+ `v2/print.html` and three PDFs);
+`index.html` and the old `course-concepts.html` address are redirects to it. The v1 page moved to
+`work/v1/course-concepts.html` and is only the input to the v2 build:
+`python3 -I work/v2/build_skeleton.py work/v1/course-concepts.html work/v2/manifest.json v2/course-concepts.html`,
+then `sh work/v2/make_pdf.sh`. Where the notes below say `course-concepts.html`, read `work/v1/course-concepts.html`.
+
 **Status (2026-12-11, Mac session): Steps 1 and 2 below are DONE.** The git wipe was force-pushed (main rebuilt
 on df58920 without course materials; the old commit may still be reachable by SHA until GitHub purges it). The
 provenance review covers all units (Intro–Unit 9); every `wrong`/`misattributed` fix was verified and applied to the

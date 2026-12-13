@@ -579,9 +579,9 @@ JS = r"""
 </script>
 """
 
-VSWITCH = ('  <!-- vswitch -->\n  <nav class="vswitch" aria-label="Version"><span class="vs-label">Version</span><span class="vs-group">'
-           '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html">2 · New</a>'
-           '<a href="print.html" aria-current="page">2 · Print</a></span></nav>\n  <!-- /vswitch -->\n')
+VSWITCH = ('  <!-- vswitch -->\n  <nav class="vswitch" aria-label="View"><span class="vs-label">View</span><span class="vs-group">'
+           '<a href="course-concepts.html">Page</a>'
+           '<a href="print.html" aria-current="page">Print</a></span></nav>\n  <!-- /vswitch -->\n')
 
 TOOLS = ('    <div class="ptools"><button type="button" onclick="window.print()">Print or save this tab as PDF</button>'
          + ''.join('<a href="%s" download>%s PDF</a>' % (f, label) for _, f, label in PDFS)
@@ -604,10 +604,10 @@ def make(src, dst):
     s = re.sub(r'\s*<section id="home" data-page="home">.*?</section>\n', "\n", s, count=1, flags=re.S)
     s = s.replace("<html", '<html class="print-page"', 1)
     s = s.replace("</style>", CSS + "</style>", 1)
-    s = re.sub(r"<title>[^<]*</title>", "<title>Criminal Adjudication · Version 2 · Print</title>", s, count=1)
+    s = re.sub(r"<title>[^<]*</title>", "<title>Criminal Adjudication · Print</title>", s, count=1)
     s = s.replace("  </header>\n", TOOLS + "  </header>\n", 1)
     s = s.replace("</body>", JS + "</body>", 1)
-    for needle in ('class="ptools"', 'class="print-page"', 'aria-current="page">2 · Print'):
+    for needle in ('class="ptools"', 'class="print-page"', 'aria-current="page">Print'):
         assert needle in s, needle
     assert "<script>" in s and s.count("<script>") == 1
     open(dst, "w", encoding="utf-8").write(s)

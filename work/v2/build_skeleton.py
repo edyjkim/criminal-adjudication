@@ -11,7 +11,8 @@ unit. Text is a placeholder unless a unit has
 work/v2/content_<uid>.json (sections, briefs, shorts, notes, rules); the older drafts (overview_*.json,
 summary_*.json, card_rules.json) stay on disk but are not used.
 
-Usage: python3 -I work/v2/build_skeleton.py course-concepts.html work/v2/manifest.json v2/course-concepts.html
+Usage: python3 -I work/v2/build_skeleton.py work/v1/course-concepts.html work/v2/manifest.json v2/course-concepts.html
+(work/v1/course-concepts.html is the retired v1 page, kept only as the source of item keys and metadata.)
 """
 import html
 import json
@@ -669,13 +670,13 @@ def main(page, manifest, dest):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import hierarchy_screen
     head = head.replace("</style>", CSS + hierarchy_screen.CSS + "</style>", 1)
-    # v1's version switch, re-pointed for v2: v2 is current, v1 sits one folder up.
+    # v1's switch markup, re-pointed: two views of the guide, the page (current) and the print version.
     vs_a, vs_b = head.index("  <!-- vswitch -->\n"), head.index("  <!-- /vswitch -->\n")
     vs = head[vs_a:vs_b]
     vs = vs.replace('<a href="course-concepts.html" aria-current="page">1 · Original</a><a href="v2/course-concepts.html">2 · New</a>',
-                    '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html" aria-current="page">2 · New</a>'
-                    '<a href="print.html">2 · Print</a>')
-    assert 'href="../course-concepts.html"' in vs
+                    '<a href="course-concepts.html" aria-current="page">Page</a><a href="print.html">Print</a>')
+    vs = vs.replace('aria-label="Version"><span class="vs-label">Version</span>', 'aria-label="View"><span class="vs-label">View</span>')
+    assert 'aria-current="page">Page</a>' in vs and 'vs-label">View<' in vs
     head = head[:vs_a] + vs + head[vs_b:]
     head = re.sub(r'<div class="mast-controls">.*?</div>\n',
                   '<p class="v2-note">Organized like the syllabus tables of contents.</p>\n', head, count=1, flags=re.S)

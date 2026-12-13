@@ -10,7 +10,7 @@ Synthesis cards: one per case the syllabus names, either as its own entry or ins
 Item keys, titles, metadata and packet pages are taken from v1 (course-concepts.html), which the provenance review
 checked. No descriptions are carried over.
 
-Usage: python3 -I work/v2/make_manifest.py course-concepts.html work/v2/manifest.json
+Usage: python3 -I work/v2/make_manifest.py work/v1/course-concepts.html work/v2/manifest.json
 """
 import html
 import json
