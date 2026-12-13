@@ -1,4 +1,4 @@
-"""Build the printer-friendly v2 page (v2/print.html) from the built v2 page.
+"""Build the printer-friendly v2 page (three tabs: study guide, case packet, class notes and problem sets) (v2/print.html) from the built v2 page.
 
     python3 -I work/v2/build_print.py v2/course-concepts.html v2/print.html
 
@@ -42,6 +42,22 @@ html.print-page main > section:first-child { margin-top: 0; }
 .pbrief section.dbrief { display: block; }
 .pbrief .dbrief h4 { display: none; }
 .pt-sep { font-size: 0; }
+.ptabs { display: flex; flex-wrap: wrap; margin: 0 0 var(--s-xl); border-bottom: 1px solid var(--rule); }
+.ptabs button { font: inherit; font-size: var(--s-md); font-weight: 500; padding: 0.55rem 1rem; margin-bottom: -1px; background: none;
+  border: none; border-bottom: 2px solid transparent; color: var(--muted); cursor: pointer; }
+.ptabs button:hover { color: var(--fg); }
+.ptabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--fg); }
+.ptabs button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+html[data-ptab="guide"] main > section[data-part],
+html[data-ptab="packet"] main > section:not([data-part="packet"]),
+html[data-ptab="notes"] main > section:not([data-part="notes"]),
+html[data-ptab="packet"] nav.ptoc:not(.ptoc-part), html[data-ptab="notes"] nav.ptoc:not(.ptoc-part),
+html[data-ptab="all"] .ptabs, html[data-ptab="all"] nav.ptoc-part { display: none !important; }
+html[data-ptab="packet"] #packet, html[data-ptab="notes"] #notes { margin-top: 0; padding-top: 0; border-top: none; }
+nav.ptoc-part { margin: var(--s-lg) 0 var(--s-xl); }
+nav.ptoc-part h2 { font-size: var(--s-lg); }
+.notes ol.oreads { list-style: none; margin: 0; padding: 0; }
+.notes li.mitem + li.mitem { margin-top: var(--s-lg); padding-top: var(--s-md); border-top: 1px solid var(--rule); }
 a.pref { margin-left: auto; font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg); text-decoration: none; }
 a.pref::after { content: " →"; }
 a.pref:hover { text-decoration: underline; }
@@ -54,7 +70,7 @@ a.pref:hover { text-decoration: underline; }
 .pentry .pentry-src { margin: 0.3rem 0 0; font-family: var(--mono); font-size: var(--s-xs); color: var(--muted); }
 .pentry .pentry-src a { color: var(--muted); }
 .pentry .pbrief { margin-top: var(--s-sm); }
-.packet h2 + h3.punit-h { margin-top: var(--s-xl); }
+.packet > h3.punit-h:first-of-type { margin-top: var(--s-xl); }
 ul.pkeep-head + ul.bul { margin-top: 0 !important; }
 ul.pkeep-head { margin-bottom: 0; }
 .vh { font-size: 1px; line-height: 0; letter-spacing: -0.5px; color: transparent; }  /* in the bookmark text, invisible on the page */
@@ -81,8 +97,11 @@ html.print-page a.goto::after { content: none; }
   html.print-page main > section { border-top: none; margin-top: 0; padding-top: 0; break-before: page; }
   html.print-page main > section:first-child { break-before: auto; }
   nav.ptoc { break-after: page; }
+  .ptabs { display: none !important; }
+  nav.ptoc-part { break-after: auto; }
+  html[data-ptab="packet"] #packet, html[data-ptab="notes"] #notes { break-before: auto; }
   .packet h3.punit-h { break-before: page; margin-top: 0; padding-top: 0; border-top: none; }
-  .packet h2 + h3.punit-h { break-before: auto; margin-top: 2.2rem; }
+  .packet > h3.punit-h:first-of-type { break-before: auto; margin-top: 2.2rem; }
   .pentry-head, .pentry-src, .psec-h, .punit-h { break-after: avoid; }
   main > section:not(.packet) li.mitem { break-inside: avoid; }
   a.pref::after { content: none; }
@@ -146,6 +165,7 @@ JS = r"""
     // A brief's source line travels with its last field, so it never starts a page alone.
     var src = box.querySelector('dl.brief-list + p.osrc');
     if (src) src.previousElementSibling.lastElementChild.appendChild(src);
+    if (li.closest('.oextra')) { li.appendChild(box); return; }  // class notes and problem sets: details stay with the item
     var key = li.dataset.key, unit = li.closest('section.unit'), osec = li.closest('li.osec');
     var entry = document.createElement('div'); entry.className = 'pentry'; entry.id = 'p-' + key;
     var head = li.querySelector('.mitem-head').cloneNode(true); head.className = 'mitem-head pentry-head'; entry.appendChild(head);
@@ -157,18 +177,22 @@ JS = r"""
     ref.textContent = box.querySelector('dl.brief-list') ? 'Full brief in the packet' : 'Details in the packet';
     (foot || li).appendChild(ref);
   });
+  function unitHeading(unit, prefix) {
+    var uh = unit.querySelector(':scope > h2'), un = uh.querySelector('.num');
+    var h3 = document.createElement('h3'); h3.className = 'punit-h'; h3.id = prefix + '-' + unit.id;
+    h3.innerHTML = '<span class="punit-num">' + norm(un.textContent).toUpperCase() + '</span><span class="vh">: </span>'
+      + norm(uh.textContent.replace(un.textContent, ''));
+    return h3;
+  }
   if (packet.length) {
     var pk = document.createElement('section'); pk.id = 'packet'; pk.className = 'packet';
-    pk.innerHTML = '<h2><span class="num">Packet</span>Briefs and reading details</h2>';
+    pk.dataset.part = 'packet';
+    pk.innerHTML = '<h2><span class="num">Case packet</span>Briefs and reading details</h2>';
     var lastUnit = null, lastSec;
     packet.forEach(function (p) {
       if (p.unit !== lastUnit) {
         lastUnit = p.unit; lastSec = undefined;
-        var uh = p.unit.querySelector(':scope > h2'), un = uh.querySelector('.num');
-        var h3 = document.createElement('h3'); h3.className = 'punit-h'; h3.id = 'packet-' + p.unit.id;
-        h3.innerHTML = '<span class="punit-num">' + norm(un.textContent).toUpperCase() + '</span><span class="vh">: </span>'
-          + norm(uh.textContent.replace(un.textContent, ''));
-        pk.appendChild(h3);
+        pk.appendChild(unitHeading(p.unit, 'packet'));
       }
       if (p.osec !== lastSec) {
         lastSec = p.osec;
@@ -181,7 +205,18 @@ JS = r"""
       }
       pk.appendChild(p.entry);
     });
-    document.querySelector('main').appendChild(pk);
+    (function (m) { m.insertBefore(pk, m.querySelector(':scope > footer')); })(document.querySelector('main'));
+  }
+  var extras = $$('section.unit .oextra');
+  if (extras.length) {
+    var nt = document.createElement('section'); nt.id = 'notes'; nt.className = 'packet notes'; nt.dataset.part = 'notes';
+    nt.innerHTML = '<h2><span class="num">Class notes packet</span>Class notes and problem sets</h2>';
+    extras.forEach(function (x) {
+      nt.appendChild(unitHeading(x.closest('section.unit'), 'notes'));
+      $$('ol.oreads', x).forEach(function (o) { nt.appendChild(o); });
+      x.remove();
+    });
+    (function (m) { m.insertBefore(nt, m.querySelector(':scope > footer')); })(document.querySelector('main'));
   }
   // Folded groups (cases not discussed in class) become open, labelled groups.
   $$('main details').forEach(function (d) {
@@ -216,7 +251,7 @@ JS = r"""
     var title = norm(h.textContent.replace(vh ? vh.textContent : '', ''));
     var numText = num ? norm(num.textContent).replace(/:$/, '') : '';
     li.innerHTML = '<a href="#' + sec.id + '"><span class="pt-num">' + (num ? num.textContent : '') + '</span>' + title + '</a>';
-    if (sec.id === 'packet') { var ps = document.createElement('ol');
+    if (sec.classList.contains('packet')) { var ps = document.createElement('ol');
       $$('h3.punit-h', sec).forEach(function (h3) { var pn = h3.querySelector('.punit-num'), i = document.createElement('li');
         i.innerHTML = '<a href="#' + h3.id + '"><span class="pt-num">' + norm(pn.textContent) + '</span>' + norm(h3.textContent.replace(pn.textContent, '').replace(/^:\s*/, '')) + '</a>';
         ps.appendChild(i); });
@@ -235,7 +270,37 @@ JS = r"""
   });
   toc.appendChild(ol);
   var main = document.querySelector('main'); main.parentNode.insertBefore(toc, main);
-  document.documentElement.classList.add('print-ready');
+
+  var root = document.documentElement, parts = $$('main > section[data-part]');
+  parts.forEach(function (sec) {
+    var tl = toc.querySelector('a[href="#' + sec.id + '"]'), units = tl && tl.parentNode.querySelector('ol');
+    if (!units) return;
+    var pc = document.createElement('nav'); pc.className = 'ptoc ptoc-part'; pc.setAttribute('aria-label', 'Contents of this part');
+    pc.innerHTML = '<h2>Contents</h2>'; pc.appendChild(units.cloneNode(true));
+    var ph = sec.querySelector(':scope > h2'); ph.parentNode.insertBefore(pc, ph.nextSibling);
+  });
+  var bar = document.createElement('div'); bar.className = 'ptabs'; bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', 'Parts');
+  bar.innerHTML = '<button type="button" role="tab" data-tab="guide">Study guide</button>'
+    + (document.getElementById('packet') ? '<button type="button" role="tab" data-tab="packet">Case packet</button>' : '')
+    + (document.getElementById('notes') ? '<button type="button" role="tab" data-tab="notes">Class notes and problem sets</button>' : '');
+  toc.parentNode.insertBefore(bar, toc);
+  function tabOf(el) { var sec = el && el.closest && el.closest('main > section[data-part]'); return sec ? sec.dataset.part : 'guide'; }
+  function showTab(t) { root.dataset.ptab = t;
+    $$('.ptabs button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t ? 'true' : 'false'); }); }
+  if (/[?&]all\b/.test(location.search) || !parts.length) root.dataset.ptab = 'all';
+  else {
+    showTab(tabOf(location.hash ? document.getElementById(location.hash.slice(1)) : null));
+    bar.addEventListener('click', function (e) { var b = e.target.closest('button[data-tab]'); if (!b) return;
+      showTab(b.dataset.tab);
+      history.replaceState(null, '', b.dataset.tab === 'guide' ? location.pathname + location.search : '#' + document.querySelector('main > section[data-part="' + b.dataset.tab + '"]').id);
+      window.scrollTo(0, 0); });
+    // A link into another part switches tabs first; the browser then scrolls to the target.
+    document.addEventListener('click', function (e) { var a = e.target.closest('a[href^="#"]'); if (!a) return;
+      var t = document.getElementById(a.getAttribute('href').slice(1)); if (t) showTab(tabOf(t)); }, true);
+    window.addEventListener('hashchange', function () { var t = location.hash && document.getElementById(location.hash.slice(1));
+      if (t) { showTab(tabOf(t)); t.scrollIntoView(); } });
+  }
+  root.classList.add('print-ready');
   if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 
   // Version switch: carry the place across, as on the other pages.
@@ -249,8 +314,9 @@ VSWITCH = ('  <!-- vswitch -->\n  <nav class="vswitch" aria-label="Version"><spa
            '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html">2 · New</a>'
            '<a href="print.html" aria-current="page">2 · Print</a></span></nav>\n  <!-- /vswitch -->\n')
 
-TOOLS = ('    <div class="ptools"><button type="button" onclick="window.print()">Print or save as PDF</button>'
-         '<a href="%s" download>Download PDF</a><span class="ptools-note">Everything in Version 2 on one page.</span></div>\n'
+TOOLS = ('    <div class="ptools"><button type="button" onclick="window.print()">Print or save this tab as PDF</button>'
+         '<a href="%s" download>Download PDF (all three parts)</a><span class="ptools-note">The study guide, the case packet, '
+         'then the class notes and problem sets.</span></div>\n'
          % PDF_NAME)
 
 
