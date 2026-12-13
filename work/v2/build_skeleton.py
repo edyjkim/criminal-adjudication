@@ -666,7 +666,9 @@ def main(page, manifest, dest):
         if os.path.exists(cpath):
             CONTENT[u["id"]] = json.load(open(cpath, encoding="utf-8"))
     head = s[:s.index('<div class="layout">')]
-    head = head.replace("</style>", CSS + "</style>", 1)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import hierarchy_screen
+    head = head.replace("</style>", CSS + hierarchy_screen.CSS + "</style>", 1)
     # v1's version switch, re-pointed for v2: v2 is current, v1 sits one folder up.
     vs_a, vs_b = head.index("  <!-- vswitch -->\n"), head.index("  <!-- /vswitch -->\n")
     vs = head[vs_a:vs_b]
@@ -725,7 +727,7 @@ def main(page, manifest, dest):
             body = body.replace(key, pager)
     footer = "\n      <footer>Organized like the Fall 2026 syllabus tables of contents.</footer>\n"
     assert tail.count("</body>") == 1
-    tail = tail.replace("</body>", FOLD_JS + "</body>")
+    tail = tail.replace("</body>", FOLD_JS + hierarchy_screen.JS + "</body>")
     out = head + nav + "<main>\n" + course + "\n" + body + footer + tail
     # v1 footer line sits just before </main> in the tail; drop it so only the v2 footer remains.
     out = re.sub(r"\n\s*<footer>Compiled from.*?</footer>", "", out, count=1, flags=re.S)
