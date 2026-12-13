@@ -69,7 +69,20 @@ details.held .src { font-family: var(--mono); font-size: var(--s-xs); color: var
 .osub .osec-h { font-size: var(--s-md); }
 .osec-code { font-family: var(--mono); font-size: var(--s-xs); font-weight: 500; letter-spacing: 0.08em; color: var(--accent); min-width: 2ch; }
 .osec-sum { margin: 0; max-width: 68ch; }
+.unit-sum { max-width: 68ch; margin: 0 0 var(--s-xl); font-size: var(--s-md); }
+.unit-sum ul.bul, .unit-sum p { margin: 0; }
+.osec-key { margin: 0 0 var(--s-sm); max-width: 68ch; font-size: var(--s-md); font-weight: 600; line-height: 1.45; }
 main > section[data-page][hidden] { display: none; }
+/* The big course header shows only on the course page; unit pages start with their own unit title. */
+html[data-page]:not([data-page="home"]) header.mast { display: none; }
+header.mini-mast { display: none; }
+html[data-page]:not([data-page="home"]) header.mini-mast { display: grid; gap: 0.2rem; padding-bottom: var(--s-sm); border-bottom: 1px solid var(--fg); margin-bottom: var(--s-md); }
+nav.toc header.mini-mast a { display: block; padding: 0; color: var(--fg); text-decoration: none; font-weight: 600; font-size: var(--s-md); line-height: 1.25; }
+nav.toc header.mini-mast a::before { display: none; }
+header.mini-mast a:hover { text-decoration: underline; }
+header.mini-mast span { font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+ol.home-pages { gap: var(--s-md); }
+ol.home-pages a { font-size: var(--s-md); }
 nav.pager { display: flex; justify-content: space-between; gap: var(--s-md); margin-top: var(--s-xl); padding-top: var(--s-md); border-top: 1px solid var(--rule); }
 nav.pager a { display: grid; gap: 0.2rem; color: var(--fg); text-decoration: none; font-weight: 500; max-width: 45%; }
 nav.pager a:hover { text-decoration: underline; }
@@ -108,7 +121,7 @@ button.fold.sumtoggle { display: inline-flex; align-items: baseline; font-family
 button.fold.sumtoggle:hover { color: var(--fg); }
 .sumtoggle .fold-ic { margin-left: 0.4rem; }
 .mitem-actions .sumtoggle { margin-right: 1rem; }
-#overview, #themes { display: block; }
+#overview:not([hidden]), #themes:not([hidden]) { display: block; }
 .course-body { display: grid; gap: var(--s-md); }
 .course-lead { margin: 0; max-width: 68ch; }
 ol.course-units { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-sm); max-width: 68ch; }
@@ -200,7 +213,7 @@ FOLD_JS = """<script>
   function fromHash() {
     var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (t) { go(t); place(t); }
-    else show('course');
+    else show('home');
   }
   window.addEventListener('hashchange', fromHash);
   window.addEventListener('popstate', fromHash);
@@ -240,10 +253,8 @@ def concise(uid, key, prefix):
     text = content(uid, "concise", key)
     if not text:
         return "", ""
-    sid = "%s-%s-sum" % (prefix, key)
-    toggle = ('<button type="button" class="fold sumtoggle" aria-expanded="false" aria-controls="%s">Summary%s</button>'
-              % (sid, FOLD_IC))
-    return toggle, '<p class="isum fold-body" id="%s" hidden>%s</p>' % (sid, text)
+    # Summaries are always shown, with no toggle or label (user, 2026-12-12).
+    return "", '<p class="isum" id="%s-%s-sum">%s</p>' % (prefix, key, text)
 
 
 # Abbreviations a sentence cannot end on (case names, citations, courts, rules).
@@ -379,8 +390,8 @@ def reading_li(u, it, cards_by_item, named_by):
     aliases = plain(it["title"]) if kind == "Case" else ""
     sum_btn, sum_p = concise(uid, key, "m")
     return f"""                <li class="mitem" id="m-{key}" data-key="{key}" data-unit="{u['id']}" data-kind="{esc(kind)}" data-aliases="{esc(aliases)}" data-local="">
-                  <div class="mitem-head"><span class="okind">{KIND_LABEL.get(kind, kind)}</span><span class="mitem-title">{it['title']}</span>{tags}<span class="mitem-meta">{it['meta']}</span></div>
-                  <div class="mitem-foot"><span class="mitem-src">{it['src']}</span><span class="mitem-actions">{sum_btn}<button type="button" class="open-detail">Details</button>{goto}</span></div>{sum_p}
+                  <div class="mitem-head"><span class="okind">{KIND_LABEL.get(kind, kind)}</span><span class="mitem-title">{it['title']}</span>{tags}<span class="mitem-meta">{it['meta']}</span></div>{sum_p}
+                  <div class="mitem-foot"><span class="mitem-src">{it['src']}</span><span class="mitem-actions">{sum_btn}<button type="button" class="open-detail">Details</button>{goto}</span></div>
                   <template class="mdetail">
 {detail}
                   </template>
@@ -435,7 +446,8 @@ def outline_node(u, node, cards_by_item, named_by, depth=0):
     head = ('<span class="osec-code">%s</span>' % code_label(code) if code else "") + esc(node["title"])
     hn = "h3" if depth == 0 else "h4"
     sec = content(uid, "sections", code or "all")
-    summary = ('%s\n              %s' % (prose(sec["summary"], "osec-sum"), src_line(sec["source"]))
+    key_idea = ('<p class="osec-key">%s</p>\n              ' % sec["key"]) if sec and sec.get("key") else ""
+    summary = (key_idea + '%s\n              %s' % (prose(sec["summary"], "osec-sum"), src_line(sec["source"]))
                if sec else SUMMARY_TBW)
     if node["section"] and not node["section"]["cards"]:
         # No cases, so nothing to synthesize: the section shows its summary and readings without tabs.
@@ -470,8 +482,8 @@ def outline_node(u, node, cards_by_item, named_by, depth=0):
         subs = '\n              <ol class="osub">\n' + "\n".join(
             outline_node(u, c, cards_by_item, named_by, depth + 1) for c in node["children"]) + "\n              </ol>"
     return f"""            <li class="osec" id="{oid}">
-              <{hn} class="osec-h">{fold_head(oid + '-fold', head)}</{hn}>
-              <div class="osec-body fold-body" id="{oid}-fold" hidden>{inner}{subs}
+              <{hn} class="osec-h">{head}</{hn}>
+              <div class="osec-body" id="{oid}-fold">{inner}{subs}
               </div>
             </li>"""
 
@@ -514,8 +526,8 @@ def unit_html(u):
     if extra:
         xid = uid + "-extra"
         blocks.append('          <div class="oextra" id="%s">\n            <h3 class="oextra-h">%s</h3>\n'
-                      '            <div class="fold-body" id="%s-fold" hidden>\n'
-                      '            <ol class="oreads">\n' % (xid, fold_head(xid + "-fold", "Class notes and problem sets"), xid)
+                      '            <div id="%s-fold">\n'
+                      '            <ol class="oreads">\n' % (xid, "Class notes and problem sets", xid)
                       + "\n".join(reading_li(u, it, cards_by_item, named_by) for it in extra)
                       + "\n            </ol>\n            </div>\n          </div>")
     if u["held"]:
@@ -528,13 +540,35 @@ def unit_html(u):
             </ul>
           </details>""")
     name = "Introduction" if uid == "intro" else u["num"]
+    # A short unit-level summary under the title (user, 2026-12-12), kept in content_course.json.
+    cpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content_course.json")
+    usum = (json.load(open(cpath, encoding="utf-8")).get("unit_summaries", {}).get(uid)
+            if os.path.exists(cpath) else None)
+    usum_html = ('        <div class="unit-sum">%s</div>\n' % prose(usum)) if usum else ""
     return f"""      <section id="{uid}" class="unit" data-page="{uid}">
         <h2><span class="num">{name}</span>{esc(u['title'])}</h2>
-        <div class="unit-body outline" id="{uid}-fold">
+{usum_html}        <div class="unit-body outline" id="{uid}-fold">
 {chr(10).join(blocks)}
         </div>
 @@PAGER:{uid}@@
       </section>"""
+
+
+def home_html(m):
+    """The landing page: links to the course page and every unit, with one line on what each covers."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content_course.json")
+    c = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    desc = dict((uid, text) for uid, text in c.get("overview", {}).get("units", []))
+    rows = ['          <li><a href="#overview"><span class="cu-num">Course</span> Overview</a>'
+            '<span class="cu-desc">What the course covers, unit by unit.</span></li>',
+            '          <li><a href="#themes"><span class="cu-num">Course</span> Key themes</a>'
+            '<span class="cu-desc">The ideas that recur across the units.</span></li>']
+    for u in m["units"]:
+        label = "Introduction" if u["id"] == "intro" else u["num"]
+        rows.append('          <li><a href="#%s"><span class="cu-num">%s</span> %s</a><span class="cu-desc">%s</span></li>'
+                    % (u["id"], label, esc(u["title"]), desc.get(u["id"], "")))
+    return ('      <section id="home" data-page="home">\n        <h2><span class="num">Contents</span>Pages</h2>\n'
+            '        <ol class="course-units home-pages">\n%s\n        </ol>\n@@PAGER:home@@\n      </section>\n' % "\n".join(rows))
 
 
 def course_html(m):
@@ -557,9 +591,9 @@ def course_html(m):
         th = '        <ol class="themes">\n%s\n        </ol>' % th
     else:
         th = '        <p class="placeholder">To be written.</p>'
-    return ('      <section id="overview" data-page="course">\n        <h2><span class="num">Overview</span>What the course covers</h2>\n%s\n'
-            '      </section>\n      <section id="themes" data-page="course">\n        <h2><span class="num">Key themes</span>Ideas that recur '
-            'across the units</h2>\n%s\n@@PAGER:course@@\n      </section>\n' % (ov, th))
+    return ('      <section id="overview" data-page="overview">\n        <h2><span class="num">Overview</span>What the course covers</h2>\n%s\n'
+            '@@PAGER:overview@@\n      </section>\n      <section id="themes" data-page="themes">\n        <h2><span class="num">Key themes</span>Ideas that recur '
+            'across the units</h2>\n%s\n@@PAGER:themes@@\n      </section>\n' % (ov, th))
 
 
 def main(page, manifest, dest):
@@ -577,6 +611,15 @@ def main(page, manifest, dest):
     head = re.sub(r'<div class="mast-controls">.*?</div>\n',
                   '<p class="v2-note">Organized like the syllabus tables of contents.</p>\n', head, count=1, flags=re.S)
     nav = s[s.index('<div class="layout">'):s.index("<main>")]
+    # The small header sits at the top of the sidebar (hidden on the landing page, which has the full one).
+    nav = nav.replace('<nav class="toc" aria-label="Contents">\n', '<nav class="toc" aria-label="Contents">\n'
+                      '      <header class="mini-mast"><a href="#home">Criminal Adjudication</a>'
+                      '<span>Columbia Law · Fall 2026</span></header>\n', 1)
+    assert 'class="mini-mast"' in nav
+    # The rail gets a link to the landing page.
+    nav = nav.replace('<ol>\n        <li><a href="#overview">', '<ol>\n        <li><a href="#home"><span class="n">—</span><span>Home</span></a></li>\n'
+                      '        <li><a href="#overview">', 1)
+    assert 'href="#home"' in nav
     tail = s[s.index("    </main>"):]
     # A link to a card inside a closed "Not discussed in class" fold opens the fold before scrolling.
     open_tab = "if (panel && panel.hidden) document.querySelector('[aria-controls=\"' + panel.id + '\"]').click();"
@@ -597,9 +640,9 @@ def main(page, manifest, dest):
     tail = tail.replace(old_goto, "    var g = li.querySelector('a.goto');\n    $('drawer-goto').hidden = !g;\n"
                         "    if (g) { $('drawer-goto').setAttribute('href', g.getAttribute('href')); "
                         "$('drawer-goto').textContent = g.textContent; }\n")
-    course = course_html(m)
+    course = home_html(m) + course_html(m)
     body = "\n\n".join(unit_html(u) for u in m["units"])
-    pages = [("course", "overview", "Course overview")] + [
+    pages = [("home", "home", "Home"), ("overview", "overview", "Overview"), ("themes", "themes", "Key themes")] + [
         (u["id"], u["id"], ("Introduction" if u["id"] == "intro" else u["num"]) + ": " + u["title"]) for u in m["units"]]
     for i, (pid, _, _) in enumerate(pages):
         prev_ = ('<a class="pg-prev" href="#%s"><span class="pg-dir">Previous</span>%s</a>' % (pages[i - 1][1], esc(pages[i - 1][2]))

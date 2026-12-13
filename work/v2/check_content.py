@@ -99,6 +99,7 @@ def check(target_path, part_path):
                     for n, rx in non_main_rx:
                         if rx.search(txt):
                             probs.append("%s section %s %s: names a non-main case (%s)" % (uid, s["code"], f, n))
+            check_text("%s section %s key" % (uid, s["code"]), sec.get("key"), "concise", probs)
             if s["type"] != "leaf-with-cases" and sec.get("synthesis"):
                 probs.append("%s section %s: has synthesis but no cases" % (uid, s["code"]))
         allk = tu["items"] + tu["cards"] + tu["class_notes_and_problems"]
