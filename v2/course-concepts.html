@@ -480,6 +480,7 @@ html.v2h ol.otree > li.osec:first-child { margin-top: var(--s-lg); }
 html.v2h h3.osec-h { font-size: var(--s-xl); font-weight: 600; line-height: 1.2; display: flex; align-items: center; gap: 0.75rem; }
 html.v2h h3.osec-h .osec-code { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; padding: 0 0.3em;
   background: var(--fg); color: var(--bg); font-family: var(--mono); font-size: var(--s-md); font-weight: 500; border-radius: 2px; }
+html.v2h .hv-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: pre; }
 html.v2h p.osec-key { font-size: var(--s-lg); font-weight: 500; line-height: 1.4; background: var(--panel); padding: var(--s-md) var(--s-lg); border-radius: 2px; max-width: 46rem; }
 html.v2h p.osec-key::before { content: "Key idea"; display: block; margin-bottom: 0.3rem; font-family: var(--mono); font-size: var(--s-xs); font-weight: 400;
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
@@ -6382,8 +6383,11 @@ document.addEventListener('click', function (e) {
 (function () {
   document.documentElement.classList.add('v2h');
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
-  $$('h3.osec-h > .osec-code').forEach(function (c) { c.textContent = c.textContent.replace(/[.\s]+$/, ''); });
-  $$('h4.osec-h > .osec-code').forEach(function (c) { var o = c.closest('li.osec'); var m = o && o.id.match(/-o-(.+)$/); if (m) c.textContent = m[1].split('-').join('.'); });
+  // The badge shows the letter alone; a hidden ". " keeps headings reading "A. Title" for screen readers.
+  $$('h3.osec-h > .osec-code').forEach(function (c) { c.textContent = c.textContent.replace(/[.\s]+$/, '');
+    var v = document.createElement('span'); v.className = 'hv-sr'; v.textContent = '. '; c.appendChild(v); });
+  $$('h4.osec-h > .osec-code').forEach(function (c) { var o = c.closest('li.osec'); var m = o && o.id.match(/-o-(.+)$/); if (m) c.textContent = m[1].split('-').join('.');
+    var v = document.createElement('span'); v.className = 'hv-sr'; v.textContent = ' '; c.appendChild(v); });
   function label(t) { var p = document.createElement('p'); p.className = 'hv-label'; p.textContent = t; return p; }
   $$('main > section.unit ol.oreads').forEach(function (ol) { if (!ol.closest('.oextra')) ol.parentNode.insertBefore(label('Readings'), ol); });
   $$('ol.chain').forEach(function (ol) { ol.parentNode.insertBefore(label('Cases'), ol); });
@@ -6406,7 +6410,7 @@ document.addEventListener('click', function (e) {
       var h = o.querySelector(':scope > .osec-h'); if (!h) return;
       var c = h.querySelector('.osec-code'), li = document.createElement('li'), a = document.createElement('a');
       var code = c ? c.textContent.replace(/[.\s]+$/, '') : '';
-      a.href = '#' + o.id; a.innerHTML = '<b></b>'; a.firstChild.textContent = code;
+      a.href = '#' + o.id; a.innerHTML = '<b></b><span class="hv-sr"> </span>'; a.firstChild.textContent = code;
       a.appendChild(document.createTextNode(h.textContent.replace(c ? c.textContent : '', '').trim()));
       if (o.parentElement.classList.contains('osub')) li.className = 'hv-sub';
       li.appendChild(a); box.querySelector('ol').appendChild(li);
