@@ -484,6 +484,19 @@ html.print-page main > section:first-child { margin-top: 0; }
 .pbrief section.dbrief { display: block; }
 .pbrief .dbrief h4 { display: none; }
 .pt-sep { font-size: 0; }
+a.pref { margin-left: auto; font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg); text-decoration: none; }
+a.pref::after { content: " →"; }
+a.pref:hover { text-decoration: underline; }
+.packet h3.punit-h { margin: var(--s-xxl) 0 var(--s-md); padding-top: var(--s-lg); border-top: 1px solid var(--fg); font-size: var(--s-lg); font-weight: 600; }
+.packet h3.punit-h .punit-num { display: block; margin-bottom: 0.3rem; font-family: var(--mono); font-size: var(--s-xs); font-weight: 500; letter-spacing: 0.08em; color: var(--accent); }
+.packet h4.psec-h { margin: var(--s-xl) 0 var(--s-sm); font-size: var(--s-md); font-weight: 600; }
+.packet h4.psec-h .osec-code { margin-right: 0.4rem; }
+.pentry { margin: 0 0 var(--s-lg); padding-top: var(--s-md); border-top: 1px solid var(--rule); }
+.pentry .pentry-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.6rem; }
+.pentry .pentry-src { margin: 0.3rem 0 0; font-family: var(--mono); font-size: var(--s-xs); color: var(--muted); }
+.pentry .pentry-src a { color: var(--muted); }
+.pentry .pbrief { margin-top: var(--s-sm); }
+.packet h2 + h3.punit-h { margin-top: var(--s-xl); }
 ul.pkeep-head + ul.bul { margin-top: 0 !important; }
 ul.pkeep-head { margin-bottom: 0; }
 .vh { font-size: 1px; line-height: 0; letter-spacing: -0.5px; color: transparent; }  /* in the bookmark text, invisible on the page */
@@ -510,6 +523,11 @@ html.print-page a.goto::after { content: none; }
   html.print-page main > section { border-top: none; margin-top: 0; padding-top: 0; break-before: page; }
   html.print-page main > section:first-child { break-before: auto; }
   nav.ptoc { break-after: page; }
+  .packet h3.punit-h { break-before: page; margin-top: 0; padding-top: 0; border-top: none; }
+  .packet h2 + h3.punit-h { break-before: auto; margin-top: 2.2rem; }
+  .pentry-head, .pentry-src, .psec-h, .punit-h { break-after: avoid; }
+  main > section:not(.packet) li.mitem { break-inside: avoid; }
+  a.pref::after { content: none; }
   h1, h2, h3, h4, .osec-key, .plabel, dt, .mitem-head, .ccard-head { break-after: avoid; }
   .pkeep, .ccard, .mitem-head, .isum, dl.brief-list > div, ul.bul > li, .unit-sum, nav.ptoc li { break-inside: avoid; }
   /* Grids ignore "keep together" hints in print; use plain blocks with margins instead of grid gaps. */
@@ -5974,7 +5992,9 @@ html.print-page a.goto::after { content: none; }
       if (li0) { var head = li0.querySelector('.mitem-head'), sum = li0.querySelector('.isum');
         var k = keep([head, sum]); k.insertBefore(rl, k.firstChild); } }
   });
-  // Each reading: the drawer content (brief, summary or note) under the reading, unless it only repeats the summary.
+  // Each reading's details (brief, summary or note) go to the packet at the end, grouped by unit and section, unless they
+  // only repeat the reading's summary. The reading links to its packet entry and the entry links back.
+  var packet = [];
   $$('li.mitem').forEach(function (li) {
     var tpl = li.querySelector('template.mdetail'), sum = li.querySelector('.isum');
     var foot = li.querySelector('.mitem-foot'); if (foot) { var a = foot.querySelector('.mitem-actions'); if (a) a.remove(); }
@@ -5982,13 +6002,48 @@ html.print-page a.goto::after { content: none; }
     var box = document.createElement('div'); box.className = 'pbrief'; box.appendChild(tpl.content.cloneNode(true)); tpl.remove();
     var text = norm(box.textContent), h = box.querySelector('h4'); if (h) text = norm(text.replace(norm(h.textContent), ''));
     if (sum && box.querySelector('dl') === null && norm(sum.textContent) && text.indexOf(norm(sum.textContent)) === 0
-        && text.length <= norm(sum.textContent).length + 120) return;  // the drawer repeats the summary
+        && text.length <= norm(sum.textContent).length + 120) return;  // the details repeat the summary
     if (!norm(box.textContent)) return;
-    li.appendChild(box);
     // A brief's source line travels with its last field, so it never starts a page alone.
     var src = box.querySelector('dl.brief-list + p.osrc');
     if (src) src.previousElementSibling.lastElementChild.appendChild(src);
+    var key = li.dataset.key, unit = li.closest('section.unit'), osec = li.closest('li.osec');
+    var entry = document.createElement('div'); entry.className = 'pentry'; entry.id = 'p-' + key;
+    var head = li.querySelector('.mitem-head').cloneNode(true); head.className = 'mitem-head pentry-head'; entry.appendChild(head);
+    var back = document.createElement('p'); back.className = 'pentry-src';
+    var srcText = li.querySelector('.mitem-src'); back.innerHTML = (srcText ? srcText.innerHTML + ' · ' : '') + '<a href="#' + li.id + '">Back to the reading</a>';
+    entry.appendChild(back); entry.appendChild(box);
+    packet.push({ unit: unit, osec: osec, entry: entry });
+    var ref = document.createElement('a'); ref.className = 'pref'; ref.href = '#p-' + key;
+    ref.textContent = box.querySelector('dl.brief-list') ? 'Full brief in the packet' : 'Details in the packet';
+    (foot || li).appendChild(ref);
   });
+  if (packet.length) {
+    var pk = document.createElement('section'); pk.id = 'packet'; pk.className = 'packet';
+    pk.innerHTML = '<h2><span class="num">Packet</span>Briefs and reading details</h2>';
+    var lastUnit = null, lastSec;
+    packet.forEach(function (p) {
+      if (p.unit !== lastUnit) {
+        lastUnit = p.unit; lastSec = undefined;
+        var uh = p.unit.querySelector(':scope > h2'), un = uh.querySelector('.num');
+        var h3 = document.createElement('h3'); h3.className = 'punit-h'; h3.id = 'packet-' + p.unit.id;
+        h3.innerHTML = '<span class="punit-num">' + norm(un.textContent).toUpperCase() + '</span><span class="vh">: </span>'
+          + norm(uh.textContent.replace(un.textContent, ''));
+        pk.appendChild(h3);
+      }
+      if (p.osec !== lastSec) {
+        lastSec = p.osec;
+        var h4 = document.createElement('h4'); h4.className = 'psec-h';
+        if (p.osec) { var oh = p.osec.querySelector(':scope > .osec-h'), oc = oh.querySelector('.osec-code');
+          var code = (p.osec.id.split('-o-')[1] || '').replace(/-/g, '.'); if (code.indexOf('.') < 0) code += '.';
+          h4.innerHTML = (oc ? '<span class="osec-code">' + code + '</span><span class="vh"> </span>' : '') + norm(oh.textContent.replace(oc ? oc.textContent : '', '')); }
+        else h4.textContent = 'Class notes and problem sets';
+        pk.appendChild(h4);
+      }
+      pk.appendChild(p.entry);
+    });
+    document.querySelector('main').appendChild(pk);
+  }
   // Folded groups (cases not discussed in class) become open, labelled groups.
   $$('main details').forEach(function (d) {
     var g = document.createElement('div'); g.className = 'pgroup ' + d.className;
@@ -6022,6 +6077,11 @@ html.print-page a.goto::after { content: none; }
     var title = norm(h.textContent.replace(vh ? vh.textContent : '', ''));
     var numText = num ? norm(num.textContent).replace(/:$/, '') : '';
     li.innerHTML = '<a href="#' + sec.id + '"><span class="pt-num">' + (num ? num.textContent : '') + '</span>' + title + '</a>';
+    if (sec.id === 'packet') { var ps = document.createElement('ol');
+      $$('h3.punit-h', sec).forEach(function (h3) { var pn = h3.querySelector('.punit-num'), i = document.createElement('li');
+        i.innerHTML = '<a href="#' + h3.id + '"><span class="pt-num">' + norm(pn.textContent) + '</span>' + norm(h3.textContent.replace(pn.textContent, '').replace(/^:\s*/, '')) + '</a>';
+        ps.appendChild(i); });
+      li.appendChild(ps); ol.appendChild(li); return; }
     var subs = $$('li.osec', sec).filter(function (o) { return o.parentElement.closest('li.osec') === null; });
     if (subs.length > 1 || (subs.length === 1 && subs[0].querySelector('.osec-code'))) {
       var sub = document.createElement('ol');
