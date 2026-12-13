@@ -597,7 +597,8 @@ def main(page, manifest, dest):
     vs_a, vs_b = head.index("  <!-- vswitch -->\n"), head.index("  <!-- /vswitch -->\n")
     vs = head[vs_a:vs_b]
     vs = vs.replace('<a href="course-concepts.html" aria-current="page">1 · Original</a><a href="v2/course-concepts.html">2 · New</a>',
-                    '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html" aria-current="page">2 · New</a>')
+                    '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html" aria-current="page">2 · New</a>'
+                    '<a href="print.html">2 · Print</a>')
     assert 'href="../course-concepts.html"' in vs
     head = head[:vs_a] + vs + head[vs_b:]
     head = re.sub(r'<div class="mast-controls">.*?</div>\n',
@@ -657,6 +658,10 @@ def main(page, manifest, dest):
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     open(dest, "w", encoding="utf-8").write(out)
     print("wrote", dest, len(out), "bytes")
+    # The printer-friendly page is made from the finished v2 page, next to it.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_print
+    build_print.make(dest, os.path.join(os.path.dirname(dest), "print.html"))
 
 
 if __name__ == "__main__":
