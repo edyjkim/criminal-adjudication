@@ -593,6 +593,13 @@ def main(page, manifest, dest):
             CONTENT[u["id"]] = json.load(open(cpath, encoding="utf-8"))
     head = s[:s.index('<div class="layout">')]
     head = head.replace("</style>", CSS + "</style>", 1)
+    # v1's version switch, re-pointed for v2: v2 is current, v1 sits one folder up.
+    vs_a, vs_b = head.index("  <!-- vswitch -->\n"), head.index("  <!-- /vswitch -->\n")
+    vs = head[vs_a:vs_b]
+    vs = vs.replace('<a href="course-concepts.html" aria-current="page">1 · Original</a><a href="v2/course-concepts.html">2 · New</a>',
+                    '<a href="../course-concepts.html">1 · Original</a><a href="course-concepts.html" aria-current="page">2 · New</a>')
+    assert 'href="../course-concepts.html"' in vs
+    head = head[:vs_a] + vs + head[vs_b:]
     head = re.sub(r'<div class="mast-controls">.*?</div>\n',
                   '<p class="v2-note">Organized like the syllabus tables of contents.</p>\n', head, count=1, flags=re.S)
     nav = s[s.index('<div class="layout">'):s.index("<main>")]

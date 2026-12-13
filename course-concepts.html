@@ -345,11 +345,24 @@ nav.toc a[aria-current="location"]::before { opacity: 1; }
 /* gk: outside-the-materials tag */
 .gk { display: inline-block; margin-left: 0.4rem; padding: 0 0.3rem; border: 1px solid var(--rule); border-radius: var(--radius); font-family: var(--mono); font-size: var(--s-xs); font-weight: 400; font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; cursor: help; vertical-align: 0.1em; line-height: 1.5; }
 .gk:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+/* Version switch (shared with v2, which copies this style block) */
+.vswitch { display: flex; justify-content: flex-end; align-items: center; gap: var(--s-sm); margin: 0 0 var(--s-lg); font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; }
+.vswitch .vs-label { color: var(--muted); }
+.vswitch .vs-group { display: inline-flex; border: 1px solid var(--fg); border-radius: var(--radius); overflow: hidden; }
+.vswitch a { padding: 0.3rem 0.7rem; color: var(--fg); text-decoration: none; transition: background-color 0.15s ease, color 0.15s ease; }
+.vswitch a + a { border-left: 1px solid var(--fg); }
+.vswitch a:hover { background: var(--rule); }
+.vswitch a[aria-current="page"] { background: var(--fg); color: var(--bg); }
+.vswitch a:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 </style>
 
 </head>
 <body>
 <div class="wrap">
+  <!-- vswitch -->
+  <nav class="vswitch" aria-label="Version"><span class="vs-label">Version</span><span class="vs-group"><a href="course-concepts.html" aria-current="page">1 · Original</a><a href="v2/course-concepts.html">2 · New</a></span></nav>
+  <script>document.querySelectorAll('.vswitch a:not([aria-current])').forEach(function (a) { a.addEventListener('click', function () { if (location.hash) a.href = a.getAttribute('href').split('#')[0] + location.hash; }); });</script>
+  <!-- /vswitch -->
   <header class="mast">
     <span class="eyebrow">Columbia Law · Fall 2026 · Prof. Paul Shechtman</span>
     <h1>Criminal Adjudication</h1>
