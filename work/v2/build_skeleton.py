@@ -6,7 +6,7 @@ Model (mirrors the syllabus tables of contents):
       1. Sub-section                 (same; a parent section shows its own summary, then its sub-sections)
         a. Sub-sub-section
 Each leaf section (one with readings) has two tabs: Overview (its principles summary and readings) and Synthesis (its
-case cards). Units, sections and the class-notes box collapse from their headings and start collapsed. Class notes, problem sets and held-back items close each
+case cards). Each unit is its own page, with sections always open. Class notes and problem sets close each
 unit. Text is a placeholder unless a unit has
 work/v2/content_<uid>.json (sections, briefs, shorts, notes, rules); the older drafts (overview_*.json,
 summary_*.json, card_rules.json) stay on disk but are not used.
@@ -52,13 +52,6 @@ details.cfold > .chain { margin-top: var(--s-sm); }
 /* v2 skeleton */
 .v2-note { margin: 0; font-size: var(--s-sm); color: var(--muted); max-width: 68ch; }
 .tbw { color: var(--muted); font-style: italic; }
-details.held { border: 1px dashed var(--rule); border-radius: var(--radius); padding: var(--s-md) var(--s-lg); }
-details.held summary { cursor: pointer; font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-details.held summary:hover { color: var(--fg); }
-details.held summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
-details.held p { margin: var(--s-sm) 0 0; font-size: var(--s-xs); color: var(--muted); }
-details.held ul { margin: var(--s-sm) 0 0; padding-left: 1.1rem; display: grid; gap: 0.3rem; font-size: var(--s-sm); }
-details.held .src { font-family: var(--mono); font-size: var(--s-xs); color: var(--muted); }
 /* v2 outline: the syllabus hierarchy */
 .outline { display: grid; gap: var(--s-xl); min-width: 0; }
 .otree, .osub { list-style: none; margin: 0; padding: 0; }
@@ -530,15 +523,7 @@ def unit_html(u):
                       '            <ol class="oreads">\n' % (xid, "Class notes and problem sets", xid)
                       + "\n".join(reading_li(u, it, cards_by_item, named_by) for it in extra)
                       + "\n            </ol>\n            </div>\n          </div>")
-    if u["held"]:
-        held = "\n".join('<li>%s <span class="src">%s</span></li>' % (h["title"], h["src"]) for h in u["held"])
-        blocks.append(f"""          <details class="held">
-            <summary>Held back from v2 ({len(u['held'])})</summary>
-            <p>In v1 but not named in the syllabus. Listed with v1's source line so you can decide whether to bring any back.</p>
-            <ul>
-{held}
-            </ul>
-          </details>""")
+    # Held-back items (in v1 but not in the syllabus) are not shown on the published page (user, 2026-12-12).
     name = "Introduction" if uid == "intro" else u["num"]
     # A short unit-level summary under the title (user, 2026-12-12), kept in content_course.json.
     cpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content_course.json")
