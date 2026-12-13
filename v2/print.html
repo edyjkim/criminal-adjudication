@@ -586,6 +586,106 @@ html.print-page a.goto::after { content: none; }
   a { color: inherit; text-decoration: none; }
   .role, .ctier { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+@media screen { .hier-inunit { display: none; } }
+/* ---- Print hierarchy (html.hier; ?flat turns it off) ----
+   L1 unit: new page, heavy rule, red eyebrow, 24pt title, summary, "In this unit" list.
+   L2 section: dark rule, solid letter badge, 16.5pt title, key idea in a tinted callout.
+   L2b sub-section: red code, 12pt title.
+   L3 block: red mono label with a hairline to the margin (Overview, Synthesis, Cases, Readings).
+   L4 item: case cards (name 9.5pt semibold), reading index rows (kind in a hanging column), packet
+      entries (12pt name, brief fields in a label column), class notes (red class eyebrow, 12pt title).
+   L5 metadata: 7pt grey mono. */
+@media print {
+  html.hier { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  /* L1 unit */
+  html.hier main > section.unit { border-top: 3pt solid var(--fg) !important; padding-top: var(--s-md) !important; }
+  html.hier main > section.unit > p.h2-num { color: var(--accent); margin: 0 0 0.2rem; }
+  html.hier main > section.unit > h2 { font-size: var(--s-xxl); font-weight: 600; line-height: 1.1; margin: 0 0 var(--s-md); }
+  html.hier .unit-sum ul.bul { font-size: var(--s-lg); line-height: 1.45; }
+  html.hier .unit-sum ul.bul li { margin-bottom: 0.35rem; }
+  html.hier .hier-inunit { margin: var(--s-lg) 0 var(--s-xl); padding: var(--s-sm) var(--s-md); background: var(--panel); border-radius: 2px; }
+  html.hier .hier-inunit p { margin: 0 0 0.35rem; font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  html.hier .hier-inunit ol { list-style: none; margin: 0; padding: 0; }
+  html.hier .hier-inunit li { font-size: var(--s-sm); line-height: 1.5; break-inside: avoid; font-family: var(--sans); text-transform: none; letter-spacing: 0; }
+  html.hier .hier-inunit li.intop { margin-top: 0.2rem; }
+  html.hier .hier-inunit li.insub { font-size: var(--s-xs); }
+  html.hier .hier-inunit li b { font-family: var(--mono); font-weight: 500; color: var(--accent); display: inline-block; min-width: 2.2em; }
+  html.hier .hier-inunit li.insub { padding-left: 2.2em; color: var(--muted); }
+  /* L2 section */
+  html.hier li.osec { border-top: 1pt solid var(--fg) !important; padding-top: var(--s-md) !important; margin-top: var(--s-xl) !important; }
+  html.hier h3.osec-h, html.hier h4.psec-h { font-size: var(--s-xl); font-weight: 600; line-height: 1.2; margin: 0 0 var(--s-md); display: flex !important; align-items: center; gap: 0.6rem; }
+  html.hier h3.osec-h .osec-code, html.hier h4.psec-h.l2 .osec-code { display: inline-flex; align-items: center; justify-content: center;
+    min-width: 1.5em; height: 1.5em; padding: 0 0.3em; background: var(--fg); color: var(--bg); font-family: var(--mono); font-size: var(--s-md);
+    font-weight: 500; border-radius: 2px; }
+  html.hier p.osec-key { font-size: var(--s-lg); font-weight: 500; line-height: 1.4; background: var(--panel); padding: var(--s-sm) var(--s-md);
+    border-radius: 2px; margin: 0 0 var(--s-md); }
+  html.hier p.osec-key::before { content: "Key idea"; display: block; margin-bottom: 0.25rem; font-family: var(--mono); font-size: var(--s-xs);
+    font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  html.hier p.osec-key { break-inside: avoid; }
+  html.hier h3.osec-h, html.hier h4.osec-h, html.hier h4.psec-h { break-after: avoid; }
+  /* L2b sub-section */
+  html.hier ol.osub { margin-top: var(--s-lg) !important; }
+  html.hier ol.osub > li.osec { border-top: 0.5pt solid var(--muted) !important; margin-top: var(--s-lg) !important; padding-top: var(--s-sm) !important; }
+  html.hier h4.osec-h, html.hier h4.psec-h.l2b { font-size: var(--s-lg); font-weight: 600; margin: 0 0 var(--s-sm); display: flex !important; gap: 0.5rem; align-items: baseline; }
+  html.hier h4.osec-h .osec-code, html.hier h4.psec-h.l2b .osec-code { font-family: var(--mono); font-size: var(--s-md); font-weight: 500; color: var(--accent);
+    background: none; min-width: 0; height: auto; padding: 0; }
+  html.hier ol.osub p.osec-key { font-size: var(--s-md); }
+  /* L2c third level (C.4.a): no rule, body-size title, grey code */
+  html.hier ol.osub ol.osub > li.osec { border-top: 0 !important; margin-top: var(--s-lg) !important; padding-top: 0 !important; }
+  html.hier ol.osub ol.osub > li.osec > .osec-h, html.hier h4.psec-h.l2c { font-size: var(--s-md); }
+  html.hier ol.osub ol.osub > li.osec > .osec-h .osec-code, html.hier h4.psec-h.l2c .osec-code { color: var(--muted); font-size: var(--s-sm); }
+  html.hier .packet h4.psec-h.l2c { border-top: 0; margin-top: var(--s-md) !important; padding-top: 0; }
+  /* L3 block labels */
+  html.hier p.plabel { display: flex !important; align-items: center; gap: 0.6rem; color: var(--accent) !important; margin: var(--s-lg) 0 var(--s-sm) !important;
+    font-size: var(--s-xs) !important; letter-spacing: 0.08em; }
+  html.hier p.plabel::after { content: ""; flex: 1; border-top: 0.5pt solid var(--rule); }
+  /* L4 case cards */
+  html.hier ol.chain > li { margin-bottom: var(--s-md) !important; }
+  html.hier .ccard-head { display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+  html.hier .ccard-name { font-size: var(--s-md); font-weight: 600; font-style: italic; }
+  html.hier .ccard .isum { margin-top: 0.2rem; }
+  /* L4 reading index rows: kind in a hanging column */
+  html.hier main > section:not([data-part]) ol.oreads li.mitem { position: relative; padding-left: 6.5rem !important; margin-bottom: var(--s-sm) !important; }
+  html.hier main > section:not([data-part]) ol.oreads li.mitem .okind { position: absolute; left: 0; width: 6rem; color: var(--muted); }
+  html.hier main > section:not([data-part]) ol.oreads li.mitem .pkeep > p.plabel + .mitem-head .okind { top: auto; }
+  html.hier main > section:not([data-part]) ol.oreads li.mitem .pkeep > p.plabel { margin-left: -6.5rem !important; }
+  html.hier main > section:not([data-part]) ol.oreads li.mitem .mitem-title { font-weight: 500; }
+  html.hier main > section:not([data-part]) ol.oreads li.mitem .mitem-foot { margin-top: 0.1rem; }
+  /* L4 packet entries */
+  html.hier .pentry { padding-top: var(--s-md) !important; margin-top: var(--s-md) !important; }
+  html.hier .pentry-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; }
+  html.hier .pentry-head .okind { flex-basis: 100%; color: var(--accent); }
+  html.hier .pentry-head .mitem-title { font-size: var(--s-lg); font-weight: 600; }
+  /* Hanging label, not a grid: Chrome ignores keep-together rules inside grid cells. */
+  html.hier .pbrief dl.brief-list > div { display: block !important; position: relative; min-height: 2.4em; margin-bottom: var(--s-sm); }
+  html.hier .pbrief dl.brief-list dt { font-family: var(--mono); font-size: var(--s-xs); font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); padding-top: 0.2rem; position: absolute; left: 0; top: 0; width: 7.5rem; }
+  html.hier .pbrief dl.brief-list dd { margin: 0 0 0 8.5rem; }
+  html.hier .pbrief dl.brief-list dd > :first-child { margin-top: 0 !important; padding-top: 0; }
+  html.hier .pbrief dl.brief-list dd > ul.bul { margin: 0; }
+  html.hier .pbrief dl.brief-list > div > p.osrc { margin-left: 8.5rem; }
+  html.hier li.bul-group > .bul-h { display: block; break-after: avoid; }
+  html.hier li.bul-group > ul > li:first-child { break-before: avoid; break-inside: avoid; }
+  html.hier .pbrief dl.brief-list dd p.osrc { margin-top: var(--s-xs); }
+  /* L4 class notes */
+  html.hier .notes li.mitem { margin-bottom: var(--s-lg) !important; padding-top: var(--s-md) !important; border-top: 0.5pt solid var(--rule) !important; }
+  html.hier .notes li.mitem .mitem-head { display: block; }
+  html.hier .notes li.mitem .hier-eyebrow { display: block; font-family: var(--mono); font-size: var(--s-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+  html.hier .notes li.mitem .okind { display: none; }
+  html.hier .notes li.mitem .mitem-title { display: block; font-size: var(--s-lg); font-weight: 600; margin: 0.1rem 0 0.25rem; }
+  html.hier .notes li.mitem .mitem-meta { display: none; }
+  html.hier .notes li.mitem > .isum { color: var(--muted); }
+  /* L1 in the packet and class notes */
+  html.hier .packet h3.punit-h { border-top: 3pt solid var(--fg); padding-top: var(--s-md); font-size: var(--s-xxl); font-weight: 600; line-height: 1.1; }
+  html.hier .packet h3.punit-h .punit-num { display: block; color: var(--accent); margin-bottom: 0.2rem; }
+  html.hier .packet h4.psec-h { border-top: 1pt solid var(--fg); padding-top: var(--s-md); margin-top: var(--s-xl) !important; }
+  html.hier .packet h4.psec-h.l2b { border-top: 0.5pt solid var(--muted); margin-top: var(--s-lg) !important; padding-top: var(--s-sm); }
+  /* The last item of a list leaves no margin to spill onto a blank page. */
+  html.hier li.mitem:last-child, html.hier ol.chain > li:last-child, html.hier .pentry:last-child { margin-bottom: 0 !important; }
+  /* L5 metadata */
+  html.hier p.osrc, html.hier .mitem-src, html.hier .pentry-src, html.hier .mitem-meta { font-family: var(--mono); font-size: var(--s-xs) !important; color: var(--muted); }
+}
 </style>
 
 </head>
@@ -6226,6 +6326,107 @@ html.print-page a.goto::after { content: none; }
     window.addEventListener('hashchange', function () { var t = location.hash && document.getElementById(location.hash.slice(1));
       if (t) { showTab(tabOf(t)); t.scrollIntoView(); } });
   }
+
+  // ---- Print hierarchy (on unless ?flat) and one-unit printing (?unit=ID) ----
+  var unitOnly = (location.search.match(/[?&]unit=([a-z0-9]+)/) || [])[1];
+  if (unitOnly && document.getElementById(unitOnly)) {
+    $$('main > section:not([data-part])').forEach(function (sec) { if (sec.id !== unitOnly) sec.remove(); });
+    $$('section[data-part] > h3.punit-h').forEach(function (h) {
+      if (h.id.replace(/^(packet|notes)-/, '') === unitOnly) return;
+      var n = h.nextElementSibling;
+      while (n && !n.matches('h3.punit-h')) { var nx = n.nextElementSibling; n.remove(); n = nx; }
+      h.remove();
+    });
+    $$('nav.ptoc a[href^="#"]').forEach(function (x) {
+      if (!document.getElementById(x.getAttribute('href').slice(1))) { var li = x.closest('li'); if (li) li.remove(); }
+    });
+  }
+  if (!/[?&]flat\b/.test(location.search)) {
+    root.classList.add('hier');
+    // Running header: the part being printed (the chosen part, or the open tab when printing from the page).
+    var PARTS = { guide: 'Study guide', packet: 'Case packet', notes: 'Class notes and problem sets' };
+    var st = document.createElement('style');
+    function runningHead() {
+      var name = PARTS[only || root.dataset.ptab] || '';
+      st.textContent = '@media print { @page { @top-left { content: "Criminal Adjudication' + (name ? '  ·  ' + name : '')
+        + '"; font-family: "IBM Plex Mono", monospace; font-size: 7pt; letter-spacing: 0.08em; text-transform: uppercase; color: #64615b; } } }';
+    }
+    runningHead(); document.head.appendChild(st);
+    window.addEventListener('beforeprint', runningHead);
+    // Section letters sit in a badge ("A"); the period stays for bookmarks but is invisible.
+    $$('h3.osec-h > .osec-code').forEach(function (c) {
+      var t = c.firstChild; if (t && t.nodeType === 3 && /\.$/.test(t.textContent)) {
+        t.textContent = t.textContent.replace(/\.$/, ''); var v = document.createElement('span'); v.className = 'vh'; v.textContent = '.'; c.insertBefore(v, t.nextSibling); }
+    });
+    // Sub-section codes in full ("A.1" rather than "1.").
+    $$('h4.osec-h > .osec-code').forEach(function (c) { var f = c.getAttribute('data-full'); var t = c.firstChild; if (f && t && t.nodeType === 3) t.textContent = f; });
+    // Packet section headings: top-level ("A.") or sub-section ("A.1").
+    $$('h4.psec-h').forEach(function (h) {
+      var c = h.querySelector('.osec-code'); if (!c) { h.classList.add('l2'); return; }
+      // Keep the bookmark's space inside the code span: a flex item holding only a space is dropped from bookmarks.
+      var sib = c.nextElementSibling; if (sib && sib.classList.contains('vh')) c.appendChild(sib);
+      if (/\.\d+\.[a-z]/.test(c.textContent)) h.classList.add('l2b', 'l2c');
+      else if (/\.\d/.test(c.textContent)) h.classList.add('l2b');
+      else { h.classList.add('l2'); var t = c.firstChild; if (t && t.nodeType === 3) { t.textContent = t.textContent.replace(/\.$/, '');
+        var v = document.createElement('span'); v.className = 'vh'; v.textContent = '.'; c.insertBefore(v, t.nextSibling); } }
+    });
+    // A packet sub-section ("A.1") whose parent section has no entries of its own gets the parent's heading first.
+    var unitId = null;
+    $$('section[data-part] > h3.punit-h, section[data-part] > h4.psec-h').forEach(function (h) {
+      if (h.matches('h3')) { unitId = h.id.replace(/^(packet|notes)-/, ''); return; }
+      if (!h.classList.contains('l2b')) return;
+      var letter = h.querySelector('.osec-code').textContent.split('.')[0];
+      var prev = h.previousElementSibling;
+      while (prev && !prev.matches('h4.psec-h, h3.punit-h')) prev = prev.previousElementSibling;
+      if (prev && prev.matches('h4.psec-h') && (prev.classList.contains('l2') && prev.querySelector('.osec-code') && prev.querySelector('.osec-code').textContent.charAt(0) === letter
+          || prev.classList.contains('l2b') && prev.querySelector('.osec-code').textContent.split('.')[0] === letter)) return;
+      var src = unitId && document.querySelector('#' + unitId + '-o-' + letter + ' > .osec-h'); if (!src) return;
+      var c = src.querySelector('.osec-code');
+      var nh = document.createElement('h4'); nh.className = 'psec-h l2';
+      nh.innerHTML = '<span class="osec-code">' + letter + '<span class="vh">.</span><span class="vh">\u00a0</span></span>';
+      nh.appendChild(document.createTextNode(src.textContent.replace(c ? c.textContent : '', '').trim()));
+      h.parentNode.insertBefore(nh, h);
+    });
+    // Flex headings collapse a plain space at an item's edge, which runs the bookmark text together; use a no-break space.
+    $$('h3.osec-h .vh, h4.osec-h .vh, h4.psec-h .vh').forEach(function (v) { if (v.textContent === ' ') v.textContent = '\u00a0'; });
+    // Overview and Cases labels, so every block in a section is named.
+    function label(text) { var l = document.createElement('p'); l.className = 'plabel'; l.textContent = text; return l; }
+    $$('ul.osec-sum').forEach(function (u) {
+      if (u.classList.contains('pkeep-head')) return;
+      var prev = u.previousElementSibling; if (prev && prev.matches('p.osec-key')) u.parentNode.insertBefore(label('Overview'), u);
+    });
+    $$('ol.chain').forEach(function (ol) {
+      var first = ol.querySelector(':scope > li'); if (!first) return;
+      var k = document.createElement('div'); k.className = 'pkeep';
+      ol.parentNode.insertBefore(k, ol); k.appendChild(label('Cases')); k.appendChild(ol);
+    });
+    // Class notes: "Class 4 · Sept 21, 2026" as an eyebrow, the topic as the title.
+    $$('.notes li.mitem').forEach(function (li) {
+      var t = li.querySelector('.mitem-title'), m = li.querySelector('.mitem-meta'), k = li.querySelector('.okind'); if (!t) return;
+      var mm = t.textContent.match(/^(Class(?:es)? [\d–-]+):\s*(.*)$/), e = document.createElement('span'); e.className = 'hier-eyebrow';
+      if (mm) { e.textContent = mm[1] + (m ? '  ·  ' + m.textContent : ''); t.textContent = mm[2]; }
+      else { e.textContent = (k ? k.textContent : '') + (m && m.textContent ? '  ·  ' + m.textContent : ''); }
+      t.parentNode.insertBefore(e, t);
+    });
+    // "In this unit": the unit's sections, under its summary.
+    $$('main > section.unit').forEach(function (u) {
+      var items = $$('li.osec', u); if (items.length < 2) return;
+      var box = document.createElement('div'); box.className = 'hier-inunit';
+      box.innerHTML = '<p>In this unit</p><ol></ol>';
+      items.forEach(function (o) {
+        var h = o.querySelector(':scope > .osec-h'); if (!h) return;
+        var c = h.querySelector('.osec-code'), li = document.createElement('li');
+        var code = c ? (c.getAttribute('data-full') || c.textContent).replace(/[.\s]+$/, '') : '';
+        var name = h.textContent.replace(c ? c.textContent : '', '').trim();
+        li.className = o.parentElement.classList.contains('osub') ? 'insub' : 'intop';
+        li.innerHTML = '<b></b>'; li.firstChild.textContent = code; li.appendChild(document.createTextNode(name));
+        box.querySelector('ol').appendChild(li);
+      });
+      var sum = u.querySelector(':scope > .unit-sum');
+      if (sum) sum.parentNode.insertBefore(box, sum.nextSibling);
+    });
+  }
+
   root.classList.add('print-ready');
   if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 
