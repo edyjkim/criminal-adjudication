@@ -196,8 +196,9 @@ FOLD_JS = """<script>
   }
   function isCard(t) { return t.matches('.ccard, .dline'); }
   function targetY(t) {
-    if (t.matches('main > section[data-page]')) return 0;
     var r = t.getBoundingClientRect();
+    // A page starts at the top of the window; on a narrow screen, where the contents list sits above it, at its heading.
+    if (t.matches('main > section[data-page]')) { var top = r.top + window.scrollY; return (top < 240 || t.dataset.page === 'home') ? 0 : top - 16; }
     // Cards sit 40% down the screen, with their neighbours in view; anything else sits just below the top.
     var y = r.top + window.scrollY - (isCard(t) ? window.innerHeight * 0.4 : 24);
     var max = document.documentElement.scrollHeight - window.innerHeight;
