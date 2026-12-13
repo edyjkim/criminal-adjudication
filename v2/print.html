@@ -557,6 +557,8 @@ html.print-page a.goto::after { content: none; }
   html.print-page main > section > h2, html.print-page .osec-h { display: block; }
   html.print-page main > section > h2 .num { display: block; margin-bottom: 0.3rem; }
   html.print-page .osec-code { margin-right: 0.4rem; }
+  /* Trailing padding at the end of a unit would spill onto a blank page before the next unit. */
+  html.print-page li.osec:last-child, html.print-page li.mitem:last-child { padding-bottom: 0; border-bottom: none; }
   p.osrc { break-before: avoid; }
   a { color: inherit; text-decoration: none; }
   .role, .ctier { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -5992,6 +5994,11 @@ html.print-page a.goto::after { content: none; }
   // Keep a label on the same printed page as what follows it.
   function keep(nodes) { var d = document.createElement('div'); d.className = 'pkeep';
     nodes[0].parentNode.insertBefore(d, nodes[0]); nodes.forEach(function (n) { if (n) d.appendChild(n); }); return d; }
+
+  // The print version leaves out what was not discussed in class: those case cards and the readings tagged so.
+  $$('details.cfold').forEach(function (d) { d.remove(); });
+  $$('li.mitem').forEach(function (li) { if (li.querySelector('.mitem-head .ctier-none')) li.remove(); });
+  $$('ol.oreads, ol.chain').forEach(function (o) { if (!o.querySelector('li')) o.remove(); });
 
   // Each section: key idea, overview and sources; then the synthesis and its cards; then the readings.
   $$('.osec-body').forEach(function (body) {
