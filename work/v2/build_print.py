@@ -12,7 +12,10 @@ import os
 import re
 import sys
 
-PDF_NAME = "criminal-adjudication-v2.pdf"
+# One PDF per part (make_pdf.sh renders print.html?part=NAME for each).
+PDFS = [("guide", "criminal-adjudication-v2-study-guide.pdf", "Study guide"),
+        ("packet", "criminal-adjudication-v2-case-packet.pdf", "Case packet"),
+        ("notes", "criminal-adjudication-v2-class-notes.pdf", "Class notes and problem sets")]
 
 CSS = r"""
 /* ---- Printer-friendly page ---- */
@@ -295,7 +298,25 @@ JS = r"""
   function tabOf(el) { var sec = el && el.closest && el.closest('main > section[data-part]'); return sec ? sec.dataset.part : 'guide'; }
   function showTab(t) { root.dataset.ptab = t;
     $$('.ptabs button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t ? 'true' : 'false'); }); }
+  var only = (location.search.match(/[?&]part=(guide|packet|notes)\b/) || [])[1];
   if (/[?&]all\b/.test(location.search) || !parts.length) root.dataset.ptab = 'all';
+  else if (only) {
+    // One part on its own, for that part's PDF: links into the other parts become plain text.
+    showTab(only); root.classList.add('one-part');
+    // The contents list names only this part.
+    $$('nav.ptoc a[href^="#"]').forEach(function (x) {
+      var t = document.getElementById(x.getAttribute('href').slice(1)), li = x.closest('li');
+      if (t && li && tabOf(t) !== only) li.remove();
+    });
+    $$('main a[href^="#"]').forEach(function (a) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t || tabOf(t) === only) return;
+      var sp = document.createElement('span'); sp.className = a.className + ' pref-off';
+      sp.textContent = a.matches('.pref') ? (/brief/i.test(a.textContent) ? 'Full brief in the case packet' : 'Details in the case packet')
+        : a.closest('.pentry-src') ? 'Reading in the study guide' : a.textContent;
+      a.replaceWith(sp);
+    });
+  }
   else {
     showTab(tabOf(location.hash ? document.getElementById(location.hash.slice(1)) : null));
     bar.addEventListener('click', function (e) { var b = e.target.closest('button[data-tab]'); if (!b) return;
@@ -323,9 +344,8 @@ VSWITCH = ('  <!-- vswitch -->\n  <nav class="vswitch" aria-label="Version"><spa
            '<a href="print.html" aria-current="page">2 · Print</a></span></nav>\n  <!-- /vswitch -->\n')
 
 TOOLS = ('    <div class="ptools"><button type="button" onclick="window.print()">Print or save this tab as PDF</button>'
-         '<a href="%s" download>Download PDF (all three parts)</a><span class="ptools-note">The study guide, the case packet, '
-         'then the class notes and problem sets.</span></div>\n'
-         % PDF_NAME)
+         + ''.join('<a href="%s" download>%s PDF</a>' % (f, label) for _, f, label in PDFS)
+         + '</div>\n')
 
 
 def cut(s, start, end):

@@ -383,6 +383,7 @@ details.cfold > .chain { margin-top: var(--s-sm); }
 .unit-sum ul.bul, .unit-sum p { margin: 0; }
 .osec-key { margin: 0 0 var(--s-sm); max-width: 68ch; font-size: var(--s-md); font-weight: 600; line-height: 1.45; }
 main > section[data-page][hidden] { display: none; }
+html { scroll-behavior: auto; }
 /* The big course header shows only on the course page; unit pages start with their own unit title. */
 html[data-page]:not([data-page="home"]) header.mast { display: none; }
 header.mini-mast { display: none; }
@@ -579,7 +580,7 @@ html.print-page a.goto::after { content: none; }
       <span>Exam: about 40 true/false questions and 2 policy essays, 2½ hours</span>
     </div>
     <p class="v2-note">Organized like the syllabus tables of contents.</p>
-    <div class="ptools"><button type="button" onclick="window.print()">Print or save this tab as PDF</button><a href="criminal-adjudication-v2.pdf" download>Download PDF (all three parts)</a><span class="ptools-note">The study guide, the case packet, then the class notes and problem sets.</span></div>
+    <div class="ptools"><button type="button" onclick="window.print()">Print or save this tab as PDF</button><a href="criminal-adjudication-v2-study-guide.pdf" download>Study guide PDF</a><a href="criminal-adjudication-v2-case-packet.pdf" download>Case packet PDF</a><a href="criminal-adjudication-v2-class-notes.pdf" download>Class notes and problem sets PDF</a></div>
   </header>
 
   <div class="layout">
@@ -6155,7 +6156,25 @@ html.print-page a.goto::after { content: none; }
   function tabOf(el) { var sec = el && el.closest && el.closest('main > section[data-part]'); return sec ? sec.dataset.part : 'guide'; }
   function showTab(t) { root.dataset.ptab = t;
     $$('.ptabs button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t ? 'true' : 'false'); }); }
+  var only = (location.search.match(/[?&]part=(guide|packet|notes)\b/) || [])[1];
   if (/[?&]all\b/.test(location.search) || !parts.length) root.dataset.ptab = 'all';
+  else if (only) {
+    // One part on its own, for that part's PDF: links into the other parts become plain text.
+    showTab(only); root.classList.add('one-part');
+    // The contents list names only this part.
+    $$('nav.ptoc a[href^="#"]').forEach(function (x) {
+      var t = document.getElementById(x.getAttribute('href').slice(1)), li = x.closest('li');
+      if (t && li && tabOf(t) !== only) li.remove();
+    });
+    $$('main a[href^="#"]').forEach(function (a) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t || tabOf(t) === only) return;
+      var sp = document.createElement('span'); sp.className = a.className + ' pref-off';
+      sp.textContent = a.matches('.pref') ? (/brief/i.test(a.textContent) ? 'Full brief in the case packet' : 'Details in the case packet')
+        : a.closest('.pentry-src') ? 'Reading in the study guide' : a.textContent;
+      a.replaceWith(sp);
+    });
+  }
   else {
     showTab(tabOf(location.hash ? document.getElementById(location.hash.slice(1)) : null));
     bar.addEventListener('click', function (e) { var b = e.target.closest('button[data-tab]'); if (!b) return;

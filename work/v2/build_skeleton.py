@@ -66,6 +66,7 @@ details.cfold > .chain { margin-top: var(--s-sm); }
 .unit-sum ul.bul, .unit-sum p { margin: 0; }
 .osec-key { margin: 0 0 var(--s-sm); max-width: 68ch; font-size: var(--s-md); font-weight: 600; line-height: 1.45; }
 main > section[data-page][hidden] { display: none; }
+html { scroll-behavior: auto; }
 /* The big course header shows only on the course page; unit pages start with their own unit title. */
 html[data-page]:not([data-page="home"]) header.mast { display: none; }
 header.mini-mast { display: none; }
@@ -164,9 +165,17 @@ FOLD_JS = """<script>
     var btn = e.target.closest('button.fold');
     if (btn) setFold(btn, btn.getAttribute('aria-expanded') !== 'true');
   });
-  /* Pages: the course page (Overview, Key themes) and one page per unit. Only one is shown at a time. */
+  /* Pages and navigation. One page is shown at a time: the landing page, Overview, Key themes, or a unit.
+     Every in-page link goes through navigate(), the only code that scrolls the window:
+     - a jump to another page is instant and lands at the target;
+     - a Synthesis link on the same page scrolls smoothly and flashes the card;
+     - each jump is a history entry that remembers where you were, so Back and Forward return to the same spot. */
   var pageEls = Array.prototype.slice.call(document.querySelectorAll('main > section[data-page]'));
   var current = null;
+  var REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  function instant(y) { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); }
+  function rail() { if (window.v2RailUpdate) window.v2RailUpdate(); }
   function pageOf(t) {
     var s = t.closest('main > section[data-page]');
     return s ? s.dataset.page : null;
@@ -176,41 +185,105 @@ FOLD_JS = """<script>
     pageEls.forEach(function (s) { s.hidden = s.dataset.page !== p; });
     current = p;
     document.documentElement.dataset.page = p;
-    window.scrollTo(0, 0);
-    if (window.v2RailUpdate) window.v2RailUpdate();
+    instant(0);
     return true;
   }
-  function go(t) {
-    if (!t) return;
-    show(pageOf(t));
+  function openAround(t) {
     reveal(t);
+    var panel = t.closest('[role="tabpanel"]');
+    if (panel && panel.hidden) { var tab = document.querySelector('[aria-controls="' + panel.id + '"]'); if (tab) tab.click(); }
+    var fold = t.closest('details'); if (fold && !fold.open) fold.open = true;
   }
-  function place(t) {
-    if (t.matches('main > section[data-page]') && t === pageEls.filter(function (s) { return !s.hidden; })[0]) window.scrollTo(0, 0);
-    else t.scrollIntoView({ block: 'start' });
-    if (window.v2RailUpdate) window.v2RailUpdate();
+  function isCard(t) { return t.matches('.ccard, .dline'); }
+  function targetY(t) {
+    if (t.matches('main > section[data-page]')) return 0;
+    var r = t.getBoundingClientRect();
+    // Cards sit 40% down the screen, with their neighbours in view; anything else sits just below the top.
+    var y = r.top + window.scrollY - (isCard(t) ? window.innerHeight * 0.4 : 24);
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    return Math.max(0, Math.min(y, max));
   }
+  function flash(t) {
+    document.querySelectorAll('.is-target').forEach(function (d) { d.classList.remove('is-target'); });
+    void t.offsetWidth; t.classList.add('is-target');
+  }
+  function navigate(t, smooth) {
+    var samePage = pageOf(t) === current;
+    show(pageOf(t));
+    openAround(t);
+    var y = targetY(t), card = isCard(t);
+    var done = function () { rail(); if (card) flash(t); };
+    if (smooth && samePage && !REDUCE.matches && Math.abs(y - window.scrollY) > 4) {
+      var finished = false, fin = function () { if (finished) return; finished = true; window.removeEventListener('scrollend', fin); done(); };
+      window.addEventListener('scrollend', fin);
+      setTimeout(fin, 900);
+      window.scrollTo({ top: y, left: 0, behavior: 'smooth' });
+    } else { instant(y); done(); }
+  }
+  // Remember the scroll position in the current history entry (on every jump, and shortly after scrolling stops).
+  // Which section tabs are open (Overview or Synthesis) is part of the place, since it changes what sits at that position.
+  function openTabs() {
+    return Array.prototype.slice.call(document.querySelectorAll('main [role="tab"][aria-selected="true"]'))
+      .filter(function (b) { return b.offsetParent !== null; }).map(function (b) { return b.id; });
+  }
+  function restoreTabs(ids) {
+    if (!ids) return;
+    ids.forEach(function (id) { var b = document.getElementById(id); if (b && b.getAttribute('aria-selected') !== 'true') b.click(); });
+    // Any other section on the page goes back to its first tab.
+    Array.prototype.slice.call(document.querySelectorAll('main [role="tablist"]')).forEach(function (list) {
+      if (list.offsetParent === null) return;
+      var tabs = list.querySelectorAll('[role="tab"]'), keep = false;
+      tabs.forEach(function (b) { if (ids.indexOf(b.id) >= 0) keep = true; });
+      if (!keep && tabs[0] && tabs[0].getAttribute('aria-selected') !== 'true') tabs[0].click();
+    });
+  }
+  function remember() {
+    try { history.replaceState({ v2: 1, page: current, y: Math.round(window.scrollY), tabs: openTabs() }, '', location.href); } catch (e) {}
+  }
+  var saveTimer = null;
+  window.addEventListener('scroll', function () { clearTimeout(saveTimer); saveTimer = setTimeout(remember, 200); }, { passive: true });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="#"]');
-    if (!a) return;
-    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+    if (!a || a.closest('.vswitch')) return;
+    var id = decodeURIComponent(a.getAttribute('href').slice(1));
+    var t = id && document.getElementById(id);
     if (!t) return;
-    go(t);
-    // Page navigation (rail, prev/next, the course list) is handled here; other links keep their own handlers.
-    if (a.closest('nav.toc, nav.pager, ol.course-units')) {
-      e.preventDefault();
-      if (location.hash !== a.getAttribute('href')) history.pushState(null, '', a.getAttribute('href'));
-      place(t);
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    var smooth = a.classList.contains('goto');
+    var dlg = a.closest('dialog');
+    function run() {
+      remember();
+      if (location.hash !== '#' + id) history.pushState({ v2: 1, target: id }, '', '#' + id);
+      navigate(t, smooth);
     }
+    if (dlg && typeof closeDrawer === 'function') closeDrawer(dlg, run); else run();
   }, true);
-  function fromHash() {
-    var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (t) { go(t); place(t); }
-    else show('home');
+  function fromLocation() {
+    var st = history.state, id = decodeURIComponent(location.hash.slice(1));
+    var t = id && document.getElementById(id);
+    if (st && st.v2 && typeof st.y === 'number' && st.page) {
+      show(st.page);
+      restoreTabs(st.tabs);
+      instant(st.y); rail();
+    } else if (t) navigate(t, false);
+    else { show('home'); rail(); }
   }
-  window.addEventListener('hashchange', fromHash);
-  window.addEventListener('popstate', fromHash);
-  fromHash();
+  window.addEventListener('popstate', fromLocation);
+  // A hash typed into the address bar fires hashchange (and popstate, which fromLocation already handled).
+  var lastHref = location.href;
+  window.addEventListener('hashchange', function () { if (location.href !== lastHref && !history.state) fromLocation(); lastHref = location.href; });
+  window.addEventListener('popstate', function () { lastHref = location.href; });
+  fromLocation();
+  // Web fonts can change line heights after the first placement; place the target again if the reader has not scrolled.
+  if (document.fonts && document.fonts.ready && location.hash) {
+    var y0 = window.scrollY;
+    document.fonts.ready.then(function () {
+      if (Math.abs(window.scrollY - y0) > 2) return;
+      var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (t && !(history.state && typeof history.state.y === 'number')) instant(targetY(t));
+    });
+  }
 })();
 </script>
 """
